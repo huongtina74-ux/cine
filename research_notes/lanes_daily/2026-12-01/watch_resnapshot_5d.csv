@@ -1,0 +1,17 @@
+# OBSERVED 2026-12-01 11:49-11:55 UTC: viewCount/publishDate from public watch pages (built-in browser, hl=en). views_1126 = 2026-11-26 11:52 UTC snapshot -> gap 120.0 h (5 days; no runs 11-27..11-30). per_day = average over the gap. Trend INFERRED. YouTube Data API unavailable (Blender MCP port 9876 refused); Algrow 401.
+lane,channel,video_id,title,published_utc,age_h,views_1126,views_1201,delta_5d,per_day_avg_5d,delta_24h_1125_1126,trend
+MC-L1,PaYuDan,TE3HKysiFWw,100 Days of Minecraft THE LOCUST Anomaly,2026-11-22 07:50,220.0,1576225,2451885,875660,175181,231783,decelerating (232K/day 11-25->26 vs 175K/day avg 11-26->12-01)
+MC-L1,Dagar,4mjsOqlzvtU,TRAPPED for 100 DAYS in a REALISTIC POOL in Minecraft! (Spanish channel; auto-EN title),2026-11-23 19:03,184.8,3293450,4060533,767083,153459,493744,decelerating (494K/day 11-25->26 vs 153K/day avg 11-26->12-01)
+MC-L1,Forge Labs,3sRUyWxVeWA,100 Days in the Appalachian Mountains in Hardcore Minecraft,2026-11-22 13:00,214.8,1590212,2267303,677091,135456,226317,decelerating (226K/day 11-25->26 vs 135K/day avg 11-26->12-01)
+MC-L2,Junkeyy,5-IApp-ePjs,Testing Trending Minecraft Scary Myths To See If They Are Real!,2026-11-19 13:56,285.9,1355652,1436343,80691,16143,27279,decelerating (27K/day 11-25->26 vs 16K/day avg 11-26->12-01)
+MC-S2,3D Animation Blender,dh7igxQOUvk,Mars vs Every Size Steve! (Tiny to Colossal),2026-11-19 11:00,288.8,2362213,3452321,1090108,218082,182246,accelerating (182K/day 11-25->26 vs 218K/day avg 11-26->12-01)
+MC-S2,VOXCRASH,XkHyNQOUxHc,Creeper -> Cat Minecraft Factory Satisfying Loop,2026-11-21 13:00,238.8,802439,1236519,434080,86840,75652,accelerating (76K/day 11-25->26 vs 87K/day avg 11-26->12-01)
+X-S1,Mildly Elsewhere,9tj8WHTm3VU,He Filled His Own Boat With a Hose Before the Hurricane,2026-11-21 20:40,231.2,1724121,2083739,359618,71944,126104,decelerating (126K/day 11-25->26 vs 72K/day avg 11-26->12-01)
+X-S1,Mildly Elsewhere,tyhL43F5ODE,How a Hole in the Desert Becomes an Oasis,2026-11-21 15:25,236.4,1523117,1693123,170006,34011,71129,decelerating (71K/day 11-25->26 vs 34K/day avg 11-26->12-01)
+X-S1,Mildly Elsewhere,VYk1EMIUntQ,This Truck Is Carrying a Shark,2026-11-22 13:00,214.8,908287,1104076,195789,39169,97075,decelerating (97K/day 11-25->26 vs 39K/day avg 11-26->12-01)
+MC-S2,3D Animation Blender,b4ON-egqrL8,How Many Earths to Destroy Giant Steve?,2026-11-21 10:30,241.3,1072483,1396448,323965,64811,274063,decelerating (274K/day 11-25->26 vs 65K/day avg 11-26->12-01)
+MC-S1,Mochi & Pals,adI3NguUD2k,Who can build the best rocket?,2026-11-24 10:30,169.3,521108,597811,76703,15345,33022,decelerating (33K/day 11-25->26 vs 15K/day avg 11-26->12-01)
+MC-L1,Nacho,9E1S5TYE68o,Minecraft but Every MINUTE Gets MORE REALISTIC! (Spanish channel; auto-EN title),2026-11-18 22:25,301.4,3720968,4010284,289316,57879,,n/a (no 24h base)
+MC-L1,TechyCraft,piuPpaE03BM,We Got REALISTIC BODIES in Minecraft!,2026-11-24 13:00,166.8,833081,1097812,264731,52961,,n/a (no 24h base)
+MC-S1,Mochi & Pals,6FbGSvWcbcA,Who can dig to the diamond first?,2026-11-25 10:59,144.8,131208,151329,20121,4025,,n/a (no 24h base)
+X-S1,Mildly Elsewhere,RQ9-goFC6p8,How a Hole in Your Field Becomes a Grain Silo,2026-11-24 15:28,164.4,1888565,2474127,585562,117145,1072590,decelerating (1073K/day 11-25->26 vs 117K/day avg 11-26->12-01)

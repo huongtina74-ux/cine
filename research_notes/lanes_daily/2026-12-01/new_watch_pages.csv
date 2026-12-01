@@ -1,0 +1,9 @@
+# OBSERVED 2026-12-01 11:49-11:55 UTC: exact viewCount/publishDate from public watch pages (built-in browser, hl=en). age_h vs 2026-12-01 11:50 UTC. Median = channel's 12 latest same-format items on tab (rounded, ESTIMATED).
+lane,channel,video_id,title,published_utc,age_h,length_s,views,per_h_lifetime,channel_median_12_est,x_median,note
+X-S1,Mildly Elsewhere,_t8anb4e8gs,What If You Dug a 60-Foot Pool in Your Backyard?,2026-11-27 03:24,104.4,63,10653544,102045,144000,74,rule A explosive (<=5 d >=2x median); 90x subs (118K)
+X-S1,Mildly Elsewhere,8RoN7jxYNJM,He Wrapped His Cabin in Foil Before a Wildfire,2026-11-26 13:00,118.8,72,5981033,50345,144000,42,rule A explosive; S6
+X-S1,Mildly Elsewhere,5cIBz5tByGU,What Force-Feeding Does to a Duck's Liver,2026-11-27 14:10,93.7,63,1844966,19690,144000,13,rule A explosive; new S10
+X-S1,Mildly Elsewhere,yAJqB1SQL2A,What If You Dug a Pickleball Court Under Your House?,2026-11-28 13:00,94.8,70,170356,1797,144000,1.2,copy of S9 frame on same channel - weak
+MC-S2,Blendverse 3D,dIWlHUtSCLQ,Can it make it to the end? 🟢,2026-11-29 08:05,51.8,17,1141198,22031,236000,4.8,rule A explosive; keywords soft body/satisfying/blender - NOT Minecraft (no MC keyword)
+MC-S1,Mega Cascade,xh1qGWjIWy8,Gold Rush! Does the Giant Piglin Keep Its Golden Sword?,2026-11-30 04:40,31.2,9,25805,827,36000,0.7,cadence check (several Shorts/day)
+MC-L2,al1,_7NVTLmJvjU,Searching For The Missing SCP,2026-11-29 12:00,47.9,1403,757299,15810,1000000,0.76,fastest MC-L2 start; SCP = third-party universe -> formula only

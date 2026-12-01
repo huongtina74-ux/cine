@@ -1,0 +1,56 @@
+# OBSERVED 2026-12-01 ~11:50-11:54 UTC: public channel tabs (hl=en; Videos tab for long lanes, Shorts tab for Shorts lanes). View text rounded K/M -> ESTIMATED precision; Shorts tab has no age. 46 tabs (10 MC-L1 Videos tabs fetched twice: first parser missed new lockupViewModel; subs from first pass). Only cited rows + all subs. Skipped (budget): Kit vs The End, Nobody Gets In, Beanie Survives, Zombie Days Diaries, Marrow, Stickvival, eskrr, Novorions, TheFarmBlueprint, Keelprint, TALEYE.
+lane,channel_handle,subs_1201,video_id,title,views_text,age_text,duration,note
+MC-L1,@DayZeroMinecraft,17.8K,_PgQUqoUCWQ,Surviving Minecraft's HARDEST Zombie Apocalypse,162K,2w,51:00,no new upload since 11-26
+MC-L1,@McDoubleAAron,83K,NkO4IJ_O9rM,My CRAZIEST Build in Minecraft Hardcore,91K,3d,1:20:17,
+MC-L1,@BlakeCraft,5.21K,yxiTt100f_I,I Survived 100 Days in ULTRA REALISTIC Extraction in Hardcore Minecraft,21K,4d,3:56:55,S4 at small channel weak
+MC-L1,@KnightMC4,4.67K,OcFO1YWP2iU,I Rebuilt a Minecraft Village in 100 Days,16K,5d,2:56:44,
+MC-L1,@Tomatikk01,90.7K,sL2q3gNWp50,I Survived 100 Days in the Wild Savannah in Minecraft,79K,5d,44:34,~0.3x median (~270K)
+MC-L1,@SirCloaked,154K,ZX4NTEvLzdU,Something On My Farm Is Hunting Me...,1M,2w,17:15,
+MC-L1,@ForgeLabs,6.3M,3sRUyWxVeWA,100 Days in the Appalachian Mountains in Hardcore Minecraft,2.2M,8d,3:02:09,
+MC-L1,@LockDownLife,2.47M,nTvnkOSC1P0,Can I Die In Minecraft's Safest Room? (again),498K,2d,19:06,S6 sequel; original 3.8M/2w
+MC-L1,@RealMarrow,4.14K,,(subs only),,,,
+MC-L1,@Stickvival-YT,2.79K,,(subs only),,,,
+MC-L2,@xSyllo,109K,sFOKgob8IoI,Something in the Desert Is Hunting Me...,128K,7d,11:19,~0.7x median
+MC-L2,@Nefloq,63.1K,Lay8zUN_kp4,We Are No Longer at the Top of the Food Chain...,47K,4d,46:22,dinosaur S5 follow-up weak
+MC-L2,@Nefloq,63.1K,M8LAyAv1sBM,I Entered a World Where Dinosaurs Still Rule...,375K,2w,38:34,289K (11-26) -> 375K
+MC-L2,@ENF1NITY,20.3K,-v4WXp7WKco,Something Giant Is Stalking My Base in Minecraft...,12K,2d,33:53,S3 at small channel weak
+MC-L2,@Jemariooo,52.5K,SEFPes6qs84,shiver me timbers,70K,1d,11:56,
+MC-L2,@Jemariooo,52.5K,hz_BvWM5NDU,eye contact tho,188K,7d,11:57,124K (11-26) -> 188K
+MC-L2,@DooyMC,12K,JfItA54MFRE,I Drink Minecraft's Entire Ocean With A Straw...,60K,8d,28:03,
+MC-L2,@zachobuilds,880K,P1Nk0VJLU9A,Finding The End Of The Skin Caves,3.7M,1mo,39:53,no new upload
+MC-L2,@al1craft.,1.7M,_7NVTLmJvjU,Searching For The Missing SCP,757K,2d,23:24,see new_watch_pages.csv
+MC-L2,@al1craft.,1.7M,MqXj6Co2UD4,We Played THE UPDATED GOD MOD,874K,9d,33:49,703K (11-26) -> 874K
+MC-S1,@Mochiandpalstv,8.06K,sf8P_n3EUQQ,Who can build the best house on a cliff?,276K,,,4.5K (11-26) -> 276K; ~2.8x new 12-item median (~100K)
+MC-S1,@Mochiandpalstv,8.06K,SoLcEA4MC9g,Who can build the best cloud house?,76K,,,newest 4 'Who can' 49K-76K
+MC-S1,@Mochiandpalstv,8.06K,S9hRQ_YNhFE,Never dig straight down…,1.7K,,,format change test (not 'Who can')
+MC-S1,@CubeClash_09,29K,I9opdTj3xrM,60 SECONDS to Build a TORNADO-PROOF House!,11K,,,
+MC-S1,@HamsterWorker,92.1K,1_LN-Fs8d58,CAKE BUILD BATTLE - Noob vs Pro vs Hacker vs God,77K,,,
+MC-S1,@megacascade,6.3K,xmMMrL18ymI,Can a Giant Pig Hold On to Its Beetroot All the Way Down?,484K,,,~13x median (~36K); 77x subs; S5 second win
+MC-S2,@GargamelLand,23.2K,wV9FNYK11gg,How Many to Balance Enderman?,1.2K,,,counting copy fails here
+MC-S2,@VOXCRASH,32.2K,UlrvL4OL2-0,"Steve vs 1,000+ Creepers | Minecraft Factory",119K,,,
+MC-S2,@Blendverse3d,32.3K,dIWlHUtSCLQ,Can it make it to the end? 🟢,1.1M,,,see new_watch_pages.csv
+MC-S2,@windiej,179K,IWwqQPOJR9g,Steve Vs Barber Realistic Hair Simulation,35K,,,no new upload
+MC-S2,@craftlab3d,202K,fho64YZLnEo,Minecraft Steve Goes to JAIL,1.1M,,,~1.7x median (~644K) - not outlier
+MC-S2,@ArtikAnimates,14.7K,SpPXpdS3TJY,"Verity 0% vs 100% Soft Body - Watermelon, Slime & Egg!",111K,,,third-party skin
+MC-S2,@Squishy3D,681,ExFC5Mxeq70,Minecraft vs Real Life (wait for the Golden Carrot),30K,,,flat
+MC-S2,@Enderg2,19.4K,3DIUjaoz-pI,Minecraft Vs Real Ladder,77K,,,newest 3: 45K-77K
+MC-S2,@3DAnimationBlender-17,492K,Skyk3oLMzzc,Upgrading the Wheel Until It Crushes 100 Steves!,190K,,,
+MC-S2,@3DAnimationBlender-17,492K,F894H-zP18A,How Many Saturns Destroy Giant Steve?,36K,,,counting variant 3rd try weak
+MC-S2,@3DAnimationBlender-17,492K,ig_XKYZjJ8E,How Many Suns to Destroy Giant Steve?,328K,,,210K (11-26) -> 328K
+MC-S2,@3DAnimationBlender-17,492K,nP57g_ZXYIU,Light Rain to MEGA TSUNAMI vs Giant Steve!,5.7K,,,
+X-S1,@MildlyElsewhere,118K,SkK1hoNocQY,Why This Island Digs Tunnels Just for Crabs,3.3M,,,S8 2nd win
+X-S1,@MildlyElsewhere,118K,PzUvbU43vns,How a Hole in a Mountain Becomes a Nuclear Bunker,479K,,,S5
+X-S1,@MildlyElsewhere,118K,r7maUSSkxmY,He Cut a Christmas Tree in the Forest Before Fire Season,65K,,,S6 copy weak
+X-S1,@MildlyElsewhere,118K,oao0_KZS7eo,This Truck Is Dry. Its Mirror Isn't.,38K,,,S7 weak
+X-S1,@TheBuildingBox,39.3K,yIYeJ7D5Vis,Your Neighbor Cleevis Won't Stop Parking His Truck On Your Lawn,44K,,,pivot to neighbor revenge; cooling
+X-S1,@zackdfilms,29.9M,r0g9NiQ9W5o,How Chainsaw Protective Pants Work,3.4M,,,stable
+X-S1,@tektoexplains,36.6K,Ly2p4RSDRlI,How to Clean Your Backyard from Snow,5.7K,,,cold
+X-S1,@RobotsTaughtMe,1.47K,729iQKOAXyI,Why Every Airplane Window Has This Tiny Hole,928,,,cold
+X-S1,@StumbleworkStudios,21.7K,kqRyYDk4LNU,You Just Invented the Dot Matrix Printer | Ep #036,778,,,
+X-S1,@BureauofOddThings,7.19K,5qvYbRz3_4A,They Actually Made a Tank Fly,1K,,,
+X-S1,@FaultLinesOficial,11.1K,c61iRrLlreU,The Last Thing Challenger's Recorder Caught,964,,,Shorts tab has 1 item
+X-S1,@Rewynd3D,14.2K,7iLao_9D_lc,Why Didn't the Learjet Go Around? | Part 7,1.4K,,,crash series dead
+X-S1,@TheCrosssSection,5.06K,fBpBShG4IQM,How 7 Unmanned Boats Crossed 1500 Miles Past a Locked Strait,1.9K,,,
+X-S1,@explodedworks,16.4K,dV5WhAYSmkQ,How Electricity Actually Works (3D Animation),305K,6d,30:21,no Shorts tab (long-form only); 19x subs; subs 11.3K -> 16.4K
+X-S1,@explodedworks,16.4K,rMnwg7vwxKA,How the Internet Actually Works (3D Animation),621K,2w,16:45,
+X-S1,@Deconstructed_Animations,445K,rUwavcRWSNQ,Types of Medieval Castle Drawbridges - Type 3 of 3,274K,,,stable

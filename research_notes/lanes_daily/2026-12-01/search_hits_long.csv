@@ -1,0 +1,23 @@
+# OBSERVED 2026-12-01 ~11:53 UTC: YouTube search (hl=en, gl=US, sort=view count, upload date=this month, type=video), 6 queries; exact view counts. Shorts still not view-searchable -> B/C for Shorts lanes blind.
+query,video_id,title,channel_handle,views,age_text,duration,lane_note
+minecraft 100 days,qvR50Jh7OmU,10000 Players Simulate WORLD WAR in Minecraft,@Spokeishere,10086257,7d,3:57:35,multiplayer simulation - outside L1 format
+minecraft 100 days,4mjsOqlzvtU,TRAPPED for 100 DAYS in a REALISTIC POOL in Minecraft!,@dagar-minecraft,4060609,7d,26:12,L1 S3/S4
+minecraft 100 days,Rbyh1zlSXfQ,I Survived 100 DAYS As TITAN SPEAKERMAN in HARDCORE Minecraft!,@DooblyOfficial,3097795,2w,30:23,L1 S2 (third-party character - formula only)
+minecraft 100 days,HNEMfMCPXDU,Surviving On One REALISTIC BLOCK in MInecraft..,@CarryDepie,3130974,2w,18:19,L1 S7
+minecraft 100 days,O_uBIWUBlN4,Can I Die In Minecraft's Safest Room?,@LockDownLife,3823326,2w,30:42,L1 S6
+minecraft 100 days,Z1qSqdYr6ZU,I Survived 100 Days in ULTRA REALISTIC Minecraft Hardcore,@SoyCubo,2833968,2w,1:50:24,L1 S4 (1.92M at 4 d on 11-18)
+minecraft 100 days,rDwDqFe__9s,I Survived 100 Days as NIGHT FURY in Minecraft,@eystreem,2407582,2w,1:15:59,L1 S2 (third-party IP)
+minecraft full movie survival,TE3HKysiFWw,100 Days of Minecraft THE LOCUST Anomaly,@PaYuDan,2452742,9d,32:47,L1 S8
+minecraft full movie survival,3Bav87dU-t0,Minecraft's NEW 'THE GOD' Ending is Crazy...,@Vivilly,1928354,2w,37:43,L2 S8
+minecraft full movie survival,2EqabJWxMJI,I Remade The JERRY DOG Mod To Scare My Friends,@JustAPepper,1192433,13d,25:43,L2 S7
+minecraft full movie survival,ybELwRggQww,I Survived 100 Days on a REAL LIFE One Block in Minecraft,@aCookieGod,1204451,2w,1:10:08,L1 S7
+minecraft horror,XWmq_XG6aXM,Dinosaur Horror Mod,@maizenofficial,4839494,3w,33:08,L2 S5 (Maizen IP - formula only)
+minecraft horror,-DUngdZ5_FQ,We Created BUNKER to Survive SCARY MYTHS in Minecraft!,@junkeyy,2552781,2w,21:20,L2 S6
+minecraft horror,ZE_uw2vUvMg,My World is Getting Delete in Minecraft...,@CarryDepie,3390739,3w,20:20,L2 S8-adjacent (world rewriting/deleting)
+minecraft realistic survival,hhxSkRNbPGs,I Pretended to Be a REALISTIC DOG in ONE CHUNK in Minecraft!,@nacho-minecraft,4510544,3w,23:49,S4 x pet
+minecraft realistic survival,5Ljyumvym-Y,Minecraft but One Block Gets Realistic,@BlazzyXD,773180,9d,23:56,L1 S7 + S9 (4th S7 channel)
+minecraft realistic survival,wZVuKw57A-8,I Put 11 YouTubers in Realistic Minecraft,@Baablu,1112238,2w,47:47,S4
+something is hunting me minecraft,ZX4NTEvLzdU,Something On My Farm Is Hunting Me...,@SirCloaked,1031971,2w,17:15,L2 S2
+something is hunting me minecraft,lG_JpTkAcC0,Every mob in this Minecraft world is hunting me down,@axoscore,162791,2w,23:46,L2 S2
+something is hunting me minecraft,9as1Kbmqnnw,"Why This ""Peaceful"" Civilization Wants Me Dead",@AllAspen,143408,3w,50:18,L2 S2
+what if you dug,XyNkwhMSKoc,What if you dug a hole through the Earth from Poland?,@CiekawyŚwiata,17693,3w,11:07,long-form only; no Shorts copies of X-S1 S9 found (Shorts blind)
