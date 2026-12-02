@@ -1,0 +1,16 @@
+# OBSERVED 2026-12-02 ~11:51 UTC: YouTube search (hl=en, gl=US, sp=CAMSBAgEEAE = sort view count, upload date this month, type video), 4 queries; exact view counts. 4 extra Shorts queries with sp=CAMSBAgDEAk returned nothing usable (invalid filter) -> Shorts lanes B/C still blind. 4 blank renderer ids resolved to ad uploads (Topwar, 'Video ad upload channel') - ignore.
+query,video_id,title,channel_handle,views,age_text,duration,lane_note
+minecraft 100 days,qvR50Jh7OmU,10000 Players Simulate WORLD WAR in Minecraft,@Spokeishere,10404191,8d,3:57:35,multiplayer sim cluster (outside L1 format)
+minecraft 100 days,bHxLy6Qza3M,10000 Player Minecraft War: Nether VS Overworld,@ParrotX2,31156589,1mo,3:59:59,multiplayer sim cluster
+minecraft 100 days,1IW-8X27IWk,200 Players Simulate THE PURGE in Minecraft!,@Sword4000,2974363,2w,2:46:11,multiplayer sim cluster (3rd channel)
+minecraft 100 days,4mjsOqlzvtU,TRAPPED for 100 DAYS in a REALISTIC POOL in Minecraft!,@dagar-minecraft,4108192,8d,26:12,L1 S3/S4
+minecraft 100 days,HNEMfMCPXDU,Surviving On One REALISTIC BLOCK in MInecraft..,@CarryDepie,3154162,2w,18:19,L1 S7
+minecraft 100 days,Rbyh1zlSXfQ,I Survived 100 DAYS As TITAN SPEAKERMAN in HARDCORE Minecraft!,@DooblyOfficial,3164790,2w,30:23,L1 S2 (third-party character - formula only)
+minecraft realistic,ETShzAcYXCo,We Got REALISTIC BODIES in Minecraft!,@dagar-minecraft,6545363,4w,23:25,S4 (Spanish original of TechyCraft's format)
+minecraft realistic,UYQvJrc5GvA,THE REALISTIC WATER MOD IS FINALLY HERE,@elrubius,4870629,2w,24:37,S4 water physics (big Spanish creator)
+minecraft realistic,hhxSkRNbPGs,I Pretended to Be a REALISTIC DOG in ONE CHUNK in Minecraft!,@nacho-minecraft,4563874,3w,23:49,S4 x pet
+minecraft horror,XWmq_XG6aXM,Dinosaur Horror Mod,@maizenofficial,4882315,3w,33:08,L2 S5 (Maizen IP - formula only)
+minecraft horror,ZE_uw2vUvMg,My World is Getting Delete in Minecraft...,@CarryDepie,3404772,3w,20:20,L2 S8 family
+minecraft horror,hoV3jpHd4WE,I Found FOOTPRINTS of FAMOUS Minecraft MONSTERS…,@Mr.AlphaOfficial,2902208,4w,25:10,L2 investigation framing (third-party monsters - formula only)
+minecraft horror,-DUngdZ5_FQ,We Created BUNKER to Survive SCARY MYTHS in Minecraft!,@junkeyy,2579644,2w,21:20,L2 S6
+minecraft hired to find,o48OuX9FiTI,I Was Hired to Photograph Monsters in Minecraft… (Project Horror),@KUNSHU_YT,2344,11d,37:27,S9 'hired' copy on a tiny channel - not winning

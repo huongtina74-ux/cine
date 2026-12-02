@@ -1,0 +1,43 @@
+# OBSERVED 2026-12-02 ~11:50-11:53 UTC: public channel tabs (hl=en; Videos tab for long lanes + Exploded Works, Shorts tab for Shorts lanes). View text rounded K/M -> ESTIMATED precision; Shorts tab has no age. 35 tabs. MC-L1 Videos tabs for Day Zero, SirCloaked, Forge Labs, LockDownLife parsed without views (lockupViewModel puts views in accessibilityLabel; parser fixed after first pass) - their key videos measured on watch pages instead. Skipped (budget / not in lane / cold 5+ runs): Kit vs The End, Nobody Gets In, Beanie Survives, Zombie Days Diaries, Marrow, Stickvival, BlakeCraft, KnightMC, eskrr, Novorions, Robots Taught Me, Bureau of Odd Things, Fault Lines, Rewynd3D, TALEYE, The Cross Section, Keelprint, The Farm Blueprint.
+lane,channel_handle,subs_1202,video_id,title,views_text,age_text,duration,note
+MC-L1,@DayZeroMinecraft,17.8K,_PgQUqoUCWQ,Surviving Minecraft's HARDEST Zombie Apocalypse,164K (a11y label),2w,51:00,no new upload since 11-18
+MC-L1,@McDoubleAAron,83.2K,NkO4IJ_O9rM,I Built EVERY Tree Farm in Minecraft Hardcore,101K,4d,1:20:17,0.22x median of 10 (~462K)
+MC-L1,@Tomatikk01,90.8K,sL2q3gNWp50,I Survived 100 Days in the Wild Savannah in Minecraft,84K,6d,44:34,weak (~0.3x)
+MC-L1,@SirCloaked,154K,,(no new upload since 2w),,,,
+MC-L1,@ForgeLabs,6.3M,3sRUyWxVeWA,100 Days in the Appalachian Mountains in Hardcore Minecraft,see watch csv,9d,3:02:09,
+MC-L1,@LockDownLife,2.47M,nTvnkOSC1P0,Can I Die In Minecraft's Safest Room? (again),see watch csv,3d,19:06,
+MC-L2,@xSyllo,109K,sFOKgob8IoI,Something in the Desert Is Hunting Me...,130K,8d,11:19,
+MC-L2,@Nefloq,63.1K,Lay8zUN_kp4,We Are No Longer at the Top of the Food Chain...,51K,5d,46:22,
+MC-L2,@Nefloq,63.1K,M8LAyAv1sBM,I Entered a World Where Dinosaurs Still Rule...,383K,2w,38:34,
+MC-L2,@ENF1NITY,20.3K,-v4WXp7WKco,Something Giant Is Stalking My Base in Minecraft...,13K,3d,33:53,
+MC-L2,@Jemariooo,52.8K,SEFPes6qs84,shiver me timbers,96K,2d,11:56,~1x median (~95K)
+MC-L2,@Jemariooo,52.8K,GQmfMG5mhNI,they're calling it the worst horror mod ever,81K,5d,10:11,
+MC-L2,@DooyMC,12.1K,JfItA54MFRE,I Drink Minecraft's Entire Ocean With A Straw...,62K,9d,28:03,no new upload
+MC-L2,@zachobuilds,880K,dBt0FmZ0kFc,"I got hired to watch over a server that doesn't exist...",4.6M,1y,30:50,old proof for S9 'hired' framing
+MC-L2,@al1craft.,1.7M,_7NVTLmJvjU,Searching For The Missing SCP,904K,2d,23:24,tab title differs from watch title 'SCP: VOID' (INFERRED title test); median of 10 ~1.0M
+MC-S1,@Mochiandpalstv,8.14K,S9hRQ_YNhFE,Never dig straight down…,93K,,short,1.7K -> 93K in 24h; 11x subs
+MC-S1,@Mochiandpalstv,8.14K,kbCqTfdW0IE,Who can stack the most on their head?,47,,short,just posted
+MC-S1,@CubeClash_09,29K,GuxoIOa8EBc,NOOB vs PRO: Who Survives the 1000-TON HYDRAULIC PRESS?!,3.6K,,short,new; S3 declining
+MC-S1,@HamsterWorker,92.6K,1_LN-Fs8d58,CAKE BUILD BATTLE - Noob vs Pro vs Hacker vs God,93K,,short,no new upload
+MC-S1,@megacascade,6.31K,rEHLN4v-Ad0,Purr-fect! Can a Giant Tuxedo Cat Hold On to Its Raw Cod?,5.8K,,short,newest; 12-Short median ~35K; Pig 489K stalled
+MC-S2,@GargamelLand,23.3K,hoDhQjoJKXw,Which Steve Can Stop a Giant Wrecking Ball?,25K,,short,
+MC-S2,@VOXCRASH,32.2K,U3kn7ZijFZc,Frog -> Froglight | Minecraft Factory | Satisfying Loop,29K,,short,newest
+MC-S2,@VOXCRASH,32.2K,UlrvL4OL2-0,"Steve vs 1,000+ Creepers | Minecraft Factory",140K,,short,
+MC-S2,@Blendverse3d,32.4K,dIWlHUtSCLQ,Can it make it to the end?,1.2M,,short,12-Short median ~200K
+MC-S2,@windiej,179K,IWwqQPOJR9g,Steve Vs Barber Realistic Hair Simulation,36K,,short,no new upload
+MC-S2,@craftlab3d,202K,fho64YZLnEo,Minecraft Steve Goes to JAIL,1.5M,,short,12-Short median ~647K -> 2.4x at 76 h = rule A explosive
+MC-S2,@craftlab3d,202K,7MCHTp_75UI,Minecraft Steve vs Dangerous Cannons,36K,,short,newest
+MC-S2,@ArtikAnimates,14.9K,SpPXpdS3TJY,Verity 0% vs 100% Soft Body,126K,,short,third-party skin - formula only
+MC-S2,@Squishy3D,681,ExFC5Mxeq70,Minecraft vs Real Life (wait for the Golden Carrot),30K,,short,no new upload
+MC-S2,@Enderg2,19.4K,eDMyeCQQe1c,Minecraft Vs Real Piston Head,63K,,short,newest; Ladder 77K -> 174.7K
+MC-S2,@3DAnimationBlender-17,493K,Skyk3oLMzzc,Upgrading the Wheel Until It Crushes 100 Steves!,273K,,short,12-Short median ~75K -> 3.6x at 44 h = rule A explosive
+MC-S2,@3DAnimationBlender-17,493K,Tqk-KBft_Bg,Pluto vs Every Size Steve! (Tiny to Colossal),7.6K,,short,newest; size-ladder copy weak
+X-S1,@MildlyElsewhere,119K,yTiEFmEi-9k,This Jellyfish Can't Feel a Thing,91K,,short,newest; 0.6x median (~153K)
+X-S1,@MildlyElsewhere,119K,r7maUSSkxmY,He Cut a Christmas Tree in the Forest Before Fire Season,130K,,short,65K -> 130K
+X-S1,@TheBuildingBox,39.5K,yIYeJ7D5Vis,Your Neighbor Cleevis Won't Stop Parking His Truck On Your Lawn,45K,,short,no new upload
+X-S1,@zackdfilms,29.9M,K3o3BdtXHVA,He Inherited A Possible Picasso,2M,,short,newest
+X-S1,@tektoexplains,36.6K,GTMMQSiFlgg,How to Build a Huge Sandcastle,1.9K,,short,newest; cold
+X-S1,@StumbleworkStudios,21.9K,yYWL0Xo6SLs,You Just Invented the Air Fryer | Ep #038,1K,,short,newest; cold
+X-S1,@Deconstructed_Animations,445K,rUwavcRWSNQ,Types of Medieval Castle Drawbridges - Type 3 of 3,274K,,short,no new upload
+X-S1,@explodedworks,18K,Lv8aTcYV_MI,How WiFi Actually Works (3D Animation),77K,22h,25:26,4.3x subs in <1 d; median of 12 long ~54K
+X-S1,@explodedworks,18K,dV5WhAYSmkQ,How Electricity Actually Works (3D Animation),334K,7d,30:21,

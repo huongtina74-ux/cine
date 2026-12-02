@@ -1,0 +1,29 @@
+# OBSERVED 2026-12-02 11:49-11:54 UTC: exact viewCount/publishDate from public watch pages (built-in browser, hl=en). views_1201 = 2026-12-01 ~11:50 UTC snapshot (exact) or rounded channel-tab text marked 'tab' (ESTIMATED). Gap ~24.0 h -> first true 24 h growth since 11-26. YouTube Data API unavailable (Blender MCP 9876 refused, 8th run); Algrow 401.
+lane,channel,video_id,title,published_utc,age_h,length_s,views_1201,views_1202,delta_24h,lifetime_per_day,trend_inferred
+MC-L2,al1,_7NVTLmJvjU,"Searching For The Missing SCP (watch-page title now 'SCP: VOID')",2026-11-29 12:00,71.8,1403,757299,902980,145681,301727,decelerating
+X-S1,Mildly Elsewhere,_t8anb4e8gs,"What If You Dug a 60-Foot Pool in Your Backyard?",2026-11-27 03:24,128.4,63,10653544,11081288,427744,2070812,decelerating
+X-S1,Mildly Elsewhere,8RoN7jxYNJM,"He Wrapped His Cabin in Foil Before a Wildfire",2026-11-26 13:00,142.8,72,5981033,6514638,533605,1094665,decelerating
+X-S1,Mildly Elsewhere,5cIBz5tByGU,"What Force-Feeding Does to a Duck's Liver",2026-11-27 14:10,117.7,63,1844966,1952013,107047,398157,decelerating
+X-S1,Mildly Elsewhere,yAJqB1SQL2A,"What If You Dug a Pickleball Court Under Your House?",2026-11-28 13:00,94.8,70,170356,177486,7130,44918,decelerating
+X-S1,Mildly Elsewhere,RQ9-goFC6p8,"How a Hole in Your Field Becomes a Grain Silo",2026-11-24 15:28,188.4,67,2474127,2510363,36236,319852,decelerating
+X-S1,Mildly Elsewhere,SkK1hoNocQY,"Why This Island Digs Tunnels Just for Crabs",2026-11-26 10:55,144.9,67,3.3M tab,3588019,~3.3M tab -> est,594247,n/a (no exact prior)
+X-S1,Mildly Elsewhere,yTiEFmEi-9k,"This Jellyfish Can't Feel a Thing",2026-11-30 15:14,44.6,61,,91897,new,49462,n/a (no exact prior)
+MC-S2,Blendverse 3D,dIWlHUtSCLQ,"Can it make it to the end?",2026-11-29 08:05,75.7,17,1141198,1214217,73019,384711,decelerating
+MC-S2,Craft Lab3D,fho64YZLnEo,"Minecraft Steve Goes to JAIL",2026-11-29 08:00,75.8,17,1.1M tab,1555039,~1.1M tab -> est,492159,n/a (no exact prior)
+MC-S2,3D Animation Blender,Skyk3oLMzzc,"Upgrading the Wheel Until It Crushes 100 Steves!",2026-11-30 16:00,43.8,32,190K tab,273235,~190K tab -> est,149622,n/a (no exact prior)
+MC-S2,3D Animation Blender,dh7igxQOUvk,"Mars vs Every Size Steve! (Tiny to Colossal)",2026-11-19 11:00,312.8,52,3452321,3679468,227147,282284,steady
+MC-S2,3D Animation Blender,b4ON-egqrL8,"How Many Earths to Destroy Giant Steve?",2026-11-21 10:30,265.3,34,1396448,1452990,56542,131429,decelerating
+MC-S2,VOXCRASH,XkHyNQOUxHc,"Creeper -> Cat Minecraft Factory Satisfying Loop",2026-11-21 13:00,262.8,25,1236519,1266235,29716,115625,decelerating
+MC-S2,Ender,3DIUjaoz-pI,"Minecraft Vs Real Ladder",2026-11-30 22:41,37.1,8,77K tab,174726,~77K tab -> est,112887,n/a (no exact prior)
+MC-S1,Mega Cascade,xmMMrL18ymI,"Can a Giant Pig Hold On to Its Beetroot All the Way Down?",2026-11-28 22:40,85.2,9,484K tab,489516,~484K tab -> est,137962,n/a (no exact prior)
+MC-S1,Mochi & Pals,adI3NguUD2k,"Who can build the best rocket?",2026-11-24 10:30,193.3,16,597811,604313,6502,75021,decelerating
+MC-S1,Mochi & Pals,S9hRQ_YNhFE,"Never dig straight down…",2026-12-01 11:15,24.6,8,1.7K tab,93475,~1.7K tab -> est,91257,n/a (no exact prior)
+MC-L1,PaYuDan,TE3HKysiFWw,"100 Days of Minecraft THE LOCUST Anomaly (Indonesian)",2026-11-22 07:50,244.0,1967,2451885,2576717,124832,253461,decelerating
+MC-L1,Dagar,4mjsOqlzvtU,"TRAPPED for 100 DAYS in a REALISTIC POOL (Spanish)",2026-11-23 19:03,208.8,1572,4060533,4108192,47659,472251,decelerating
+MC-L1,Forge Labs,3sRUyWxVeWA,"100 Days in the Appalachian Mountains in Hardcore Minecraft",2026-11-22 13:00,238.8,10928,2267303,2349862,82559,236138,decelerating
+MC-L1,Blazzy,5Ljyumvym-Y,"Minecraft but One Block Gets Realistic",2026-11-22 08:42,243.1,1436,773180,792376,19196,78218,decelerating
+MC-L1,LockDownLife,nTvnkOSC1P0,"Can I Die In Minecraft's Safest Room? (again)",2026-11-28 14:10,93.7,1145,498K tab,581972,~498K tab -> est,149118,n/a (no exact prior)
+MC-L1,SoyCubo,Z1qSqdYr6ZU,"I Survived 100 Days in ULTRA REALISTIC Minecraft Hardcore (Spanish)",2026-11-13 18:00,449.8,6624,2833968,2867617,33649,152997,decelerating
+MC-L1,Nacho,9E1S5TYE68o,"Minecraft but Every MINUTE Gets MORE REALISTIC (Spanish)",2026-11-18 22:25,325.4,1507,4010284,4051726,41442,298829,decelerating
+MC-L1,TechyCraft,piuPpaE03BM,"We Got REALISTIC BODIES in Minecraft!",2026-11-24 13:00,190.8,692,1097812,1113241,15429,140006,decelerating
+MC-L2,al1,MqXj6Co2UD4,"We Played THE UPDATED GOD MOD",2026-11-21 12:00,263.8,2028,874K tab,895047,~874K tab -> est,81420,n/a (no exact prior)
