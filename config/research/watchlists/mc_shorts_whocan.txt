@@ -1,8 +1,8 @@
 # MC-S1 Minecraft Shorts: dàn nhân vật gốc thi đấu "Who can…?" 3D Blender — competitor watchlist (rules: config/research/lane_research_rules.md, OWNER 2026-11-14)
 # Format: channel_id | name | handle | subs | joined | role (leader/new) | added | why
-# joined = YouTube About page 'Đã tham gia' read 2026-11-14 (OBSERVED). subs = latest OBSERVED value (public channel page, 2026-12-02 run; skipped channels keep older value); n/a = not yet measured (next daily run fills it).
+# joined = YouTube About page 'Đã tham gia' read 2026-11-14 (OBSERVED). subs = latest OBSERVED value (public channel page, 2026-12-03 run; skipped channels keep older value); n/a = not yet measured (next daily run fills it).
 # role: 'new' = added that day under rule B; next day it becomes 'leader' and follows the old-competitor rules.
-UC8BAM9FulzAucO3ENpk-yqA | Mochi & Pals | @Mochiandpalstv | 8.14K | 2026-10-15 | leader | added 2026-11-14 | 14/14 Shorts 'Who can...?', 2.92M + 2.76M, 9.79M channel views at 29 d; 'Never dig straight down…' 93,475 at 25 h (8 s, non-'Who can' warning hook) = 11x subs (OBSERVED 2026-12-02)
-UCRaGNwQG_rNsODhuKRZ4dlw | Cube Clash | @CubeClash_09 | 29K | 2026-11-05 | leader | added 2026-11-14 | NOOB vs PRO: Who Survives the <disaster>?, best 362K
-UCzrNmcdtcHJTq5uXdLe-f0w | HamsterWorker - Minecraft | @HamsterWorker | 92.6K | 2025-11-30 | leader | added 2026-11-14 | PIZZA BUILD BATTLE Noob vs Pro vs Hacker vs God 871K
-UC2gxGHtOkZgcYlFvsyfe_Eg | Mega Cascade | @megacascade | 6.31K | 2026-09-26 | leader | added 2026-11-14 | Does the Giant Villager Keep His Emerald? 2.67M
+UC8BAM9FulzAucO3ENpk-yqA | Mochi & Pals | @Mochiandpalstv | 8.22K | 2026-10-15 | leader | added 2026-11-14 | 14/14 Shorts 'Who can...?', 2.92M + 2.76M, 9.79M channel views at 29 d; 'Never dig straight down…' 93,475 at 25 h (8 s, non-'Who can' warning hook) = 11x subs (OBSERVED 2026-12-02); Never dig stalled at 100,953 / 49 h (OBSERVED 2026-12-03)
+UCRaGNwQG_rNsODhuKRZ4dlw | Cube Clash | @CubeClash_09 | 29.1K | 2026-11-05 | leader | added 2026-11-14 | NOOB vs PRO: Who Survives the <disaster>?, best 362K; pivoted to 'Can a $1 X Beat a $10 BILLION Y' 2.3K at 13 h (OBSERVED 2026-12-03)
+UCzrNmcdtcHJTq5uXdLe-f0w | HamsterWorker - Minecraft | @HamsterWorker | 93.1K | 2025-11-30 | leader | added 2026-11-14 | PIZZA BUILD BATTLE Noob vs Pro vs Hacker vs God 871K
+UC2gxGHtOkZgcYlFvsyfe_Eg | Mega Cascade | @megacascade | 6.33K | 2026-09-26 | leader | added 2026-11-14 | Does the Giant Villager Keep His Emerald? 2.67M; pivoted to 'Removed Herobrine?' 1.8K; Pig dead +1.6K/24h (OBSERVED 2026-12-03)

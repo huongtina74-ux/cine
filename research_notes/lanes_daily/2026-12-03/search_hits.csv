@@ -1,0 +1,30 @@
+# OBSERVED 2026-12-03 ~11:51-11:53 UTC: public YouTube search pages (hl=en, filter "This week" sp=EgIIAw), built-in browser. Shorts rows show no channel/age (YouTube hides them in search). Views/age text are rounded in search -> ESTIMATED except where re-measured on watch page (watch_resnapshot_24h.csv). 7 searches + 1 hashtag page.
+query,video_id,title,channel,views,age,length,note
+minecraft 100 days,c5Ij6Dl5n84,I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore,aCookieGod,1017337,3d,1:02:34,C exploding (0-15 d >=1M); S9 escalation
+minecraft 100 days,cagGqcWRx_A,100 Days - [Better On Bedrock],Luke TheNotable,694383,6d,40:01,modpack; subs not measured
+minecraft 100 days,9xpChf3ddHI,I Survived 100 Days in a FANTASY WORLD in Minecraft Hardcore,Suev,346542,5d,3:07:27,
+minecraft 100 days,0KBiFIv94yw,I Spent 100 Days on a Lucky Block Island in Minecraft,WelcominTV,247470,4d,1:31:06,
+minecraft 100 days,Kr32KScFnaM,I Spent 100 Days as SHADOW LEGENDARY TRAINER Pokémon Minecraft,Woocified,194211,4d,3:49:28,S2 role (third-party IP)
+minecraft 100 days,krY5qrfbqt4,I Survived 100 Days In The BOOK OF DRAGONS Minecraft Hardcore,Wilson,146678,4d,2:51:42,
+minecraft 100 days,NSM1nsJkh84,I Spent 100 Days in the NEW CRAZY CRAFT Remake,DefinitelyDead,135392,3d,3:59:45,
+minecraft 100 days,kAv6XAkOAtk,I Survived 100 Days as LETHAL APE in Minecraft!,MaxCraft,102599,6d,1:47:21,S2 role
+minecraft 100 days,OypMg2RHK2k,I Survived 100 Days as a CAVEMAN in Minecraft Hardcore [FULL MOVIE],Doublesal,87361,1d,4:24:21,S2 role
+minecraft 100 days,gGO02YJ-t54,100 Days TRAPPED in a ZOMBIE APOCALYPSE in Minecraft Hardcore,CoffeeFuelledGenius,76429,5d,2:43:01,S1 expired - weak
+minecraft 100 days,JEk7bWVV9xo,100 Days UNDERGROUND in Minecraft Bedrock,BowsMC,49573,22h,43:46,S3
+minecraft horror,mS_Hi_YbwLg,Why Is Nobody Talking About This Horror Mod…,Swayle,667400,3d,35:33,new S10 watching
+minecraft horror,w9u6c8YhT1c,We Played the Jerry HORROR MOD,LookOut1D and 3 more,781919,7d,24:37,third-party character
+minecraft horror,t5sYSa8G0Vw,it looked straight at me...,Vivilly,405861,4d,32:33,
+minecraft horror,6TtKkW6SMKs,"Minecraft, But RAGDOLL = SCARY",Pepper,391554,4d,26:02,
+minecraft horror,CVVYkVIFWKo,This Thing Shouldn't Exist in Minecraft...,Swayle,347680,4d,35:44,
+minecraft horror,RnS-irtabqs,The Minecraft Planets Mod... is Terrifying,Fantasy Friend,342487,6d,14:01,
+minecraft horror,xjI7iiUoTQs,a short minecraft horror rant,Rod,184488,1d,8:57,
+minecraft horror,UOfsFBF8DmI,A Viewer Sent Me Their Horror Mod...  I'm Done,Zaik,137275,3d,10:26,
+minecraft shorts who can,Z4d3Fmuf0Yc,Which Liquid Climbs the Highest in Minecraft?,Carrot Shorts,93523,27h (watch),36 s,prediction question; subs not measured
+minecraft shorts who can,DqMcn0w97AE,"Minecraft, But I Can't Trust Any Color!",,48K,short,,
+minecraft shorts who can,lkcHcH3Oud4,"IN THIS TOWN, YOU HAVE 60 SECONDS TO GET DIAMOND ARMOR!",,8.7K,short,,X-S1 S8 title leaking into MC Shorts
+minecraft satisfying physics,ZouOoYOzZ6g,What happens when you stack 4,096 blocks?,,49K,short,,
+minecraft satisfying physics,8jKmSrhFsAI,Minecraft Shields with Realistic Physics,,37K,short,,
+minecraft satisfying physics,jF5gqC4v9NI,The Most Satisfying Mysterious Bed Physics Simulation,,26K,short,,
+minecraft blender animation,,(0 results with week filter),,,,,
+how it works 3d animation,Lv8aTcYV_MI,How WiFi Actually Works (3D Animation),Exploded Works,190952,47h (watch),25:26,
+hashtag/minecraftshorts,,(5 old long videos only - hashtag page useless for discovery),,,,,
