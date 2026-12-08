@@ -1,0 +1,28 @@
+# OBSERVED 2026-12-08 ~11:49-11:51 UTC: 11 public YouTube searches (hl=en, filter "This week" sp=EgIIAw), built-in browser same-origin fetch. Shorts rows have no channel/age. Rounded text = ESTIMATED except rows re-measured in watch_resnapshot_5d.csv. Only rows >=150K kept.
+query,video_id,title,channel,views,age,length,note
+minecraft 100 days,1N0-0PYgr1g,I Survived 100 Days as a ROCK in Minecraft,EYstreem,893978,2d,1:10:16,* 13.9M subs old; S2 'as a [object]'
+minecraft 100 days,wXLtXtWMqoE,I Survived 100 Days as the ALPHA NIGHT FURY in Hardcore Minecraft!,Gazer,751035,2d,40:27,* third-party IP creature - formula only
+minecraft 100 days,FPwJJ3wSxVk,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN IN MINECRAFT,Tomatikk,389370,4d,58:16,watchlist
+minecraft 100 days,Au5Pn2ziDc0,I Survived 100 Days as a TNT GOD in Minecraft!,Ryguy v2,314599,3d,1:40:35,
+minecraft 100 days,HQtY13pp0TY,100 Days - [Backrooms],Larp TheNotable,318430,5d,40:00,
+minecraft 100 days,JEk7bWVV9xo,100 Days UNDERGROUND in Minecraft Bedrock,BowsMC,246488,5d,43:46,
+minecraft 100 days,CY2mS_XZItQ,I Survived 100 Days On A DESERTED ISLAND In Minecraft Hardcore!,Mozi,210560,2d,1:14:16,
+minecraft 100 days,OypMg2RHK2k,I Survived 100 Days as a CAVEMAN in Minecraft Hardcore [FULL MOVIE],Doublesal,217542,6d,4:24:21,
+minecraft 100 days,9kddk8fo28Q,I Survived 100 Days in Minecraft's COLDEST WORLD,Cryptozoology,176131,1d,1:14:14,
+minecraft survival full movie,Q2yOBzD7QqY,I Survived 10000 Days in Minecraft Hardcore [FULL MOVIE],aCookieGod,729119,5d,3:50:37,*
+minecraft survival full movie,b3WbX_30FMg,Minecraft Biggest Civilization: THE MOVIE,JoofyLooby,460539,1d,1:07:53,S10 crowd-sim family
+minecraft survival full movie,pHs3HzqhcBQ,Why Is Nobody Talking About This Horror Mod… (FULL MOVIE),Swaylemc,191673,3d,1:40:49,FULL MOVIE recut on 2nd channel
+minecraft horror,19vOjP2tW9Y,This Arachnophobia Mod Gave Me NIGHTMARES..,Vivilly,1003564,6d,23:24,* spider cluster
+minecraft horror,tcEz0bBBpRc,Minecraft's 'THE GOD' NEW Boss is TERRIFYING..,Vivilly,890988,3d,30:18,S8 revival
+minecraft horror,bVN5bXFlWu4,Something Wants You To Be A Good Boy...,LookOut2DD and 2 more,689453,2d,10:37,
+minecraft horror,WnUHVhWHZhI,It Was Bigger Than the Trees...,Swayle,409050,5d,26:53,S3 giant
+minecraft horror,vcKqSHPtWXA,3 Idiots Play The REAL ARACHNID Mod In Minecraft VR...,Vrumpo and 2 more,358510,4d,24:49,spider cluster
+minecraft horror,yg3uoVpHqiU,(crude title),AustonBluBoy,352456,3d,35:23,
+minecraft horror,7cnTXs-FFrk,This Arachnophobia Mod Is Way Too Realistic...,NotVixios,243208,5d,33:46,* spider cluster
+minecraft horror,TpqXpDl_Dqg,The Jupiter 2011 Incident Horror mod is DISTURBING..,Puff,230033,5d,41:00,analog-horror 'incident'
+minecraft horror,PAnN0nfw2jM,We played the new Minecraft spider mod... TS IS NO JOKE BRO...,kihec,191460,5d,25:57,spider cluster
+minecraft horror,F_4Kh7gQ4-o,I Gave This Horror Mod THRAGGPHOBIA,SuuperbroMC,185022,3d,16:58,phobia framing
+minecraft horror,Iw3kkjQoyrA,These Minecraft Horror Mods Are Actually INSANE,(short),797K,2d,,Shorts funnel for horror
+minecraft which one wins shorts,1y0c4YaLJ44,Who Is Gonna Win #onepunchman #minecraft,(short) Duplex_Editz,1399718,24h,0:29,* third-party anime edit - not our lane
+how it works 3d animation,u6iVcu-BDBE,How Fuel Is Actually Made From Crude Oil (3D Animation),Exploded Works,380091,3d,30:47,*
+how it works 3d animation,Lv8aTcYV_MI,How WiFi Actually Works (3D Animation),Exploded Works,592206,6d,25:26,*

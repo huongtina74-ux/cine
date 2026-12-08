@@ -1,0 +1,35 @@
+# OBSERVED 2026-12-08 ~11:50-11:52 UTC: 22 public channel pages (4 About + 18 Shorts/Videos tabs), hl=en, built-in browser same-origin fetch. Tab view text is rounded (ESTIMATED precision); exact values for starred rows in watch_resnapshot_5d.csv. Same-format median = median of the 10 newest items on the tab (ESTIMATED).
+lane,channel_handle,subs_1208,joined,video_id,title,views_text,age_text,note
+MC-L1,@aCookieGod,8.2M,2016-11-29,c5Ij6Dl5n84,I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore,1.5M,8d,* old channel (rule B no); S9
+MC-L1,@aCookieGod,8.2M,2016-11-29,Q2yOBzD7QqY,I Survived 10000 Days in Minecraft Hardcore [FULL MOVIE],729K,5d,* 3h50
+MC-L1,@aCookieGod,8.2M,2016-11-29,pWv62zmZkyI,"Minecraft, But The Weather Gets WORSE Every Minute",1.1M,2w,S9 escalation
+MC-L1,@Tomatikk01,92.8K,,FPwJJ3wSxVk,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN IN MINECRAFT,389K,4d,4.2x subs; ~1.5x 10-video median (~258K)
+MC-L1,@McDoubleAAron,84.3K,,NkO4IJ_O9rM,I Built the ULTIMATE Tree Farm in Minecraft Hardcore,131K,10d,below median
+MC-L2,@Swayle (UCS3Iac7JbyHzuXmYj34weRw),1.39M,2023-08-03,mS_Hi_YbwLg,Why Is Nobody Talking About This Horror Mod…,1.1M,8d,* old channel (rule B no); ~1.8x 10-video median (~640K)
+MC-L2,@Swayle,1.39M,2023-08-03,WnUHVhWHZhI,It Was Bigger Than the Trees...,409K,5d,giant entity (S3 family)
+MC-L2,@Vivilly,1.93M,2021-03-15,19vOjP2tW9Y,This Arachnophobia Mod Gave Me NIGHTMARES..,1.0M,7d,* S11 spider cluster; old channel
+MC-L2,@al1craft.,1.71M,,_7NVTLmJvjU,Searching For The Missing SCP (renamed from 'SCP: VOID'),1.4M,8d,* title changed again
+MC-L2,@al1craft.,1.71M,,ccFy14JyFsw,"""It's Smarter Than Us"" (collab with Swayle)",334K,1d,*
+MC-L2,@xSyllo,109K,,sFOKgob8IoI,Something in the Desert Is Hunting Me... (collab SirCloaked),140K,2w,no new upload
+MC-L2,@Nefloq,63.6K,,2A9O2vavHFQ,Something Is Lurking in the Pacific Northwest...,31K,3d,weak
+MC-S1,Carrot Shorts (UCBLFnQhDd0oDhVEBgutflwA),113K,2017-08-04,p-Oo-gfbOOw,Which Liquid Climbs the Stairs Fastest in Minecraft?,45K,,old channel; 10 newest 7.8K-45K = weak vs 113K subs -> not added
+MC-S1,@Mochiandpalstv,8.93K,,mvJT-fng5xw,Don't dig in the wrong spot…,555K,97h (watch),* 62x subs; ~6.8x 10-Short median (~81K); 'Don't' series: Don't dig straight up 81K; Don't jump without a water bucket 37K
+MC-S1,@Mochiandpalstv,8.93K,,U-5gAwETk9E,Who can beat the most zombies?,1.2K,,'Who can' weak
+MC-S1,@HamsterWorker,101K,,9KG0Qva18_0,BURGER BUILD BATTLE - Noob vs Pro vs Hacker vs God,909K,89h (watch),* 9x subs; ~5.1x 10-Short median (~178K); PIZZA 1.7M earlier = food subjects win
+MC-S1,@CubeClash_09,29.1K,,kUnfajMLDvM,NOOB vs PRO vs HACKER Accidentally Enter BLOX WORLD?!,1.6K,,channel collapsing (1.6K-6.3K)
+MC-S2,@craftlab3d,203K,,fho64YZLnEo,Minecraft Steve Goes to JAIL,3M,9d,* second wave +1.37M in 5 d
+MC-S2,@craftlab3d,203K,,EDRU7-Mzshw,Minecraft Steve vs Impossible Sword,68K,76h (watch),follow-ups weak (Hydraulic Press 920)
+MC-S2,@3DAnimationBlender-17,495K,,kOU9lxVebfE,Mercury vs Every Size Steve! (Tiny to Colossal),353K,67h (watch),* ~8x 10-Short median (~43K) = rule A explosive; S5
+MC-S2,@3DAnimationBlender-17,495K,,GyjqCFq9iuA,Uranus vs Every Size Steve!,252K,,
+MC-S2,@VOXCRASH,32.7K,,cDhAF1lZLYY,Sheep → Rainbow | Minecraft Factory | Satisfying Loop,389K,120h (watch),* 12x subs; ~1.8x median (~211K)
+MC-S2,@Enderg2,19.5K,,m6OGYNSHIVM,Minecraft Vs Real Fire Coral,210K,11d (watch),* 10.8x subs; ~4x median (~50K)
+MC-S2,@Blendverse3d,33.1K,,jdr729zsnps,Filling Minecraft Steve with 100000 Balls,419K,,
+X-S1,@MildlyElsewhere,123K,,fHHebrramms,He Fed the Wild Hogs While His Neighbors Shot Them,330K,48h (watch),* ~3.8x median (~87K) rule A explosive; S6
+X-S1,@MildlyElsewhere,123K,,OCquAzFlnMk,He Plugged His Drain in the Middle of a Flood,199K,,S6
+X-S1,@MildlyElsewhere,123K,,BKgZNiZI7Ls,What If You Dug a Hole Under Your Town? (+6 more 'Dug a Hole' 67K-189K),67K,,S9 saturated
+X-S1,@TheBuildingBox,40.7K,,dzaZ-O8Ho5c,How A Snow Drift In Your Backyard Turns to A Cave..,32K,,S5 weak
+X-S1,@zackdfilms,30M,,vHE_9gQSU1U,How Blocks Balance Past A Table's Edge,5.1M,39h (watch),*
+X-S1,@zackdfilms,30M,,oiU8ZD-gs-o,How An Elephant Trunk Works,4.2M,,
+X-S1,@tektoexplains,36.9K,,w0W_0esXfpo,How to Make Sea Water Drinkable,20K,,weak (3.5K-76K)
+X-S1,@explodedworks,29.3K,,u6iVcu-BDBE,How Fuel Is Actually Made From Crude Oil (3D Animation),380K,95h (watch),* 13x subs (long 31 min)
+X-S1,@explodedworks,29.3K,,Lv8aTcYV_MI,How WiFi Actually Works (3D Animation),592K,6d,* 20x subs; subs 19.8K -> 29.3K in 5 d

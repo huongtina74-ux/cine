@@ -18,7 +18,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 
 ## Nguyên tắc ngắn hạn / trend
 
-### S1 — Soft body "0% vs 100%" (thấy lần đầu 2026-11-13 · lần cuối 2026-12-01 · trạng thái: watching)
+### S1 — Soft body "0% vs 100%" (thấy lần đầu 2026-11-13 · lần cuối 2026-12-08 · trạng thái: watching)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** 3D Animation Blender "0% vs 100% Soft Body vs Steel Shredder" 5,7K (yếu); Blendverse "Soft 0% vs 99%" 13M (cũ). Thấy lại sau 3 vòng → giữ watching.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** không có Short "0% vs 100%" mới thắng (ArtikAnimates bản Verity 145K — IP bên thứ ba). Vòng 2 không thấy lại.
 - **Cập nhật 2026-12-01 (OBSERVED, trang công khai; cách vòng trước 5 ngày):** **sống lại ở dạng khác:** Blendverse "Can it make it to the end? 🟢" **1.141.198 sau 52 giờ (17 giây) ≈ 4,8× trung vị kênh (~236K)** — soft body vượt chướng ngại, keywords "soft body / satisfying / blender", **không phải Minecraft**. Khung "0% vs 100%" vẫn chết (ArtikAnimates 111K). Chuyển declining → watching cho dạng "vật mềm có vượt qua được không?".
 - **Cập nhật 2026-11-26 (OBSERVED, trang công khai):** không có bản soft body mới thắng (vòng 2 không thấy lại).
@@ -28,7 +29,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 
 - **Cập nhật 2026-11-17 (OBSERVED):** Blendverse "Soft 0% vs 99%" 8,68M → 9,5M. Nhưng các bản sau của ArtikAnimates chỉ 34K–138K, bản "Ice, Acid & Orbeez" 259K → khuôn đã bão hoà.
 
-### S2 — "Steve/Mob vs [X] FACTORY" (thấy lần đầu 2026-11-14 · lần cuối 2026-12-03 · trạng thái: hot)
+### S2 — "Steve/Mob vs [X] FACTORY" (thấy lần đầu 2026-11-14 · lần cuối 2026-12-08 · trạng thái: hot)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** **Craft Lab3D "Steve Goes to JAIL" nở lần 2: 1.651.757 → 3.017.538** (+273K/ngày TB, sau khi chỉ +97K/24 giờ ngày 4) → kết luận "spike-rồi-chết" hôm 03/12 là **sai, quá sớm**. VOXCRASH "Creeper → Cat" 1.722.261 (+86K/ngày TB, tăng từ +25K); "Sheep → Rainbow" **389.111 / 5 ngày = 12× sub**. Giữ hot.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Craft Lab3D "Steve Goes to JAIL" **1.651.757 / 100 giờ** (+96,7K/24 giờ — sụp từ ~+450K, đỉnh đã qua ở ngày 4); bản tiếp "Steve vs Dangerous Cannons" 212.908 / 28 giờ (14 giây). VOXCRASH "Steve → Enderman" 301.663 / 10 ngày, "Steve vs 1,000+ Creepers" 149.064 / 4 ngày; "Creeper → Cat" 1.291.212. 2 kênh có video ≥1M trong 2 tuần → nâng **hot**.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Craft Lab3D "Minecraft Steve Goes to JAIL" **1.555.039 sau 76 giờ** (17 giây) ≈2,4× trung vị 12 Short (~647K), 7,7× sub → **bùng nổ 5 ngày đầu (luật A)**; ~+450K/24 giờ (ESTIMATED, tab hôm qua "1,1M") — **không giảm** như Blendverse. Thuộc họ "Steve vs [cỗ máy/quy trình]" của kênh (INFERRED, chưa xem video). VOXCRASH "Creeper → Cat" +29,7K/24 giờ (giảm), Short mới "Frog → Froglight" 29K.
 - **Cập nhật 2026-12-01 (OBSERVED, trang công khai; cách vòng trước 5 ngày):** VOXCRASH "Creeper → Cat" 802K → **1.236.519** (+434K/5 ngày, ~87K/ngày, **không giảm** — đuôi dài của loop). Short mới "Steve vs 1,000+ Creepers" 119K, "Steve → Enderman" 294K. Craft Lab3D "Steve Goes to JAIL" 1,1M (~1,7× trung vị, không phải factory).
@@ -48,7 +50,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Cập nhật 2026-11-18 (OBSERVED):** Windie Short mới nhất "Steve Vs Realistic Shower" 33K; "Steve Vs Villager" 789K.
 - **Evidence (OBSERVED 2026-11-17):** Windie 3D "Testing Realistic Armour Against Mobs" 9M (Short mới thứ 8), 31× trung vị; Blendverse "Realistic Chain Armor Simulation" 43M (cũ).
 
-### S4 — "Minecraft Vs Real [vật phẩm]" (thấy lần đầu 2026-11-18 · lần cuối 2026-12-03 · trạng thái: watching)
+### S4 — "Minecraft Vs Real [vật phẩm]" (thấy lần đầu 2026-11-18 · lần cuối 2026-12-08 · trạng thái: watching)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Ender "Minecraft Vs Real Fire Coral" **210.117 / 11 ngày = 10,8× sub**, ≈4× trung vị 10 Short (~50K) → luật A. "Real Barrier" dừng hẳn (340.176, +181/ngày). Giữ watching (1 kênh).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Ender "Minecraft Vs Real Barrier" **339.272 / 6,8 ngày = 17× sub** (19,4K), "Real Ladder" 189.807 / 61 giờ = 9,8× sub (+15K/24 giờ, đã chậm), "Real Fire Coral" 209K (tab). Squishy3D "wait for the Golden Carrot" 30K = 44× sub (681 sub). 2 kênh nhỏ có view ≫ sub. Giữ watching (chưa có video ≥1M).
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Ender "Minecraft Vs Real Ladder" 77K → **174.726 sau 37 giờ** (8 giây) ≈1,5× trung vị (~120K), 9× sub; Short mới "Piston Head" 63K. Thấy lại → declining → watching.
 - **Cập nhật 2026-12-01 (OBSERVED, trang công khai; cách vòng trước 5 ngày):** Ender 3 Short mới nhất 45K–77K (Ladder, Sticks, Quartz Pillar); Squishy 3D đứng yên. Hạ xuống declining.
@@ -58,7 +61,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Evidence (OBSERVED 2026-11-18):** Ender (@Enderg2, 18,8K sub) "Minecraft Vs Real Key" 486K sau 3 ngày = 26× sub; Trident 212K, Beacon 203K. Cùng hướng với trend "ULTRA REALISTIC" ở MC-L1 (SoyCubo 1,92M/4 ngày). Squishy 3D làm cùng chủ đề nhưng chỉ 4–108K → cách làm quyết định, không chỉ chủ đề.
 - **Bản lề (INFERRED):** Short rất ngắn (~8 giây) đặt vật phẩm khối cạnh phiên bản thật, loop. Ta làm với vật phẩm/mascot gốc của ta: "[Mascot] Block Vs Real [Mascot]".
 
-### S5 — "Tiny → Colossal" / Steve vs hành tinh (thấy lần đầu 2026-11-24 · lần cuối 2026-12-03 · trạng thái: hot)
+### S5 — "Tiny → Colossal" / Steve vs hành tinh (thấy lần đầu 2026-11-24 · lần cuối 2026-12-08 · trạng thái: hot)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** 3D Animation Blender "Mercury vs Every Size Steve!" **353.965 / 67 giờ ≈ 8× trung vị 10 Short (~43K)** → luật A bùng nổ; "Mars vs Every Size Steve" 4.715.628 (+168K/ngày TB ở ngày 19); "How Many Earths" 1,74M. Giữ hot.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Mars vs Every Size Steve" 3.873.948 (+194K/24 giờ ở ngày 14, giảm nhẹ từ +227K); "How Many Earths" 1.507.973 (+55K, phẳng); "Pluto vs Every Size Steve" tab 300K (hôm qua ghi 7,6K — cần chụp lại watch page). Uranus 9,7K, Neptunes 33K → bản hành tinh thứ N đa số thua. Giữ hot.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Mars vs Every Size Steve" 3.452.321 → 3.679.468 (**+227K/24 giờ ở ngày 13, ổn định**) — đuôi dài nhất cả 5 ngách. Nhưng bản chép mới "Pluto vs Every Size Steve" 7,6K; "How Many Earths" +56,5K (giảm). Giữ hot.
 - **Cập nhật 2026-12-01 (OBSERVED, trang công khai; cách vòng trước 5 ngày):** "Mars vs Every Size Steve" 2,36M → **3.452.321 (+1,09M/5 ngày, ~218K/ngày — tăng tốc** so với 182K/ngày). Nhưng câu hỏi đếm tắt nhanh: "How Many Earths" 1,07M → 1,40M (65K/ngày, giảm từ 274K); "How Many Suns" 210K → 328K; "How Many Saturns" 36K; Gargamel chép "How Many to Balance Enderman?" 1,2K. Kênh chuyển sang "Upgrading the Wheel Until It Crushes 100 Steves!" 190K. → nguồn view dài hạn là **thang kích thước + hành tinh**, không phải bản đếm (sửa lại kết luận 26/11, INFERRED).
@@ -68,13 +72,15 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Evidence (OBSERVED 2026-11-24):** 3D Animation Blender "Mars vs Every Size Steve! (Tiny to Colossal)" 1,8M; "How Many Earths to Destroy Giant Steve?" 562K; các bản "Tiny vs Colossal… Eating Planets" chỉ 33–50K. Mới 1 kênh → watching.
 - **Bản lề (INFERRED):** thang kích thước tăng dần + va chạm cuối = loop tự nhiên. Làm với mascot gốc, không dùng Steve/Pac-Man.
 
-### S6 — "Can it make it to the end?" — vật mềm vượt chướng ngại (thấy lần đầu 2026-12-01 · lần cuối 2026-12-03 · trạng thái: declining)
+### S6 — "Can it make it to the end?" — vật mềm vượt chướng ngại (thấy lần đầu 2026-12-01 · lần cuối 2026-12-08 · trạng thái: declining)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Blendverse "Can it make it to the end?" 1.353.229 (+25K/ngày TB, nhích lại từ +12,5K). Chưa có kênh khác. Giữ declining.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Blendverse "Can it make it to the end?" 1.226.763 (+12,5K/24 giờ — chết ở ngày 4). Không kênh thứ 2 → **declining**.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Blendverse "Can it make it to the end?" 1.141.198 → 1.214.217 (**+73K/24 giờ, sụp** so với ~530K/ngày của 52 giờ đầu). Vẫn 1 video → giữ watching.
 - **Evidence (OBSERVED 2026-12-01, watch page):** Blendverse 3D "Can it make it to the end? 🟢" 1.141.198 sau 52 giờ, 17 giây, ≈4,8× trung vị kênh, 35× sub. Không có từ khoá Minecraft (soft body chung).
 - **Bản lề (INFERRED):** câu hỏi có/không + đường đi có chướng ngại = người xem cổ vũ đến giây cuối; 17 giây → loop. Ta làm "Can [mascot gốc] make it to the end?" với soft body của mascot — cầu nối với MC-S1 S5 (dự đoán vật lý).
 
-### S7 — "Upgrading the [vật] Until It Crushes 100 [mob]" — thang nâng cấp (thấy lần đầu 2026-12-02 · lần cuối 2026-12-03 · trạng thái: watching)
+### S7 — "Upgrading the [vật] Until It Crushes 100 [mob]" — thang nâng cấp (thấy lần đầu 2026-12-02 · lần cuối 2026-12-08 · trạng thái: declining)
+- **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** "Wood to Netherite Giant Spring Mousetrap vs 6 Mobs" 19K; "Tiny to COLOSSAL Wrecking Balls" 25K → thang nâng cấp không lặp lại được thành công → hạ **declining**.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Upgrading the Wheel Until It Crushes 100 Steves!" 280.996 / 68 giờ (+7,8K/24 giờ — dừng hẳn ở ~3,7× trung vị). Kênh chưa làm bản tiếp. Giữ watching.
 - **Evidence (OBSERVED 2026-12-02, watch page):** 3D Animation Blender "Upgrading the Wheel Until It Crushes 100 Steves!" **273.235 sau 44 giờ** (32 giây) ≈3,6× trung vị 12 Short (~75K) → bùng nổ 5 ngày đầu (luật A). Cùng kênh, Short thang kích thước mới "Pluto" chỉ 7,6K.
 - **Vì sao thắng (INFERRED, chỉ tiêu đề + số liệu):** mỗi lần nâng cấp là một "cấp độ" có thể đoán trước, mục tiêu đếm được (100 nhân vật) → người xem chờ cấp cuối. Là họ hàng của S5 (thang tăng dần) nhưng thay hành tinh bằng vật được nâng cấp.
