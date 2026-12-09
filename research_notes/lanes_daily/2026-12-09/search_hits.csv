@@ -1,0 +1,38 @@
+# OBSERVED 2026-12-09 ~11:49-11:52 UTC: 13 public YouTube searches (hl=en, filter "This week" sp=EgIIAw), built-in browser same-origin fetch. View/age text is rounded (ESTIMATED precision) except rows re-measured in watch_resnapshot_24h.csv (*). Shorts rows carry no channel in search; channel added where the watch page was opened. Only notable rows kept.
+query,video_id,title,channel,views,age,length,note
+minecraft 100 days,CY2mS_XZItQ,I Survived 100 Days On A DESERTED ISLAND In Minecraft Hardcore!,Mozi,253942,3d,1:14:16,L1 S3
+minecraft 100 days,Au5Pn2ziDc0,I Survived 100 Days as a TNT GOD in Minecraft!,Ryguy v2,332446,4d,1:40:35,L1 S2
+minecraft 100 days,9kddk8fo28Q,I Survived 100 Days in Minecraft's COLDEST WORLD,Cryptozoology,212516,2d,1:14:14,L1 S3
+minecraft 100 days,68M_oR_rP7Y,Surviving 100 Days On a WATERFALL In Hardcore Minecraft,KnightMC,108279,6d,2:55:16,watchlist
+minecraft 100 days,ZS10CkbeiKM,Fall Asleep While I Survive 100 Days Underground in Minecraft,MuffinatorMan,80106,6d,3:12:21,sleep-aid 100 days (candidate)
+I survived 100 days as a minecraft,1N0-0PYgr1g,I Survived 100 Days as a ROCK in Minecraft,EYstreem,1019231,3d,1:10:16,* L1 S2
+I survived 100 days as a minecraft,wXLtXtWMqoE,I Survived 100 Days as the ALPHA NIGHT FURY in Hardcore Minecraft!,Gazer,849085,3d,40:27,* third-party IP creature - formula only
+I survived 100 days as a minecraft,9wutDKkUhzk,I Survived 100 Days as a Cursed DEMIGOD in Cisco's ULTIMATE RPG..,Phantom,107422,2d,2:06:23,L1 S2
+minecraft survival full movie,Q2yOBzD7QqY,I Survived 10000 Days in Minecraft Hardcore [FULL MOVIE],aCookieGod,784196,6d,3:50:37,*
+minecraft survival full movie,b3WbX_30FMg,Minecraft Biggest Civilization: THE MOVIE,JoofyLooby,570118,2d,1:07:53,L1 S10
+minecraft survival full movie,tDKKI0Tb0KA,Surviving Minecraft's Realistic Winter Mod [FULL MOVIE],Huge Deer,124315,5d,3:55:32,L1 S4
+minecraft survival full movie,pHs3HzqhcBQ,Why Is Nobody Talking About This Horror Mod... (FULL MOVIE),Swaylemc,207882,4d,1:40:49,L2 S10
+minecraft horror,nABINB9lMc0,Minecraft's NEW Fallen Angel Mod Is DISTURBING... (watch page: 'Minecraft Has Something WORSE Than THE GOD...'),Swayle,209985,14h,32:59,* L2 S8; title A/B
+minecraft horror,jbzyr6-v5VI,This Horror Mod Combined Two Of My WORST Fears...,Muffinz,54483,2d,44:16,L2 S11
+minecraft horror,7cnTXs-FFrk,This Arachnophobia Mod Is Way Too Realistic...,NotVixios,293953,6d,33:46,L2 S11
+minecraft horror,vcKqSHPtWXA,3 Idiots Play The REAL ARACHNID Mod In Minecraft VR...,Vrumpo and 2 more,397563,5d,24:49,L2 S11
+minecraft horror,PAnN0nfw2jM,This New Minecraft Spider Mod WILL GIVE YOU NIGHTMARES...,kihec,201884,6d,25:57,L2 S11
+minecraft horror,XMue_PbLDuQ,I Found Something Terrifying in the Dinosaur Wasteland,Buodq,139117,6d,29:15,L2 S5
+minecraft horror,OTaWBpWW474,This NEW Horror Mod is SO Intelligent It's TERRIFYING...,Chiefxd,146539,6d,40:36,
+minecraft horror,zEhpKXhzdWA,FroggyDude & Grox Play FroggyDude HORROR MOD,FroggyDude Extra and 2 more,1358055,7d,19:05,* L2 S12 creator-as-monster
+minecraft horror mod,n6LePBcvqIg,LookOut3D Plays a LookOut3D HORROR MOD,LookOut1D and 2 more,405657,1d,12:45,L2 S12
+who can minecraft #shorts,qJ_vru4-lm8,Which Liquid Finishes First in Minecraft?,(short),35K,2d,,S5-ish
+don't minecraft #shorts,gl-zNoOV_Xs,Never Trust a Minecraft Pig,(short) Catkin Craft,173871,2d,0:46,* S1 S6
+minecraft blender physics #shorts,15qk1atUUNE,Satisfying Blender 3D Minecraft Kinetic Loop,(short),43K,18h,,
+minecraft blender physics #shorts,7p0kcB-iQiM,Which One Has the Best Physics on Alex?,(short),44K,1d,,
+every size steve,F7WN7RcWP-I,1 to 10000 Hearts VS Giant Steve #minecraft #teardown,(short) Voxelizer,901682,1d,0:28,* S2 S8; 932 subs
+every size steve,q2AqfnPdMB0,1 to 10000 Golden Apples VS Giant Steve #minecraft #teardown,(short) Voxelizer,490977,15h,0:28,* S2 S8
+every size steve,apsWwGEVQuc,Which Steve Fits In The Yellow Box?,(short) Yam Technology,269499,20h,0:06,* S1 S5
+every size steve,alwPmV8WFpY,Which Mob Fits Through Steve's Door?,(short),39K,20h,,S1 S5
+how it actually works 3d animation,tt9U3MjpTm0,How Phone Signal Actually Works (3D Animation),Exploded Works,74620,22h,29:51,X S3
+how it actually works 3d animation,u6iVcu-BDBE,How Fuel Is Actually Made From Crude Oil (3D Animation),Exploded Works,414882,4d,30:47,*
+how it works 3d #shorts,sYCcJXpu1M0,How a 3D printer actually works,(short),1.5K,7d,,copycat topic weak
+1 to 10000 vs giant steve,n_UXTeMZaXc,How Many Axes Will Destroy Giant Steve? #minecraft #teardown,(short) CuBerry Gaming,466618,2d,0:24,* S2 S8
+minecraft teardown shorts,gST3YuB0jfk,Which Earth Will Destroy All Zombies? #minecraft #teardown,(short) CuBerry Gaming,598810,15h,0:31,* S2 S8
+minecraft teardown shorts,GBdFKyIVBFE,Tiny to Colossal Earth VS Creepers! #minecraft #teardown,(short) TeardownTown,217585,2d,0:29,* S2 S5
+minecraft teardown shorts,VKSBXFtHruk,Small to Giant Sun VS Zombies! #minecraft #teardown,(short) TeardownTown,178K,1d,,S2 S5

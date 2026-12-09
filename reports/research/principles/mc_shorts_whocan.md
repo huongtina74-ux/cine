@@ -14,7 +14,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata/thumbnail.
 
 ## Nguyên tắc ngắn hạn / trend
 
-### S1 — Thi đấu/xây dựng có người thắng (thấy lần đầu 2026-11-04 · lần cuối 2026-12-08 · trạng thái: hot)
+### S1 — Thi đấu/xây dựng có người thắng (thấy lần đầu 2026-11-04 · lần cuối 2026-12-09 · trạng thái: hot)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** HamsterWorker "BURGER BUILD BATTLE" **1.066.073 / 4,7 ngày (+156,6K/24 giờ)** — vượt 1M, vẫn mạnh. Tab: PIZZA 1,7M, STEVE STATUE 2,9M, GOLEM 1,5M, HULK 1,1M; SPONGEBOB (mới) chỉ 82K → đồ ăn/đồ vật chung thắng, IP nhân vật thua (khẳng định lại). Giữ hot.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** HamsterWorker "BURGER BUILD BATTLE 🍔 - Noob vs Pro vs Hacker vs God" **909.507 / 89 giờ** (38 giây) = 9× sub (101K), ≈5× trung vị 10 Short (~178K) → **luật A bùng nổ**. Cùng kênh PIZZA 1,7M → **chủ đề đồ ăn** thắng rõ so với IP (SpongeBob 49K, Spider-Man 73K). Lên **hot**.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mochi "Who can stack the most on their head?" 14K (tab, ~2 ngày); HamsterWorker "CAKE BUILD BATTLE" 105K, "STAR WARS" 162K (tab). Không có bản "Who can" mới ≥1M. Giữ watching.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mochi & Pals tiếp tục nguội: "rocket" +6,5K/24 giờ, trung vị 12 Short ~110K (ESTIMATED). Kênh rẽ khung: "Never dig straight down…" (8 giây, không phải "Who can") 1,7K → **93.475 sau 25 giờ** = 11× sub, cao hơn 4 tập "Who can" gần nhất. Hạ hot → watching (INFERRED: khung "Who can" mỏi sau 7 tuần).
@@ -38,7 +39,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata/thumbnail.
 - **Evidence (OBSERVED 2026-11-17):** HamsterWorker 3 bản "statue" trong 8 Shorts mới nhất: Steve Statue 2,7M (36× trung vị), Golem Statue 1,2M, Iron-Man Statue 529K.
 - **Bản lề (INFERRED):** đề bài là một vật thể nhận ra ngay; 4 cấp độ tay nghề tạo nhịp leo thang và twist ở cấp cuối. Ta dựng tượng/đồ vật gốc, dàn nhân vật gốc.
 
-### S3 — "NOOB vs PRO: Who Survives the [THIÊN TAI]?" đang chững (thấy lần đầu 2026-11-14 · lần cuối 2026-12-08 · trạng thái: declining)
+### S3 — "NOOB vs PRO: Who Survives the [THIÊN TAI]?" đang chững (thấy lần đầu 2026-11-14 · lần cuối 2026-12-08 · trạng thái: expired)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Khung "NOOB vs PRO: Who Survives…" không thấy lại (Cube Clash đã sụp). Câu hỏi "Who Survives?" sống lại nhưng ở dạng mới không có nhãn Noob/Pro → tách thành **S7**. S3 → **expired**.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Cube Clash sụp: 10 Short mới nhất 1,6K–89K, mới nhất 1,6K–6,3K; "$1 MIRROR vs Space Laser" 6.394 / 5,5 ngày. Giữ declining (đề xuất expired vòng sau nếu không hồi).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Cube Clash tự bỏ khung: Short mới nhất là "Can a $1 MIRROR Beat a $10 BILLION Space Laser?!" 2.309 / 13 giờ; "HYDRAULIC PRESS" 13K. Giữ declining; nếu vòng sau không có bản NOOB vs PRO mới → expired.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Cube Clash "NOOB vs PRO: Who Survives the 1,000-TON HYDRAULIC PRESS?!" 3,6K (mới); "60 SECONDS" TORNADO 13K. Tiếp tục declining.
@@ -56,7 +58,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata/thumbnail.
 - **Evidence (OBSERVED 2026-11-18):** Loser.mp4 "Who Can Build The Best Hide and Seek Spot in Minecraft?" (1h06) 99,7K sau 1 ngày. Mochi & Pals: "highest treehouse" 1,8M → 1,9M, "best house" 3,1M → 3,2M; 4 Short mới nhất 4,3K–238K (còn mới, chưa kết luận).
 - **Bản lề (INFERRED):** đề "Who can build the best [chỗ trốn / nơi an toàn]" có thể dùng cho Shorts của dàn nhân vật gốc, kết bằng một mối đe doạ thử thách công trình.
 
-### S5 — Câu hỏi dự đoán vật lý với mob khổng lồ ("Does a Falling Giant X Keep Its Y?") (thấy lần đầu 2026-11-26 · lần cuối 2026-12-03 · trạng thái: declining)
+### S5 — Câu hỏi dự đoán vật lý với mob khổng lồ ("Does a Falling Giant X Keep Its Y?") (thấy lần đầu 2026-11-26 · lần cuối 2026-12-09 · trạng thái: watching)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Yam Technology "Which Steve Fits In The Yellow Box?" **269.499 / 20 giờ** (6 giây); "Which Mob Fits Through Steve's Door?" 39K / 20 giờ (kênh khác). Câu hỏi dự đoán vật lý thấy lại → declining → **watching**.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Không kiểm Mega Cascade vòng này (vòng 1 không thấy lại).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mega Cascade "Pig" 491.108 (+1,6K/24 giờ, chết). Kênh chuyển sang "Removed Herobrine? He's Right Here…" 1,8K. Các bản S5 gần nhất 8,7K–36K → hạ **declining**.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mega Cascade "Pig" 489.516 (+~5K/24 giờ, đã dừng). 6 Short mới nhất cùng khung chỉ 5,8K–36K ("Tuxedo Cat" 5,8K, "Ender Dragon" 8,5K) → lặp mob khác không cứu được. Giữ watching nhưng ghi rõ: thắng 2 lần rồi tắt.
@@ -64,9 +67,15 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata/thumbnail.
 - **Evidence (OBSERVED 2026-11-26, tab Shorts):** Mega Cascade "Does a Falling Snow Golem Take Its Snowball Down With It?" **403K → 843K trong ~24 giờ** (nở muộn), ≈18× trung vị 12 Short (~48K, ESTIMATED), 140× sub. Bản cùng khung "Where Does the Cake Go When a Giant Panda Falls?" 254K. Các bản khác 1,8K–78K.
 - **Bản lề (INFERRED):** câu hỏi có/không về vật lý + vật khổng lồ rơi → người xem đoán trước, xem để kiểm. Ghép vào "Who can…?": "Who can catch the falling giant [mascot]?" — ending là màn rơi thật.
 
-### S6 — "Never [hành động nguy hiểm quen thuộc]…" — Short cảnh báo 8 giây (thấy lần đầu 2026-12-02 · lần cuối 2026-12-08 · trạng thái: hot)
+### S6 — "Never [hành động nguy hiểm quen thuộc]…" — Short cảnh báo 8 giây (thấy lần đầu 2026-12-02 · lần cuối 2026-12-09 · trạng thái: hot)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Mochi "Don't dig in the wrong spot…" 572.425 (+17K/24 giờ — gần dừng ở ngày 5). Khung lan sang kênh khác: Catkin Craft (151K sub) "Never Trust a Minecraft Pig 💀" 173.871 / 64 giờ; Yam Technology "Never Shoot an Iron Golem! 🏹💀" 128K. 3 kênh, chưa bản nào ≥1M. Giữ hot (đã có ≥2 kênh — không còn phụ thuộc quy ước "1 kênh").
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Mochi & Pals **thắng lần 2**: "Don't dig in the wrong spot…" **555.236 / 97 giờ** (13 giây) = **62× sub** (8,93K), ≈6,8× trung vị 10 Short (~81K) → luật A. Kênh đã làm thành series: "Don't dig straight up…" 81K, "Don't jump without a water bucket…" 37K, "Never dig straight down…" 130.478 (+5,9K/ngày TB). Tập "Who can" mới nhất chỉ 1,2K. **watching → hot** (1 kênh nhưng ≥3 video cùng khung, 2 thắng — theo quy ước đang chờ owner duyệt).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mochi "Never dig straight down…" 100.953 / 49 giờ (+7,5K/24 giờ → đã dừng ở ~1× trung vị). Một lần, không phải outlier. Giữ watching, chưa kênh thứ 2.
 - **Evidence (OBSERVED 2026-12-02, watch page):** Mochi & Pals "Never dig straight down…" 93.475 sau 25 giờ, 8 giây, 11× sub (8,14K); cùng kênh các tập "Who can" mới nhất 54K–88K.
 - **Vì sao thắng (INFERRED, chỉ tiêu đề + số liệu):** lời cảnh báo mọi người chơi Minecraft đều biết → người xem chờ "chuyện gì xảy ra"; 8 giây → loop. Không cần dàn nhân vật thi đấu.
 - **Bản lề (INFERRED):** giữ dàn nhân vật gốc, nhưng thêm dạng "Never [X]…" — 1 nhân vật phạm luật, hậu quả vật lý ở giây cuối. Cầu nối với S5 (dự đoán vật lý).
+
+### S7 — "Who Survives? / [Đồ vật] vs 3 [nhân vật giống nhau]" — bẫy vật lý 6–8 giây (thấy lần đầu 2026-12-09 · lần cuối 2026-12-09 · trạng thái: hot)
+- **Evidence (OBSERVED 09/12, watch page + tab Shorts):** Yam Technology (@YamTechnology, 131K sub, Joined 14/11/2023 — kênh cũ, không phải luật B): "Cookie vs 3 Steves: Who Survives? 🍪😱" **2.644.847 / 6,9 ngày (7 giây) = 20× sub**; "Who Falls Off The Bridge First? 💧😱" **1.490.122 / 5,5 ngày (8 giây)**; tab: "3 Steves vs Giant Cookie!" 1,8M, "Putting 3 Steves in a Box!" 1,6M, "Can 3 Steves Survive The Hammer?" 1,1M; mới: "Who Survives The Bridge?" 259.129 / 43 giờ. Trung vị 14 Short mới nhất ≈190K (ESTIMATED) → Cookie ≈14× trung vị → **luật A**. 1 kênh nhưng ≥5 video ≥1M trong ~2 tuần.
+- **Vì sao thắng (INFERRED, chưa xem video):** 3 nhân vật giống hệt nhau đứng sẵn → người xem đoán "ai sống" ngay khung đầu; 6–8 giây nên loop nhiều lần; đồ vật vô hại phóng to (bánh quy, cái hộp) tạo bất ngờ hài. Không cần dàn nhân vật có tính cách → sản xuất nhanh.
+- **Bản lề cho ta (INFERRED):** "Who Survives the [đồ vật gốc khổng lồ]?" với 3 nhân vật gốc của ta, mỗi người một tư thế/khối khác nhau (đó là chỗ để đoán), 7 giây, kết bằng 1 người sống sót + biểu cảm. Không dùng Steve.

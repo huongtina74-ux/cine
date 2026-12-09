@@ -1,0 +1,44 @@
+# OBSERVED 2026-12-09 11:48-11:53 UTC: exact viewCount/publishDate from public watch pages (built-in browser same-origin fetch, hl=en, ~2.5-3 s/page). views_1208 = 2026-12-08 ~11:47-11:53 UTC exact snapshot -> TRUE ~24 h delta (delta_24h). avg_per_day_5d = previous 12-03->12-08 average (ESTIMATED). trend = INFERRED (delta_24h vs 5-day avg, +-15%). YouTube Data API unavailable (Blender MCP 9876 refused, 11th run); Algrow 401.
+lane,channel,video_id,published_utc,age_h,length_s,views_1208,views_1209,delta_24h,avg_per_day_5d_prev,lifetime_per_day,trend_inferred,handle,subs_1209,title
+MC-S1,Mochi & Pals,mvJT-fng5xw,2026-12-04 11:00,120.8,13,555236,572425,17189,,113733,,,,Don't dig in the wrong spot…
+MC-S1,HamsterWorker - Minecraft,9KG0Qva18_0,2026-12-04 19:07,112.7,38,909507,1066073,156566,,227073,,,,BURGER BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S2,3D Animation Blender,kOU9lxVebfE,2026-12-05 16:50,91.0,52,353965,406199,52234,,107170,,,,Mercury vs Every Size Steve! (Tiny to Colossal)
+MC-S2,Craft Lab3D,fho64YZLnEo,2026-11-29 08:00,243.8,17,3017538,3098076,80538,273156,304974,decelerating,,,Minecraft Steve Goes to JAIL
+MC-L2,Vivilly,19vOjP2tW9Y,2026-12-01 19:00,184.8,1404,1003614,1020587,16973,,132546,,,,This Arachnophobia Mod Gave Me NIGHTMARES..
+MC-L1,EYstreem,1N0-0PYgr1g,2026-12-06 01:00,82.8,4216,894508,1019231,124723,,295404,,,,I Survived 100 Days as a ROCK in Minecraft
+X-S1,Exploded Works,u6iVcu-BDBE,2026-12-04 13:00,118.8,1847,380269,414882,34613,,83812,,,,How Fuel Is Actually Made From Crude Oil (3D Animation)
+X-S1,Mildly Elsewhere,fHHebrramms,2026-12-06 12:04,71.7,68,330357,429415,99058,,143655,,,,He Fed the Wild Hogs While His Neighbors Shot Them
+X-S1,Mildly Elsewhere,8RoN7jxYNJM,2026-11-26 13:00,310.8,72,8996891,9323945,327054,391119,719978,decelerating,,,He Wrapped His Cabin in Foil Before a Wildfire
+X-S1,Mildly Elsewhere,_t8anb4e8gs,2026-11-27 03:24,296.4,63,12869093,13330194,461101,299083,1079344,accelerating,,,What If You Dug a 60-Foot Pool in Your Backyard?
+MC-S2,3D Animation Blender,dh7igxQOUvk,2026-11-19 11:00,480.8,52,4715628,4859489,143861,168336,242565,flat,,,Mars vs Every Size Steve! (Tiny to Colossal)
+MC-S2,VOXCRASH,XkHyNQOUxHc,2026-11-21 13:00,430.8,25,1722261,1754665,32404,86210,97751,decelerating,,,Creeper -> Cat | Minecraft Factory | Satisfying Loop
+MC-S2,VOXCRASH,cDhAF1lZLYY,2026-12-03 12:00,143.8,20,389111,411829,22718,,68729,,,,Sheep -> Rainbow | Minecraft Factory | Satisfying Loop
+MC-L1,PaYuDan,TE3HKysiFWw,2026-11-22 07:50,412.0,1967,3308761,3390956,82195,123146,197545,decelerating,,,100 Hari Minecraft Anomali THE LOCUST
+MC-L1,aCookieGod,c5Ij6Dl5n84,2026-11-29 12:00,239.8,3754,1532812,1576581,43769,103095,157785,decelerating,,,I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore
+MC-L1,aCookieGod,Q2yOBzD7QqY,2026-12-02 19:07,160.7,13837,729238,784196,54958,,117116,,,,"I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L2,Swayle,mS_Hi_YbwLg,2026-11-30 01:47,226.0,2133,1178251,1209253,31002,102170,128404,decelerating,,,Why Is Nobody Talking About This Horror Mod…
+MC-L2,al1,_7NVTLmJvjU,2026-11-29 12:00,239.8,1403,1489420,1513986,24566,95918,151517,decelerating,,,SCP: VOID (yesterday shown as 'Searching For The Missing SCP')
+MC-L1,Gazer,wXLtXtWMqoE,2026-12-05 13:00,94.8,2426,751035,849085,98050,,214941,,,,I Survived 100 Days as the ALPHA NIGHT FURY in Hardcore Minecraft!
+X-S1,Zack D. Films,vHE_9gQSU1U,2026-12-06 21:00,62.8,37,5129272,5676842,547570,,2168937,,,,How Blocks Balance Past A Table's Edge
+X-S1,Exploded Works,Lv8aTcYV_MI,2026-12-01 13:00,190.8,1525,592107,628639,36532,80231,79068,decelerating,,,How WiFi Actually Works (3D Animation)
+MC-L2,al1,ccFy14JyFsw,2026-12-06 12:00,71.8,2139,335023,380943,45920,,127303,,,,It's Smarter Than Us
+MC-S2,Ender,m6OGYNSHIVM,2026-11-27 16:17,283.5,6,210117,210135,18,,17787,,,,Minecraft Vs Real Fire Coral
+MC-S2,Blendverse 3D,dIWlHUtSCLQ,2026-11-29 08:05,243.7,17,1353229,1369462,16233,25293,134844,decelerating,,,Can it make it to the end?
+X-S1,Mildly Elsewhere,SkK1hoNocQY,2026-11-26 10:55,312.9,67,4831451,4993955,162504,189720,383041,flat,,,Why This Island Digs Tunnels Just for Crabs
+MC-L1,Forge Labs,3sRUyWxVeWA,2026-11-22 13:00,406.8,10928,2738884,2777957,39073,60860,163882,decelerating,,,100 Days in the Appalachian Mountains in Hardcore Minecraft
+MC-L1,LockDownLife,nTvnkOSC1P0,2026-11-28 14:10,261.7,1145,862125,886117,23992,41765,81276,decelerating,,,Can I Die In Minecraft's Safest Room? (again)
+MC-L1,Nacho,9E1S5TYE68o,2026-11-18 22:25,493.4,1507,4335211,4381041,45830,48303,213101,flat,,,"Minecraft, pero CADA MINUTO es MAS REALISTA!"
+MC-S2,Voxelizer,F7WN7RcWP-I,2026-12-07 20:47,39.1,28,,901682,,,553958,first snapshot,@Voxelizer-f3c,932,1 to 10000 Hearts VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,q2AqfnPdMB0,2026-12-08 20:49,15.0,28,,490977,,,784474,first snapshot,@Voxelizer-f3c,932,1 to 10000 Golden Apples VS Giant Steve #minecraft #teardown
+MC-S1,Yam Technology,apsWwGEVQuc,2026-12-08 15:42,20.1,6,,269499,,,321036,first snapshot,@YamTechnology,131K,Which Steve Fits In The Yellow Box?
+MC-S1,Catkin Craft,gl-zNoOV_Xs,2026-12-06 20:00,63.8,46,,173871,,,65362,first snapshot,@CatkinCraft,151K,Never Trust a Minecraft Pig
+MC-L2,Swayle,nABINB9lMc0,2026-12-08 21:00,14.8,1979,,209985,,,339414,first snapshot,@Swayle,1.39M,Minecraft Has Something WORSE Than 'THE GOD'... (search shows 'Minecraft's NEW Fallen Angel Mod Is DISTURBING...')
+MC-L2,FroggyDude Extra,zEhpKXhzdWA,2026-12-02 08:07,171.7,1144,,1358055,,,189795,first snapshot,@FroggyDudeExtra,,FroggyDude & Grox Play FroggyDude HORROR MOD
+MC-S1,Yam Technology,wuQLz99TC_w,2026-12-02 15:08,164.7,7,,2644847,,,385328,first snapshot,@YamTechnology,131K,Cookie vs 3 Steves: Who Survives?
+MC-S1,Yam Technology,zQNPAu6UIsc,2026-12-04 07:00,124.9,8,,1490122,,,286410,first snapshot,@YamTechnology,131K,Who Falls Off The Bridge First?
+MC-S1,Yam Technology,En1aM1qV5MQ,2026-12-07 16:55,42.9,7,,259129,,,144811,first snapshot,@YamTechnology,131K,Who Survives The Bridge?
+MC-S2,VOXCRASH,SdldIZPsHDY,2026-12-08 12:00,23.9,20,,630287,,,633919,first snapshot,@VOXCRASH,33K,Nitwit vs Every Job Block | Minecraft Factory | Satisfying Loop
+X-S1,Mildly Elsewhere,OCquAzFlnMk,2026-12-07 17:59,41.9,68,,452690,,,259354,first snapshot,@MildlyElsewhere,124K,He Plugged His Drain in the Middle of a Flood
+MC-S2,CuBerry Gaming,gST3YuB0jfk,2026-12-08 19:57,15.9,31,,598810,,,902146,first snapshot,@CuBerry-n8k,27.7K,Which Earth Will Destroy All Zombies? #minecraft #teardown
+MC-S2,CuBerry Gaming,n_UXTeMZaXc,2026-12-06 16:39,67.2,24,,466618,,,166589,first snapshot,@CuBerry-n8k,27.7K,How Many Axes Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,TeardownTown,GBdFKyIVBFE,2026-12-06 14:56,69.0,29,,217585,,,75736,first snapshot,@TeardownTown,76.1K,Tiny to Colossal Earth VS Creepers! #minecraft #teardown

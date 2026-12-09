@@ -1,0 +1,28 @@
+# OBSERVED 2026-12-09 ~11:50-11:53 UTC: 13 public channel pages (4 About + 9 Shorts/Videos tabs; 2 Videos tabs returned no parseable items), hl=en, built-in browser same-origin fetch. Tab view text is rounded (ESTIMATED precision); exact values for starred rows in watch_resnapshot_24h.csv. Same-format median = median of the newest items on the tab (ESTIMATED).
+lane,channel_handle,subs_1209,joined,video_id,title,views_text,note
+MC-S2,@Voxelizer-f3c,932,2026-07-16,F7WN7RcWP-I,1 to 10000 Hearts VS Giant Steve,901K,* 7/7 Shorts #minecraft #teardown; not rule B (146 d)
+MC-S2,@Voxelizer-f3c,932,2026-07-16,EdAPd7b5GNk,1 to 10000 Arrows VS Steve !,315K,
+MC-S2,@Voxelizer-f3c,932,2026-07-16,XmZ9UZPF1cI,1 to 10000 Arrows VS Giant Zombie!,190K,
+MC-S2,@CuBerry-n8k,27.7K,2022-08-23,05-Yts9uX8o,How Many Tridents Will Destroy Giant Steve?,1M,old channel
+MC-S2,@CuBerry-n8k,27.7K,2022-08-23,HGf7t7hv9ac,Tiny to Colossal Zombie VS Steves,1.2M,
+MC-S2,@CuBerry-n8k,27.7K,2022-08-23,OgkQHl1dSvc,Which Earth Will Destroy All Steves?,1.1M,
+MC-S2,@CuBerry-n8k,27.7K,2022-08-23,_oPOVqnQaa0,How Many Swords Will Destroy All Minecraft Mobs?,686K,
+MC-S2,@TeardownTown,76.1K,2024-01-09,d2vDDyCCAqE,Tiny to Colossal Creeper VS Planets!,3.1M,old channel
+MC-S2,@TeardownTown,76.1K,2024-01-09,xQndPTDf_4k,How Many Swords will Destroy ALL Planets?,651K,
+MC-S2,@VOXCRASH,33K,2026-04-03,SdldIZPsHDY,Nitwit vs Every Job Block | Minecraft Factory | Satisfying Loop,630K,* rule A; 12-Short median ~165K
+MC-S2,@3DAnimationBlender-17,495K,2024-10-05,JANue7PkXz4,How Many Jupiters Destroy Giant Steve?,55K,newest weak; LgoxMFGG6J4 How Many Mars 2.3K
+MC-S2,@craftlab3d,203K,2023-12-19,vP3M-TbZ0Xw,Minecraft Steve vs Hydraulic Press,6.2K,newest weak
+MC-S1,@YamTechnology,131K,2023-11-14,wuQLz99TC_w,Cookie vs 3 Steves: Who Survives?,2.6M,* rule A; 14-Short median ~190K
+MC-S1,@YamTechnology,131K,2023-11-14,B3r-y1j0CO0,3 Steves vs Giant Cookie!,1.8M,
+MC-S1,@YamTechnology,131K,2023-11-14,xnD7m_H-4Pc,Putting 3 Steves in a Box!,1.6M,
+MC-S1,@YamTechnology,131K,2023-11-14,OBc2CqBafl4,Can 3 Steves Survive The Hammer?,1.1M,
+MC-S1,@YamTechnology,131K,2023-11-14,XNWRZdxSgug,Never Shoot an Iron Golem!,128K,S6
+MC-S1,@HamsterWorker,103K,2025-11-30,Xu2HKTPojug,SPONGEBOB BUILD BATTLE,82K,newest; IP builds lose
+MC-S1,@HamsterWorker,103K,2025-11-30,RjZvX3ouwC4,STEVE STATUE BUILD BATTLE,2.9M,older
+MC-S1,@Mochiandpalstv,9.1K,2026-10-15,pMAJS6bEd4w,Giant Netherite Pickaxe vs Diamond,121K,newest
+MC-S1,@Mochiandpalstv,9.1K,2026-10-15,U-5gAwETk9E,Who can beat the most zombies?,61K,
+X-S1,@MildlyElsewhere,124K,2026-09-09,OCquAzFlnMk,He Plugged His Drain in the Middle of a Flood,452K,* rule A
+X-S1,@MildlyElsewhere,124K,2026-09-09,JTDai1yKHe8,He Sank Fire Ant Rafts With Dish Soap,160K,
+X-S1,@MildlyElsewhere,124K,2026-09-09,Wdak3qXjY5A,He Painted His Phone Number on Every Cow in a Hurricane,16K,newest (young)
+X-S1,@explodedworks,30.9K,2026-09-28,,(videos tab not parseable),,subs only
+MC-L2,@Swayle,1.39M,2023-08-03,,(videos tab not parseable),,subs only

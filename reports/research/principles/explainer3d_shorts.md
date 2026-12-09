@@ -40,7 +40,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Evidence (OBSERVED 2026-11-17):** Bureau of Odd Things (23 ngày tuổi): "How a Tractor Becomes a Tank | WWI" 1,59M → 1,9M; "How a Rowboat Becomes a Submarine" 1,1M (mới); "How a Kite Becomes a Fighter Plane" 63K. 2/3 Short gần đây ≥1M.
 - **Bản lề (INFERRED):** biến đổi A → B bất ngờ nhưng có thật trong lịch sử; người xem ở lại để thấy từng bước biến hình.
 
-### S3 — Tiêu đề phẳng "How a [X] Works (3D Animation)" (thấy lần đầu 2026-11-17 · lần cuối 2026-12-08 · trạng thái: hot)
+### S3 — Tiêu đề phẳng "How a [X] Works (3D Animation)" (thấy lần đầu 2026-11-17 · lần cuối 2026-12-09 · trạng thái: hot)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Exploded Works (30,9K sub, từ 29,3K hôm qua; chỉ long-form) video mới "How Phone Signal Actually Works (3D Animation)" **74.620 / 22 giờ (29:51) = 2,4× sub**; "WiFi" 628.639 (+36,5K/24 giờ), "Crude Oil" 414.882 (+34,6K). Zack D. Films "How Blocks Balance Past A Table's Edge" **5.676.842 / 63 giờ (+547,6K/24 giờ)**. Nhiều kênh nhỏ chép "How a 3D Printer Actually Works" chỉ 0,1–5K → chủ đề sáo mòn thua. Giữ hot.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Exploded Works "How Fuel Is Actually Made From Crude Oil (3D Animation)" **380.269 / 95 giờ = 13× sub**; "How WiFi Actually Works" 592.107 (= 20× sub); sub 19,8K → **29,3K trong 5 ngày**. Zack D. Films "How Blocks Balance Past A Table's Edge" **5.129.272 / 39 giờ**, "How An Elephant Trunk Works" 4,2M. Khung "How [X] (Actually) Works" thắng ở cả Shorts lẫn long → **watching → hot**.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Exploded Works "How WiFi Actually Works (3D Animation)" **190.952 / 47 giờ** (25 phút) = 9,6× sub (19,8K); +114K/24 giờ (ESTIMATED, hôm qua lấy từ tab 77K). "How the Internet Actually Works" 686K/2 tuần. Deconstructed "How a Steam Engine Works" 259K (tab). Mạnh nhất ở long-form → bằng chứng cho kênh dài.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Exploded Works (long-form) "How WiFi Actually Works (3D Animation)" 77K sau 22 giờ (25 phút) = 4,3× sub; "Electricity" 305K → 334K. Tiêu đề phẳng tiếp tục ăn ở long-form, không ở Shorts.
@@ -52,6 +53,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Evidence (OBSERVED 2026-11-17):** Exploded Works (5,54K sub): Plane 572K (mới nhất, 103× sub), Nuclear Submarine 214K, Car Engine 195K, Transmission 68K → đang tăng tốc theo từng video.
 
 ### S4 — "You Just Invented the [X]" series có số tập (thấy lần đầu 2026-11-14 · lần cuối 2026-12-03 · trạng thái: declining)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 2).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Không kiểm Stumblework vòng này (vòng 1 không thấy lại).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Stumblework Ep #037–#039 chỉ 2,6K–4,4K. Giữ declining.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Stumblework Ep #038 "Air Fryer" 1K, #037 1,9K — series có số tập đã chết.
@@ -61,6 +63,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Evidence (OBSERVED 2026-11-17):** Stumblework (23 ngày tuổi): Film Projector 1,8M, Sewing Machine 1,2M; tập #025 mới nhất 83K. Khoảng 2/9 Short ≥1M.
 
 ### S5 — "How a [cái hố / đồ rẻ] in Your [Yard/Hill] Becomes a [công trình mơ ước]" (thấy lần đầu 2026-11-18 · lần cuối 2026-12-08 · trạng thái: declining)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 1).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** The Building Box "Snow Drift → Cave" 32K, "Spoon → Escape From Alcatraz" 48K; kênh chuyển sang chuyện hàng xóm 47K. Giữ declining.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Grain Silo 2.525.360 (+15K/24 giờ, giảm). The Building Box chuyển sang chuyện hàng xóm ("Your Neighbor Cleevis Won't Stop Parking…" 45K); "How A Snow Drift… Turns to A Cave" 27K. → hạ **declining**.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Grain Silo +36K/24 giờ (đã nguội). The Building Box không đăng mới. Giữ hot nhờ 2 kênh, nhưng không có bản mới ≤5 ngày.
@@ -75,7 +78,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Vì sao thắng (INFERRED, chỉ từ tiêu đề/thumbnail):** điểm xuất phát tầm thường (một cái hố, một tấm vải) + chữ "Your" đặt người xem làm chủ + đích đến là thứ ai cũng mơ (nhà trong đồi, cầu kính, hồ cá mập) + xem từng bước xây trong 60–80 giây. Thumbnail: chữ to 2–4 từ + kết quả cuối.
 - **Bản lề:** ta làm bằng Blender với công trình gốc, có thật về kỹ thuật (đúng định hướng kênh "3D history & engineering"), không chép mô hình của họ.
 
-### S6 — "He [làm việc kỳ quặc] Before the [thảm hoạ]" + cắt lớp giải thích (thấy lần đầu 2026-11-18 · lần cuối 2026-12-08 · trạng thái: hot)
+### S6 — "He [làm việc kỳ quặc] Before the [thảm hoạ]" + cắt lớp giải thích (thấy lần đầu 2026-11-18 · lần cuối 2026-12-09 · trạng thái: hot)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Mildly Elsewhere: **"He Plugged His Drain in the Middle of a Flood" 452.690 / 42 giờ** (68 giây) ≈5× trung vị 10 Short (~90K, ESTIMATED) → luật A bùng nổ; "He Fed the Wild Hogs…" 429.415 (+99K/24 giờ); "He Sank Fire Ant Rafts With Dish Soap" 160K; "Foil Cabin" 9.323.945 (+327K/24 giờ, giảm). Bản mới nhất "He Painted His Phone Number on Every Cow in a Hurricane" 16K (còn non). Giữ hot.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Foil Cabin **8.996.891** (+391K/ngày TB, giảm từ +527K); Mildly Elsewhere ra thêm "He Fed the Wild Hogs While His Neighbors Shot Them" **330.357 / 48 giờ ≈ 3,8× trung vị (~87K)** → luật A; "He Plugged His Drain in the Middle of a Flood" 199K; "He Sank Fire Ant Rafts With Dish Soap" 93K. Kênh đã chuyển hẳn sang khung "He…". Giữ hot.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "He Wrapped His Cabin in Foil Before a Wildfire" **7.041.298** (+527K/24 giờ, **phẳng** ở ngày 7 — mạnh nhất cả 5 ngách); "He Cut a Christmas Tree… Before Fire Season" 190K (tab). Giữ hot.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Foil Cabin" 5.981.033 → 6.514.638 (**+534K/24 giờ — nhiều hơn cả 60-Foot Pool**); "He Cut a Christmas Tree… Before Fire Season" 65K → 130K. Giữ hot.
@@ -86,6 +90,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Bản lề (INFERRED):** hành động trái trực giác ở giây 0–3, hàng xóm chế giễu, thảm hoạ đến, cắt lớp 3D giải thích vật lý thật, kết bằng một luật dễ nhớ. Chỉ dùng cơ chế kỹ thuật có thật.
 
 ### S7 — "This Truck Is Carrying a [thứ không ngờ]" (thấy lần đầu 2026-11-25 · lần cuối 2026-12-03 · trạng thái: declining)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 2).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Không thấy video "This Truck Is Carrying" mới (vòng 1 không thấy lại).
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** Mildly Elsewhere "This Truck Is Dry. Its Mirror Isn't." 41K (tab) — biến thể yếu → **declining**.
 - **Cập nhật 2026-12-01 (OBSERVED, trang công khai; cách vòng trước 5 ngày):** "Carrying a Shark" 908K → **1.104.076** (vượt 1M; +196K/5 ngày); bản mới "This Truck Is Dry. Its Mirror Isn't." 38K. Vẫn 1 kênh.
@@ -94,6 +99,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Bản lề (INFERRED):** vận chuyển vật thể sống/khổng lồ → cắt lớp cho thấy kỹ thuật bên trong (bể nước, cân bằng, giảm chấn). Ta làm "This Truck Is Carrying a [vật cổ/ máy móc lớn]".
 
 ### S8 — "In This Town, [luật lạ của cả thị trấn]" (thấy lần đầu 2026-11-26 · lần cuối 2026-12-08 · trạng thái: hot)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 1).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** "Why This Island Digs Tunnels Just for Crabs" 4.831.451 (+190K/ngày TB, giảm từ +295K). Giữ hot.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Why This Island Digs Tunnels Just for Crabs" 3.882.852 (+295K/24 giờ, ESTIMATED vs tab). Khung "In This Town…" đã rò sang Minecraft Shorts ("IN THIS TOWN, YOU HAVE 60 SECONDS TO GET DIAMOND ARMOR!" 8,7K). Giữ hot.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Why This Island Digs Tunnels Just for Crabs" 3.588.019; "Why This Town Dug a Giant Hole Under a Mountain" 123K.
@@ -101,7 +107,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Evidence (OBSERVED 2026-11-26, tab Shorts):** Mildly Elsewhere "In This Town, Everyone Has a NeeDoh" **78K → 426K trong ~24 giờ**; "In This Town, What You Bury Grows Back 100x Bigger" 85K; "Why This Town Dug a Giant Hole Under a Mountain" 67K. Mới 1 kênh, 1 video thắng.
 - **Bản lề (INFERRED):** quy tắc chung kỳ quặc của một cộng đồng → cắt lớp giải thích vì sao nó hợp lý (kỹ thuật/địa lý thật). Ta làm "In This Town, Every House Has a Tornado Room" với hệ cắt lớp sẵn có.
 
-### S9 — "What If You Dug a [công trình] in/under Your [nhà/sân]?" (thấy lần đầu 2026-12-01 · lần cuối 2026-12-08 · trạng thái: declining)
+### S9 — "What If You Dug a [công trình] in/under Your [nhà/sân]?" (thấy lần đầu 2026-12-01 · lần cuối 2026-12-09 · trạng thái: declining)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** "What If You Dug a 60-Foot Pool" **13.330.194 (+461K/24 giờ — tăng tốc lại** so với +299K TB, nở lần 2 ở ngày 12); "Why This Island Digs Tunnels Just for Crabs" 4.993.955 (+162,5K). Các bản chép "What If You Dug a Hole…" 70K–194K. Bản gốc nở lại, khung lặp vẫn thua → giữ declining.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Mildly Elsewhere đã ra ≥7 bản "What If You Dug a Hole…" (Prague, Town, South Pole, Ocean, Mountain, Castle, Yard) chỉ 67K–189K, trong khi bản gốc "60-Foot Pool" vẫn +299K/ngày TB (12.869.093). → bản gốc sống lâu, bản chép chết. Giữ declining.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "60-Foot Pool" 11.373.679 (+292K/24 giờ, giảm từ +428K). Chính kênh chép lại 3 lần và đều thua: "Toilet in Your Backyard" 42.583 / 14 giờ, "Hole in a Mountain" 12K, "Hole Around Your Castle" 13K; "Pickleball" 188K. → hạ **declining**: công thức "What If You Dug" đã bão hoà ngay trong kênh gốc.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "60-Foot Pool" 10.653.544 → 11.081.288 (+428K/24 giờ, giảm từ ~2,45M/ngày trung bình 104 giờ đầu); bản chép "Pickleball" +7K. Vẫn 1 kênh, không thấy kênh khác chép (Shorts search mù). Giữ watching.
@@ -110,6 +117,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Chỉ dựa vào metadata, chưa xem video.
 - **Bản lề:** "What If You Dug a [công trình có rủi ro vật lý thật + con số] in Your Backyard?" + cắt lớp đất/nước.
 
 ### S10 — "What [tập quán] Does to [cơ thể/vật]" — cắt lớp sinh học (thấy lần đầu 2026-12-01 · lần cuối 2026-12-08 · trạng thái: watching)
+- **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 1).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Duck Liver 2.490.966 (+78K/ngày TB, giảm từ +148K). Không có video cùng khung mới. Giữ watching.
 - **Cập nhật 2026-12-03 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "What Force-Feeding Does to a Duck's Liver" 2.100.020 (+148K/24 giờ, **tăng tốc** từ +107K ở ngày 6). Vẫn 1 video → giữ watching, theo dõi sát.
 - **Cập nhật 2026-12-02 (OBSERVED, trang công khai; cách vòng trước 24 giờ):** "Duck's Liver" 1.844.966 → 1.952.013 (+107K/24 giờ). Short sinh học mới "This Jellyfish Can't Feel a Thing" 91.897 sau 45 giờ (≈0,6× trung vị) → không phải mọi chủ đề sinh học đều ăn; thắng khi có **tập quán con người gây tác động** (INFERRED).
