@@ -1,0 +1,644 @@
+# OBSERVED 2026-12-10 11:48-11:56 UTC: public YouTube channel RSS feeds (feeds/videos.xml, newest 15 uploads, exact views), built-in browser same-origin fetch, 41 of 57 watchlist channels + 3 candidates. 16 dormant/off-format watchlist channels not read this round. views_1209 = exact value from yesterday (~24 h earlier). median_others = median of the OTHER same-format uploads in the feed (recent-uploads median, not lifetime). subs = watchlist value 2026-12-09 or older, except the 3 candidates. Format = feed link type (/shorts/ or /watch). Feed does not give duration.
+lane,channel,handle,subs,format,video_id,published_utc,age_h,views_1210,views_1209,delta_24h,median_others,x_median,x_subs,rule_flags,title
+MC-L1,Day Zero,@DayZeroMinecraft,17.9K,long,_PgQUqoUCWQ,2026-11-14T11:25,624.4,175135,,,,,9.78,,Surviving Minecraft's HARDEST Zombie Apocalypse
+MC-L1,Day Zero,@DayZeroMinecraft,17.9K,long,eAqPRLb9JQg,2026-10-23T17:31,1146.3,700331,,,,,39.12,,I Survived 100 Days in a DEADLY OUTBREAK in Minecraft
+MC-L1,Day Zero,@DayZeroMinecraft,17.9K,short,OKubhdelP8w,2026-10-13T13:32,1390.3,11187,,,,,0.62,,Finding A Pistol in a Minecraft Apocalypse
+MC-L1,Day Zero,@DayZeroMinecraft,17.9K,short,3cAAJ7l5wvA,2026-10-13T13:23,1390.5,9404,,,,,0.53,,Surviving 100 Days in a Realistic Apocalypse in Minecraft
+MC-L1,Day Zero,@DayZeroMinecraft,17.9K,long,crnpqkov3ps,2026-10-07T20:05,1527.8,2635241,,,,,147.22,,I Survived 100 Days in a REALISTIC APOCALYPSE in Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,3sRUyWxVeWA,2026-11-22T13:00,430.9,2812928,2777957,34971,3395603,0.83,0.45,,100 Days in the Appalachian Mountains in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,jccqEa0Qd40,2026-10-10T18:30,1457.3,10400798,,,2941930,3.54,1.65,,1 Year in Alaska in ULTRA REALISTIC Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,2eoAWqhjRGA,2026-09-05T11:30,2304.3,5141822,,,2941930,1.75,0.82,,Simulating a Criminal Empire on Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,OF4Sw5RMppY,2026-08-29T12:49,2471.0,8694619,,,2941930,2.96,1.38,,Surviving Minecraft's Best Horror Mod
+MC-L1,Forge Labs,@ForgeLabs,6.3M,short,2XNP9H0PQB4,2026-07-20T11:56,3431.9,157711,,,,,0.03,,Mosquitos in Minecraft are brutal
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,Uvh7S8lCFcc,2026-06-20T13:09,4150.7,5194649,,,2941930,1.77,0.82,,100 Days in an Parasite Colony in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,yUX7zYyM03g,2026-05-16T11:30,4992.4,10149097,,,2941930,3.45,1.61,,100 Days in the Amazon Rainforest in REALISTIC Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,QfHPSZ9ePbo,2026-04-01T12:22,6071.5,2003730,,,3395603,0.59,0.32,,I Survived a Parasite Apocalypse in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,zZS2Jztc0q0,2026-03-14T13:07,6502.7,2941930,,,3395603,0.87,0.47,,I Survived a Fungal Outbreak in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,k3_Vvnhy1Cs,2026-03-03T16:43,6763.1,3395603,,,2941930,1.15,0.54,,Minecraft's Best Players Simulate a TRUE Zombie Apocalypse
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,l0TIR2FQ6uU,2026-02-22T13:01,6982.8,2054969,,,3395603,0.61,0.33,,1 Year in Ultra Realistic Minecraft 
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,AfsHYKAKZAQ,2026-01-21T23:45,7740.1,1256498,,,3395603,0.37,0.2,,Surviving a Liminal Nightmare in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,RwQusXVELLE,2025-12-24T13:00,8422.9,2266270,,,3395603,0.67,0.36,,I Survived 100 Days in a Bacterial Outbreak in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,oFHcxf9L7wM,2025-12-21T13:51,8494.0,3553798,,,2941930,1.21,0.56,,100 Days in the Arctic in Hardcore Minecraft
+MC-L1,Forge Labs,@ForgeLabs,6.3M,long,4nfYKC_KYOE,2025-12-06T13:06,8854.8,1215233,,,3395603,0.36,0.19,,I Survived Giant Spiders in VR Minecraft...
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,R5hCSDdsAfM,2026-11-28T17:00,282.8,15491,,,39099,0.4,1.0,,"100 People, 9 Days Of Food. The Rest Is Locked In With The Dead"
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,ysWZhWtq0W4,2026-11-21T18:11,449.6,16860,,,39099,0.43,1.09,,Zombie Outbreak: A Bunker Of 100 Breathes Through One Hut. Then The Zombies Find It s3 ep2
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,EXN2bN6lze8,2026-11-16T00:00,587.8,21990,,,39099,0.56,1.42,,Zombie Outbreak: 3 Knocks On A Bunker Door At Midnight. Don't Wake The Boss S3.E1
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,iQEK76xS-_4,2026-11-07T19:33,784.3,43503,,,29343,1.48,2.81,,Zombie Outbreak: Day 101 To Day 201 In A Zombie City. One Sound And They Find You. (Full Movie)
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,YO1TBVAD93g,2026-11-06T18:00,809.8,29343,,,39099,0.75,1.89,,Zombie Outbreak: The Train Stopped. Nobody Got Off. Now We Have To Walk Past It
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,4XQ-Nn4gD1Y,2026-11-03T17:11,882.6,28453,,,39099,0.73,1.84,,Zombie Outbreak: 72 Hours Trapped In A Hospital Full Of Zombies. One Light And They Find You
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,FxVi-sxswio,2026-11-01T16:09,931.7,39099,,,29343,1.33,2.52,,Zombie Outbreak: 14 Days In A Mall Full Of Zombies. One Light And They All Wake Up
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,1qgCkrhaLkI,2026-10-30T17:00,978.8,51465,,,29343,1.75,3.32,,Zombie Outbreak: 14 Days Locked Out Of A Zombie Hall. One Bark And They Find You
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,A5jvO9v7zV4,2026-10-28T17:00,1026.8,55289,,,29343,1.88,3.57,,Zombie Outbreak: 14 Days In A City Of Lights. One Wrong Move And They See You
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,_BrcfGGpUAk,2026-10-26T17:00,1074.8,73703,,,29343,2.51,4.76,,Zombie Outbreak: A Stranger Fired A Flare And The Zombies Followed It
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,xdj5PL0t61k,2026-10-24T18:40,1121.2,1621882,,,29343,55.27,104.64,,I Survived 100 Days On A Zombie Cruise Ship. The Final Day Changes Everything. (Full Movie)
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,AmhWM6Gdmow,2026-10-23T17:00,1146.8,140695,,,29343,4.79,9.08,,Zombie Outbreak: Hundreds Of Zombies Pull The Anchor Of A Floating Town
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,6bNC33u40go,2026-10-20T17:32,1218.3,19016,,,39099,0.49,1.23,,Zombie Outbreak: 15 Days Hiding In A Floating Town Made Of Boats
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,short,kt2PT4DDY_o,2026-10-19T18:38,1241.2,1797,,,,,0.12,,Zombie Outbreak:(Part 24) Running From Them In The Dark (Day 70/100 #survival #zombie #stickman
+MC-L1,Kit vs The End,@KitVsTheEnd,15.5K,long,UfpkfE0mC3Y,2026-10-19T18:00,1241.8,9336,,,39099,0.24,0.6,,Zombie Outbreak: 15 Days At The Lighthouse That Calls The Zombies
+MC-L1,KnightMC,@KnightMC4,4.67K,long,F769BcC40q4,2026-12-09T20:00,15.8,8915,,,24733,0.36,1.91,,I Survived 100 Days In a GIANT CRATER In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,68M_oR_rP7Y,2026-12-02T20:00,183.8,115873,,,23752,4.88,24.81,A:>=3x_median_30d;A:>=5x_subs,Surviving 100 Days On a WATERFALL In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,OcFO1YWP2iU,2026-11-25T20:00,351.8,20602,,,24733,0.83,4.41,,I Rebuilt a Minecraft Village in 100 Days
+MC-L1,KnightMC,@KnightMC4,4.67K,long,0ItfSNYQBzA,2026-11-18T20:00,519.8,37220,,,23752,1.57,7.97,,Surviving 100 Days UNDERWATER In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,JmEcQbgFUSg,2026-11-11T20:00,687.8,21139,,,24733,0.85,4.53,,Surviving 100 Days Pale Oak Garden In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,kVHfm6XF8Cw,2026-11-04T20:00,855.8,563027,,,23752,23.7,120.56,,Surviving 500 Days LOST AT SEA In Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,-pJms_AVQGU,2026-10-28T19:00,1024.8,23546,,,24733,0.95,5.04,,I Survived 100 Days In Autumn In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,CpJWWGX8QG8,2026-10-21T19:00,1192.8,29746,,,23752,1.25,6.37,,Surviving 100 Days In SUPERFLAT In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,T87jQdafPvo,2026-10-14T19:00,1360.8,50254,,,23752,2.12,10.76,,Surviving 100 Days on ONE BLOCK In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,yPWyNRFgCOo,2026-10-07T19:00,1528.8,51950,,,23752,2.19,11.12,,Surviving 100 Days Building A Cozy Treehouse Base In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,jekqVy258Lo,2026-09-30T19:00,1696.8,13840,,,24733,0.56,2.96,,I Survived 100 Days Building a COZY FARM In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,vLN_b_YHLpE,2026-09-23T19:00,1864.8,22823,,,24733,0.92,4.89,,I Survived 100 Days Building The ULTIMATE BASE In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,3ZrMRTzForQ,2026-09-16T19:00,2032.8,21268,,,24733,0.86,4.55,,Surviving 100 Days In A Dark Oak Forest In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,HC8FiAyTFvA,2026-09-09T19:00,2200.8,23959,,,24527,0.98,5.13,,Surviving 100 Days In a INFINITE VILLAGE In Hardcore Minecraft
+MC-L1,KnightMC,@KnightMC4,4.67K,long,fQzvecwZfFo,2026-09-02T19:00,2368.8,25508,,,23752,1.07,5.46,,I Survived 100 Days On a LAKE In Minecraft Hardcore
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,nTvnkOSC1P0,2026-11-28T14:10,285.7,908382,886117,22265,812460,1.12,0.37,,Can I Die In Minecraft's Safest Room? (again)
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,O_uBIWUBlN4,2026-11-14T12:30,623.4,4084515,,,812460,5.03,1.65,A:>=3x_median_30d,Can I Die In Minecraft's Safest Room?
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,Tp_TupyO2Kg,2026-11-01T14:24,933.5,197313,,,908382,0.22,0.08,,I Redesigned Every OLD Minecraft Map!
+MC-L1,LockDownLife,@LockDownLife,2.47M,short,UQo2rGjt09c,2026-10-29T00:00,1019.9,56783,,,80799,0.7,0.02,,My Top 5 Hardcore Builds!
+MC-L1,LockDownLife,@LockDownLife,2.47M,short,hdfU13P6G_o,2026-10-06T08:07,1563.7,40405,,,80799,0.5,0.02,,Villagers vs Pillagers :o
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,dnp0hT2J7oc,2026-10-03T11:30,1632.3,629631,,,908382,0.69,0.25,,Can You Beat Skyblock Backwards?
+MC-L1,LockDownLife,@LockDownLife,2.47M,short,sXpfWE_VuQ0,2026-10-01T12:39,1679.2,94955,,,61713,1.54,0.04,,Different Creeper Sizes
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,hVTmW-N8SaI,2026-08-15T11:00,2808.8,405587,,,908382,0.45,0.16,,"Minecraft, but it's Meccha Chameleon!"
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,K8L5unInSVk,2026-08-01T11:15,3144.6,606053,,,908382,0.67,0.25,,I Tested Every Sulfur Cube in Minecraft Hardcore!
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,9z68HsJzxYU,2026-07-18T11:32,3480.3,3394078,,,812460,4.18,1.37,,I Truman Show'd 7 YouTubers Using Minecraft Skyblock!
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,o6x23OoRN4Y,2026-06-13T11:30,4320.4,1317768,,,812460,1.62,0.53,,"I Tested Your ""TERRIBLE"" Secret Base Ideas!"
+MC-L1,LockDownLife,@LockDownLife,2.47M,short,QJKbvdLqbLE,2026-06-03T11:35,4560.3,66644,,,75869,0.88,0.03,,Join Play.lockblock.gg to play in the event!
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,OE5MZmb06-c,2026-05-30T12:38,4655.2,1110224,,,812460,1.37,0.45,,Can I Find 10 Hidden YouTubers in this Minecraft City?
+MC-L1,LockDownLife,@LockDownLife,2.47M,short,aW9uMVJvWjo,2026-04-22T11:59,5567.9,146674,,,61713,2.38,0.06,,Minecraft Guess the Colour!
+MC-L1,LockDownLife,@LockDownLife,2.47M,long,eaVIyb3yk48,2026-04-18T14:30,5661.4,812460,,,908382,0.89,0.33,,"I Put 10 YouTubers on One Block, here's what happened..."
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,NkO4IJ_O9rM,2026-11-27T18:00,305.8,135709,,,496804,0.27,1.61,,I Built an Over the Top Tree Farm in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,AZquZGr9FVI,2026-10-30T17:00,978.8,557695,,,371880,1.5,6.62,,I Recreated The Backrooms in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,14BQkZetQQ4,2026-10-23T17:00,1146.8,61068,,,496804,0.12,0.72,,Discovering A World That Shouldn't Exist
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,7xU5QqNGLdE,2026-10-19T17:00,1242.8,21940,,,58007,0.38,0.26,,I Found A Place
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,iMMbxjMCX-8,2026-10-09T17:00,1482.8,300444,,,496804,0.6,3.56,,I Collected EVERY Armor Trim in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,jhGFVzv_YKA,2026-09-25T17:00,1818.8,1021547,,,371880,2.75,12.12,,"I Survived 1,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,0y2QbG2jIjA,2026-09-18T17:00,1986.8,435914,,,432770,1.01,5.17,,I Built EVERY Nether Farm in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,fFzSb5qu0-A,2026-09-07T17:00,2250.8,41472,,,58007,0.71,0.49,,This Creeper Baited Me
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,sAYBNTgnL1I,2026-09-04T17:00,2322.8,981668,,,44115,22.25,11.64,,I Just Discovered Something in My Hardcore World
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,QgDjncFyTX0,2026-08-28T17:00,2490.8,1539041,,,371880,4.14,18.26,,I Built EVERY Farm in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,8e9S3FrBlZI,2026-07-31T17:00,3162.8,307846,,,496804,0.62,3.65,,I Built an Iron Farm CASTLE in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,FHFJIGq4t7w,2026-07-20T17:00,3426.8,82878,,,44115,1.88,0.98,,The Truth About My Hardcore World
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,long,tAjy3q2_O0A,2026-07-06T17:00,3762.8,1612955,,,371880,4.34,19.13,,I Built the ULTIMATE Villager Trading Hall in Minecraft Hardcore
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,oY51rYmgD_g,2026-06-21T18:00,4121.8,44115,,,58007,0.76,0.52,,Never let them know your next move
+MC-L1,McDoubleAA,@McDoubleAAron,84.3K,short,ixi2LUd4Mac,2026-06-06T18:40,4481.2,58007,,,44115,1.31,0.69,,I'm a Minecraft Menace
+MC-L1,SirCloaked,@SirCloaked,154K,short,ql5YBKA1fZY,2026-11-19T16:44,499.1,190013,,,110356,1.72,1.23,,Full video 😱⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,short,oLPiA-sxOyI,2026-11-18T12:16,527.6,29248,,,190013,0.15,0.19,,Full video 😳⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,short,yRS0Xy5zwMk,2026-11-16T17:15,570.6,448309,,,110356,4.06,2.91,A:>=3x_median_30d,Full video 😱⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,long,ZX4NTEvLzdU,2026-11-16T14:00,573.9,1077126,,,891634,1.21,6.99,,Something On My Farm Is Hunting Me...
+MC-L1,SirCloaked,@SirCloaked,154K,short,rcIDHrWMqow,2026-10-27T16:27,1051.4,47391,,,190013,0.25,0.31,,Full video 😳⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,long,VYFy1FN7-tk,2026-10-26T13:00,1078.8,1261355,,,799519,1.58,8.19,,Something On My Farm Wants Me Dead...
+MC-L1,SirCloaked,@SirCloaked,154K,short,WeGPIIpsuAc,2026-10-26T13:00,1078.8,52326,,,190013,0.28,0.34,,Full video 😱⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,short,9NOL4WmYDsI,2026-10-12T13:05,1414.8,94853,,,190013,0.5,0.62,,Full video 😳⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,long,EYyB2uwb9o0,2026-10-12T13:00,1414.8,1306583,,,799519,1.63,8.48,,Something Is Wrong With My Farm...
+MC-L1,SirCloaked,@SirCloaked,154K,short,B02AV8KNN5w,2026-10-04T13:06,1606.8,260101,,,110356,2.36,1.69,,Full series 😱⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,long,kAlUagldmSc,2026-10-04T13:00,1606.8,521913,,,1169240,0.45,3.39,,I Think My Neighbor Is Trying to Kill Me... (FULL MOVIE)
+MC-L1,SirCloaked,@SirCloaked,154K,short,1XIO9dVMZT8,2026-09-30T16:01,1699.8,678943,,,110356,6.15,4.41,,Full video 😳⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,short,WSVTmzcTSAo,2026-09-28T12:05,1751.8,110356,,,190013,0.58,0.72,,Full video 😱⬇️
+MC-L1,SirCloaked,@SirCloaked,154K,long,ES9h1s49Xac,2026-09-28T12:00,1751.8,363525,,,1169240,0.31,2.36,,Something Is Off About My Neighbor...
+MC-L1,SirCloaked,@SirCloaked,154K,short,JZo0GmGvoBY,2026-09-17T21:00,2006.8,261169,,,110356,2.37,1.7,,Full video 😳⬇️
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,Xvxngti7NWw,2026-12-06T16:00,91.8,113953,,,285400,0.4,0.01,,i trolled him so hard lmao
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,buTGtuX4bvM,2026-12-05T16:00,115.8,285400,,,173012,1.65,0.03,,im his daddy in minecraft
+MC-L1,aCookieGod,@aCookieGod,8.2M,long,qgj-CgDu1Pk,2026-12-05T12:00,119.8,704638,,,992236,0.71,0.09,,"Minecraft, But Every Swing Hits EVERYTHING"
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,Wv0HLnuobq4,2026-12-04T16:00,139.8,392772,,,173012,2.27,0.05,,loser has to say UwU
+MC-L1,aCookieGod,@aCookieGod,8.2M,long,Q2yOBzD7QqY,2026-12-02T19:07,184.7,832756,784196,48560,928177,0.9,0.1,,"I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,uTHyb0oL8mc,2026-11-29T16:00,259.9,346033,,,173012,2.0,0.04,,i found la peace
+MC-L1,aCookieGod,@aCookieGod,8.2M,long,c5Ij6Dl5n84,2026-11-29T12:00,263.9,1617989,1576581,41408,768697,2.1,0.2,,I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,0IEkurUC7mw,2026-11-28T16:00,283.9,156568,,,285400,0.55,0.02,,im in the most realistic minecraft house
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,DWhC4I1Kj2Y,2026-11-27T16:00,307.9,141717,,,285400,0.5,0.02,,minecraft hide and seek
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,DxMSvZ_rVQM,2026-11-26T16:00,331.9,43175,,,285400,0.15,0.01,,PAC-MAN is in The Battle Cats!
+MC-L1,aCookieGod,@aCookieGod,8.2M,long,GcHFIEkf2Kg,2026-11-23T12:00,407.9,679855,,,992236,0.69,0.08,,I Survived 100 Days In GTA 6
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,Cr0WGveFFZo,2026-11-22T16:00,427.9,686465,,,173012,3.97,0.08,A:>=3x_median_30d,killing verity in minecraft
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,bXB9qvRlDeQ,2026-11-21T16:00,451.9,319994,,,173012,1.85,0.04,,almost clutched up in meccha chameleon
+MC-L1,aCookieGod,@aCookieGod,8.2M,long,pWv62zmZkyI,2026-11-21T12:00,455.9,1151716,,,768697,1.5,0.14,,"Minecraft, But The Weather Gets WORSE Every Minute"
+MC-L1,aCookieGod,@aCookieGod,8.2M,short,0Qc3pBIl25Q,2026-11-15T16:00,595.9,173012,,,285400,0.61,0.02,,how one block lead me to meet mrbeast
+MC-L2,Covey,@justcovey,64.6K,long,25TzBSO4-88,2026-12-05T19:00,112.9,436313,,,584986,0.75,6.75,A:>=5x_subs,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+MC-L2,Covey,@justcovey,64.6K,short,HQ1GMliy87k,2026-11-20T22:57,468.9,122841,,,94542,1.3,1.9,,Full video 😨👇
+MC-L2,Covey,@justcovey,64.6K,long,07ohm-qB5xI,2026-11-20T20:00,471.9,584986,,,436313,1.34,9.06,,Something is CRAWLING Through Your Library...
+MC-L2,Covey,@justcovey,64.6K,short,OJQWp16PJaQ,2026-11-09T19:54,736.0,95216,,,108355,0.88,1.47,,Full video 😰👇
+MC-L2,Covey,@justcovey,64.6K,long,SH-L6C37qCQ,2026-11-07T00:00,803.9,59609,,,584986,0.1,0.92,,Something is Hurting His Friends...
+MC-L2,Covey,@justcovey,64.6K,short,NWk1Y2h0Rl8,2026-10-26T16:08,1075.8,307131,,,94542,3.25,4.75,,Full video 😰👇
+MC-L2,Covey,@justcovey,64.6K,long,2DkW7LIRmoU,2026-10-25T20:30,1095.4,909827,,,436313,2.09,14.08,,Something is CRAWLING Through Your Hallways...
+MC-L2,Covey,@justcovey,64.6K,short,w48uFU9mzow,2026-10-13T15:06,1388.8,46649,,,109028,0.43,0.72,,I’ve genuinely was going to cry when playing this 😭 #minecraft #minecrafthorror #justcovey
+MC-L2,Covey,@justcovey,64.6K,long,gEPHU2g6Ik8,2026-10-11T16:45,1435.1,87735,,,584986,0.15,1.36,,Something is HUNGRY For You...
+MC-L2,Covey,@justcovey,64.6K,long,KObxrO1jRYQ,2026-10-07T20:00,1527.9,638612,,,436313,1.46,9.89,,Something is OBSESSED With You... (FULL MOVIE)
+MC-L2,Covey,@justcovey,64.6K,long,MZ8yWd23nyk,2026-10-04T18:00,1601.9,277996,,,584986,0.48,4.3,,Something is SUPER Obsessed With You...
+MC-L2,Covey,@justcovey,64.6K,short,Yc-uwbQTZLs,2026-09-27T13:23,1774.5,93869,,,109028,0.86,1.45,,I didn’t mean to… 😭💔 #minecraft #minecrafthorror #justcovey
+MC-L2,Covey,@justcovey,64.6K,long,pSU3jIcN34M,2026-09-26T22:30,1789.4,75318,,,584986,0.13,1.17,,Something is HUNTING Me in the Woods...
+MC-L2,Covey,@justcovey,64.6K,long,OXHQPDr8Lms,2026-09-19T22:00,1957.9,732342,,,436313,1.68,11.34,,Something is BEYOND Obsessed With You...
+MC-L2,Covey,@justcovey,64.6K,long,f84LTcIIN7s,2026-09-12T22:00,2125.9,1146258,,,436313,2.63,17.74,,Something is OBSESSED With You...
+MC-L2,Dooy,@DooyMC,12.2K,long,yTOR1DayaY4,2026-12-08T16:30,43.3,11046,,,17472,0.63,0.91,,Can You Keep A TARANTULA SPIDER As A Pet?
+MC-L2,Dooy,@DooyMC,12.2K,long,H0VszrOGCNM,2026-12-05T17:00,114.8,8288,,,17472,0.47,0.68,,I Added Talking Food To Minecraft...
+MC-L2,Dooy,@DooyMC,12.2K,long,PvDnNV1HhoY,2026-12-03T19:56,159.9,15928,,,16289,0.98,1.31,,"Minecraft, But Every Phobia Exists..."
+MC-L2,Dooy,@DooyMC,12.2K,long,JfItA54MFRE,2026-11-23T00:27,419.4,87667,,,14745,5.95,7.19,A:>=3x_median_30d,I Drink Minecraft's Entire Ocean With A Straw...
+MC-L2,Dooy,@DooyMC,12.2K,long,TxhiL9x1qDM,2026-11-18T18:00,521.8,64643,,,14745,4.38,5.3,A:>=3x_median_30d,I Added Talking Blocks To Minecraft...
+MC-L2,Dooy,@DooyMC,12.2K,long,voqP5HAsR4s,2026-11-14T15:00,620.8,19912,,,14745,1.35,1.63,,I Tested The Most Satisfying Tsunamis In Minecraft...
+MC-L2,Dooy,@DooyMC,12.2K,long,yQojeXo0d5w,2026-11-13T18:00,641.8,22866,,,14745,1.55,1.87,,Guess The Minecraft Youtuber w/ Pepper
+MC-L2,Dooy,@DooyMC,12.2K,long,OJ05yocLyCo,2026-11-09T18:00,737.8,13562,,,17472,0.78,1.11,,Testing SCARY Minecraft Myths Hidden In Seeds...
+MC-L2,Dooy,@DooyMC,12.2K,long,4ZDguJ915R0,2026-11-08T18:00,761.8,11086,,,17472,0.63,0.91,,"Minecraft, But Death = ASMR"
+MC-L2,Dooy,@DooyMC,12.2K,long,kOLs1LR_QwI,2026-11-07T18:00,785.8,21051,,,14745,1.43,1.73,,How Big Can A Squishy Dumpling Get?
+MC-L2,Dooy,@DooyMC,12.2K,long,p6A_MhAfTmY,2026-11-06T18:00,809.8,7836,,,17472,0.45,0.64,,I Cleaned Minecraft's Moon With A Toothbrush...
+MC-L2,Dooy,@DooyMC,12.2K,long,iJtz5DGfxy0,2026-11-05T18:00,833.8,115200,,,14745,7.81,9.44,,I Broke Every Bone In Minecraft...
+MC-L2,Dooy,@DooyMC,12.2K,long,7h2k-NRKyUA,2026-11-04T16:30,859.3,5989,,,17472,0.34,0.49,,"Minecraft, But Mobs Can Mutate"
+MC-L2,Dooy,@DooyMC,12.2K,long,S_HdPmm4NSE,2026-10-30T19:24,976.4,9106,,,17472,0.52,0.75,,"Minecraft, But Horror Mobs Can Talk?"
+MC-L2,Dooy,@DooyMC,12.2K,long,fhXx8q07jX0,2026-10-27T18:33,1049.3,19017,,,14745,1.29,1.56,,I Sold Fries to Minecraft's SCARIEST Customers...
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,-ZnM1bq25VI,2026-12-04T18:03,137.8,5696,,,18808,0.3,0.28,,He Said This Medicine Would Save Me…
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,-v4WXp7WKco,2026-11-28T19:44,280.1,15812,,,18808,0.84,0.78,,Something Giant Is Stalking My Base in Minecraft...
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,hH0kTcUDGXI,2026-11-21T15:30,452.3,14824,,,18808,0.79,0.73,,Someone Else Joined My Singleplayer World...
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,GLTEfZh9uqs,2026-11-13T16:30,643.3,27216,,,16575,1.64,1.33,,I Played Minecraft’s Smartest Horror Mod
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,OlkVY3yJ31s,2026-11-07T15:30,788.3,168113,,,16575,10.14,8.24,,I Made a Wendigo That Changes Minecraft Horror Forever...
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,APKTotGyXlc,2026-10-30T15:00,980.8,20278,,,16575,1.22,0.99,,This Minecraft Horror Mod Hears You Breathing...
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,MLw_zeHX3vY,2026-10-23T17:40,1146.2,200746,,,16575,12.11,9.84,,Minecraft's New Werewolf mod is horrifying
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,ilQFmOmZLQI,2026-10-16T15:29,1316.3,12743,,,18808,0.68,0.62,,This Mod turns Minecraft into Phasmophobia
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,TDeWc6xm29s,2026-10-10T17:00,1458.8,10695,,,18808,0.57,0.52,,This is an actual mod
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,XQ9NNb0TDbc,2026-10-03T15:00,1628.8,54071,,,16575,3.26,2.65,,It Followed Me Underground
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,jivrx75IJts,2026-09-25T15:30,1820.3,272956,,,16575,16.47,13.38,,It Watches From the Trees
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,d8_X8g6zda8,2026-09-19T11:13,1968.6,33597,,,16575,2.03,1.65,,Surviving Minecraft's Radioactive Apocalypse (Full Movie)
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,4bZqeIuZ2Bs,2026-09-13T16:24,2107.4,14351,,,18808,0.76,0.7,,Can I Escape Minecraft's Nuclear Zombie Apocalypse?
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,P5iZzslEaYc,2026-09-06T17:00,2274.8,17339,,,18045,0.96,0.85,,This Mod Will Make You Go Insane
+MC-L2,ENFINITY,@ENF1NITY,20.4K,long,n8VB8_ZMdLg,2026-08-29T17:00,2466.8,9530,,,18808,0.51,0.47,,Minecraft's Scariest Mod Just Got Scarier
+MC-L2,Jemario,@Jemariooo,53.1K,long,cR5SN9rkLQc,2026-12-06T11:21,96.5,59864,,,112611,0.53,1.13,,the CUTEST horror mod ever❤️
+MC-L2,Jemario,@Jemariooo,53.1K,long,uclFsJlloiI,2026-12-04T12:00,143.8,33634,,,112611,0.3,0.63,,dear roblox...
+MC-L2,Jemario,@Jemariooo,53.1K,long,SEFPes6qs84,2026-11-30T11:10,240.7,141582,,,98389,1.44,2.67,,shiver me timbers
+MC-L2,Jemario,@Jemariooo,53.1K,long,GQmfMG5mhNI,2026-11-27T11:07,312.7,90416,,,112611,0.8,1.7,,they're calling it the worst horror mod ever
+MC-L2,Jemario,@Jemariooo,53.1K,long,hz_BvWM5NDU,2026-11-24T11:30,384.3,244682,,,98389,2.49,4.61,,eye contact tho👀👀👀#wifedat
+MC-L2,Jemario,@Jemariooo,53.1K,long,Z0P6Nd5tCEw,2026-11-21T12:34,455.2,135728,,,98389,1.38,2.56,,ts is meant to be a horror mod btw
+MC-L2,Jemario,@Jemariooo,53.1K,long,dcUTlZn-lR8,2026-11-19T10:59,504.8,33188,,,112611,0.29,0.63,,is this tuff in roblox?
+MC-L2,Jemario,@Jemariooo,53.1K,long,PpL-cncZ8Bg,2026-11-15T11:24,600.4,349016,,,98389,3.55,6.57,A:>=3x_median_30d,what is going on in this horror mod💔
+MC-L2,Jemario,@Jemariooo,53.1K,long,pNhlVf9Dct4,2026-11-13T11:16,648.5,97865,,,112611,0.87,1.84,,"""yo bro hop on this horror mod"""
+MC-L2,Jemario,@Jemariooo,53.1K,long,GjLQoN4lAI4,2026-11-10T11:04,720.8,98913,,,112087,0.88,1.86,,a minecraft horror mod for GOOD BOYS only..
+MC-L2,Jemario,@Jemariooo,53.1K,long,wtLu_d01aNU,2026-11-07T11:20,792.5,41960,,,112611,0.37,0.79,,just delete AI at this point
+MC-L2,Jemario,@Jemariooo,53.1K,long,HQfnI5B8LRI,2026-11-05T10:48,841.0,126309,,,98389,1.28,2.38,,most disappointing horror mod ever💔
+MC-L2,Jemario,@Jemariooo,53.1K,long,JgO2huTresg,2026-11-02T09:34,914.2,228827,,,98389,2.33,4.31,,just look at the thumbnail bro💔
+MC-L2,Jemario,@Jemariooo,53.1K,long,Hhyr9yeHJ9w,2026-10-31T09:16,962.5,128382,,,98389,1.3,2.42,,They finally made a good horror mod
+MC-L2,Jemario,@Jemariooo,53.1K,long,-_QlOeDE2gU,2026-10-29T08:13,1011.6,27084,,,112611,0.24,0.51,,maybe minecraft isn't for me after all💔
+MC-L2,Nefloq,@Nefloq,63.6K,long,2A9O2vavHFQ,2026-12-05T00:28,131.3,38465,,,65734,0.59,0.6,,Something Woke Up in Minecraft's Pacific Northwest...
+MC-L2,Nefloq,@Nefloq,63.6K,long,Lay8zUN_kp4,2026-11-27T10:36,313.2,64968,,,62527,1.04,1.02,,We Are No Longer at the Top of the Food Chain...
+MC-L2,Nefloq,@Nefloq,63.6K,long,08WzsJVmcjI,2026-11-20T15:20,476.5,43130,,,65734,0.66,0.68,,Surviving The Alaskan Wilderness In Minecraft Hardcore
+MC-L2,Nefloq,@Nefloq,63.6K,long,M8LAyAv1sBM,2026-11-15T22:42,589.1,451363,,,61761,7.31,7.1,A:>=3x_median_30d,I Entered a World Where Dinosaurs Still Rule...
+MC-L2,Nefloq,@Nefloq,63.6K,long,IFWQ51m4eM8,2026-10-30T13:00,982.8,20755,,,65734,0.32,0.33,,Something Is WATCHING You
+MC-L2,Nefloq,@Nefloq,63.6K,long,gQXLktDq_z4,2026-10-23T09:29,1154.3,58554,,,65734,0.89,0.92,,The Sirens Are Getting Closer... Siren Head Forest
+MC-L2,Nefloq,@Nefloq,63.6K,long,epc1XkkbMug,2026-10-11T14:35,1437.2,50183,,,65734,0.76,0.79,,It Followed Me Through the Woods...
+MC-L2,Nefloq,@Nefloq,63.6K,long,9nM_n8x8SVU,2026-09-30T17:25,1698.4,117986,,,61761,1.91,1.86,,There Was Only One Way To Kill It... / FULL MOVIE
+MC-L2,Nefloq,@Nefloq,63.6K,long,aYB1nXpad5A,2026-09-17T10:37,2017.2,76126,,,61761,1.23,1.2,,There's a Way To Kill It...
+MC-L2,Nefloq,@Nefloq,63.6K,long,lNFOELHeblk,2026-09-02T13:00,2374.8,1095363,,,61761,17.74,17.22,,Something Is Hiding Within Minecraft’s Appalachian Mountains… / FULL MOVIE
+MC-L2,Nefloq,@Nefloq,63.6K,long,GX81_OAdNhY,2026-08-29T15:44,2468.1,145464,,,61761,2.36,2.29,,Something Colossal Is Hunting Me…
+MC-L2,Nefloq,@Nefloq,63.6K,long,iS_xeDv_J0c,2026-08-19T11:00,2712.8,265600,,,61761,4.3,4.18,,It Was Bigger Than The Mountains...
+MC-L2,Nefloq,@Nefloq,63.6K,long,eNobBDaAXY4,2026-08-08T13:00,2974.8,51320,,,65734,0.78,0.81,,Surviving Minecraft's DEADLIEST Dinosaur... The Parasitic Rex
+MC-L2,Nefloq,@Nefloq,63.6K,long,Jf_e8hiGKG4,2026-07-30T13:00,3190.8,66500,,,61761,1.08,1.05,,It's Far Bigger Than The Mountains...
+MC-L2,Nefloq,@Nefloq,63.6K,long,HWnt6hJ3jyw,2026-07-23T15:28,3356.3,9761,,,65734,0.15,0.15,,Minecraft Wasn’t Ready for This Terraria Mod…
+MC-L2,Swayle,@Swayle,1.39M,long,nABINB9lMc0,2026-12-08T21:00,38.8,448827,209985,238842,690277,0.65,0.32,,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+MC-L2,Swayle,@Swayle,1.39M,long,WnUHVhWHZhI,2026-12-03T03:03,176.8,434544,,,690277,0.63,0.31,,It Was Bigger Than the Trees...
+MC-L2,Swayle,@Swayle,1.39M,long,mS_Hi_YbwLg,2026-11-30T01:47,250.0,1237207,1209253,27954,620276,1.99,0.89,,Why Is Nobody Talking About This Horror Mod…
+MC-L2,Swayle,@Swayle,1.39M,long,CVVYkVIFWKo,2026-11-28T16:00,283.8,465355,,,690277,0.67,0.33,,This Thing Shouldn't Exist in Minecraft...
+MC-L2,Swayle,@Swayle,1.39M,long,FMAereQkszw,2026-11-24T20:30,375.3,478979,,,690277,0.69,0.34,,They Somehow Made The Stalker Mod EVEN WORSE...
+MC-L2,Swayle,@Swayle,1.39M,long,ElpPq7cYUc0,2026-11-22T16:00,427.8,408574,,,690277,0.59,0.29,,Minecraft's NEW Jaws Horror Mod is HORRIFYING..
+MC-L2,Swayle,@Swayle,1.39M,long,ezz67OeGXi4,2026-11-15T16:00,595.8,988689,,,620276,1.59,0.71,,Godzilla Minus Zero in Minecraft is TERRIFYING..
+MC-L2,Swayle,@Swayle,1.39M,long,pVNuPpMUXK4,2026-10-31T15:00,956.8,717530,,,620276,1.16,0.52,,Minecraft's NEW Smile Horror Mod is DISTURBING...
+MC-L2,Swayle,@Swayle,1.39M,long,bvx2gKKwG40,2026-10-24T15:00,1124.8,577529,,,690277,0.84,0.42,,This Horror Mod is Years Ahead of Its Time...
+MC-L2,Swayle,@Swayle,1.39M,long,_CAmsCrqSug,2026-10-17T15:00,1292.8,1589471,,,620276,2.56,1.14,,I Created a Horror Mod That is Smarter Than You...
+MC-L2,Swayle,@Swayle,1.39M,long,Vk9C12vfY0Q,2026-10-08T18:00,1505.8,951062,,,620276,1.53,0.68,,This Dexter Horror Mod Is NIGHTMARE Fuel...
+MC-L2,Swayle,@Swayle,1.39M,long,yfUjQFEC1xA,2026-09-28T19:00,1744.8,541856,,,690277,0.78,0.39,,I Thought I Lost It…
+MC-L2,Swayle,@Swayle,1.39M,long,5ztQeNyuHe8,2026-09-19T15:00,1964.8,939394,,,620276,1.51,0.68,,I Couldn’t Outrun It…
+MC-L2,Swayle,@Swayle,1.39M,long,By8Ee1q9F8M,2026-09-13T19:00,2104.8,663024,,,647529,1.02,0.48,,The NEW Cat in the Hat Horror Mod is HORRIFYING..
+MC-L2,Swayle,@Swayle,1.39M,long,sACB31ATwuI,2026-09-10T20:00,2175.8,2353065,,,620276,3.79,1.69,,Minecraft's NEW Dexter Horror Mod is DISTURBING...
+MC-L2,Syllo,@xSyllo,109K,long,sFOKgob8IoI,2026-11-23T23:30,396.3,142620,,,180486,0.79,1.31,,Something in the Desert Is Hunting Me...
+MC-L2,Syllo,@xSyllo,109K,short,-wqlvPq_VXk,2026-11-20T23:30,468.3,12722,,,45538,0.28,0.12,,FULL VIDEO😱🔽
+MC-L2,Syllo,@xSyllo,109K,long,h39AYCgrmlc,2026-11-06T00:00,827.8,177336,,,180486,0.98,1.63,,Something In The Desert Is Trying To Kill Me...
+MC-L2,Syllo,@xSyllo,109K,long,kEB3rvtyhpo,2026-10-15T00:00,1355.8,93750,,,180486,0.52,0.86,,There's Something Strange in This Forest...
+MC-L2,Syllo,@xSyllo,109K,long,2RO3AoGbcNM,2026-09-30T22:30,1693.3,254043,,,177336,1.43,2.33,,My World is Trying to Kill Me... [FULL MOVIE]
+MC-L2,Syllo,@xSyllo,109K,long,J1n6IcodljY,2026-09-23T22:30,1861.3,180486,,,177336,1.02,1.66,,My World Doesn't Want Me Here...
+MC-L2,Syllo,@xSyllo,109K,short,2bD9TZHDnH8,2026-09-22T22:30,1885.3,46817,,,40816,1.15,0.43,,FULL VIDEO🔽😱
+MC-L2,Syllo,@xSyllo,109K,short,pv168TWIHVs,2026-09-17T22:00,2005.8,44260,,,42095,1.05,0.41,,FULL VIDEO😭🔽
+MC-L2,Syllo,@xSyllo,109K,long,QxVLrB5HyvU,2026-09-16T23:00,2028.8,420693,,,177336,2.37,3.86,,My World is Trying to Get Rid of Me...
+MC-L2,Syllo,@xSyllo,109K,short,4JnTThzTtio,2026-09-05T23:00,2292.8,47886,,,40816,1.17,0.44,,FULL VIDEO 🔽😱
+MC-L2,Syllo,@xSyllo,109K,long,zQJQk6bKodA,2026-09-02T23:00,2364.8,505632,,,177336,2.85,4.64,,Something in My World Is Trying to Kill Me...
+MC-L2,Syllo,@xSyllo,109K,long,prLqoXvuquA,2026-08-23T23:45,2604.1,550756,,,177336,3.11,5.05,,It Found You in The Fields...
+MC-L2,Syllo,@xSyllo,109K,short,hggprdRyE7U,2026-08-18T23:30,2724.3,37373,,,45538,0.82,0.34,,Full Video 😳🔽
+MC-L2,Syllo,@xSyllo,109K,long,ULH-moGwQfU,2026-08-13T23:30,2844.3,146387,,,180486,0.81,1.34,,I Thought It Was a Deer...
+MC-L2,Syllo,@xSyllo,109K,long,J0Jxe68SvEs,2026-08-04T02:00,3081.8,142625,,,180486,0.79,1.31,,Something is Obsessed With Me...
+MC-L2,Zachobuilds,@zachobuilds,880K,long,ZwNCoy2llo8,2026-12-05T23:02,108.8,69271,,,3591887,0.02,0.08,,Reacting To My 2026 ARGs
+MC-L2,Zachobuilds,@zachobuilds,880K,long,P1Nk0VJLU9A,2026-10-10T17:31,1458.3,3964462,,,3515511,1.13,4.51,,Finding The End Of The Skin Caves
+MC-L2,Zachobuilds,@zachobuilds,880K,long,CWlvugmv90w,2026-08-08T16:00,2971.8,5477466,,,3515511,1.56,6.22,,The Player Who Learned They Aren’t Real
+MC-L2,Zachobuilds,@zachobuilds,880K,short,VrBhxxIEMTs,2026-05-05T16:40,5251.1,68124,,,,,0.08,,am i allowed to make edits of my own videos?
+MC-L2,Zachobuilds,@zachobuilds,880K,long,y3g75BwfxOc,2026-05-02T16:01,5323.8,2614223,,,3591887,0.73,2.97,,The Story Of A World You Will Never See Again
+MC-L2,Zachobuilds,@zachobuilds,880K,long,iWcTlKnUp-U,2026-02-28T17:01,6834.8,1894863,,,3591887,0.53,2.15,,Finding the player that did this to him
+MC-L2,Zachobuilds,@zachobuilds,880K,long,TIBV65rK7v8,2025-12-13T22:52,8677.0,113636,,,3591887,0.03,0.13,,Reacting To My 2025 ARGs
+MC-L2,Zachobuilds,@zachobuilds,880K,long,dBt0FmZ0kFc,2025-11-29T16:00,9019.8,4697867,,,3515511,1.34,5.34,,“I got hired to watch over a server that doesn’t exist…”
+MC-L2,Zachobuilds,@zachobuilds,880K,long,cQJ3zYcjb9Q,2025-09-20T16:01,10699.8,4387534,,,3515511,1.25,4.99,,Found Footage of a World that Knows You
+MC-L2,Zachobuilds,@zachobuilds,880K,long,7lG3phX_a3g,2025-08-02T17:00,11874.8,2489870,,,3591887,0.69,2.83,,The murder mystery game that bled into real life
+MC-L2,Zachobuilds,@zachobuilds,880K,short,hp2jUSSZ70M,2025-07-01T17:24,12642.4,148176,,,,,0.17,,I don't make Minecraft update content anymore but for my boy gopper colem i had to
+MC-L2,Zachobuilds,@zachobuilds,880K,long,UJao9KzjOiM,2025-05-17T16:00,13723.8,3591887,,,3515511,1.02,4.08,,This creepy Alpha Minecraft channel is livestreaming AGAIN
+MC-L2,Zachobuilds,@zachobuilds,880K,long,HB20kh8FhpI,2025-02-02T17:00,16218.8,3515511,,,3591887,0.98,3.99,,“This disturbing world changes every time I log out…”
+MC-L2,Zachobuilds,@zachobuilds,880K,long,MAZbUyV5mM4,2024-11-23T16:54,17922.9,3730854,,,3515511,1.06,4.24,,People on this server have been going missing..
+MC-L2,Zachobuilds,@zachobuilds,880K,long,gP89mgXrS8M,2024-09-28T17:44,19266.1,0,,,3553699,,,,Watching and reacting to Minecraft LIVE 2024
+MC-L2,al1,@al1craft.,1.71M,long,ccFy14JyFsw,2026-12-06T12:00,95.8,411683,380943,30740,1351630,0.3,0.24,,"""It's Smarter Than Us"""
+MC-L2,al1,@al1craft.,1.71M,long,_7NVTLmJvjU,2026-11-29T12:00,263.8,1537047,1513986,23061,1120786,1.37,0.9,,SCP: VOID
+MC-L2,al1,@al1craft.,1.71M,short,wYls3tyV044,2026-11-26T16:00,331.8,76249,,,,,0.04,,godzilla in minecraft?😱⬇️⬇️⬇️
+MC-L2,al1,@al1craft.,1.71M,long,MqXj6Co2UD4,2026-11-21T12:00,455.8,1041701,,,1351630,0.77,0.61,,We Played THE UPDATED GOD MOD
+MC-L2,al1,@al1craft.,1.71M,long,mp3v7t9PNJ0,2026-11-20T12:30,479.3,375358,,,1351630,0.28,0.22,,We Thought It Was a Mountain [FULL MOVIE]
+MC-L2,al1,@al1craft.,1.71M,short,7vO-jSNVAk8,2026-11-18T18:00,521.8,68224,,,,,0.04,,two godzillas😱⬇️⬇️⬇️
+MC-L2,al1,@al1craft.,1.71M,short,TA4iUhGGeaI,2026-11-17T21:23,542.4,57091,,,,,0.03,,godzilla full video😱⬇️⬇️⬇️
+MC-L2,al1,@al1craft.,1.71M,long,uPVlvP-E0Rc,2026-11-14T12:00,623.8,1120786,,,1351630,0.83,0.66,,The Mountains Are Fighting
+MC-L2,al1,@al1craft.,1.71M,long,xo3J79RM4rM,2026-11-06T12:00,815.8,1351630,,,1120786,1.21,0.79,,They're Bigger Than Mountains
+MC-L2,al1,@al1craft.,1.71M,long,xdGMMA8kOUU,2026-10-25T12:00,1103.8,2903892,,,1120786,2.59,1.7,,We Thought It Was a Mountain
+MC-L2,al1,@al1craft.,1.71M,long,xFPAGGbbkH0,2026-10-17T12:00,1295.8,1049341,,,1351630,0.78,0.61,,Our World is ALIVE
+MC-L2,al1,@al1craft.,1.71M,long,XQMr09gufSI,2026-10-10T12:15,1463.6,1438089,,,1120786,1.28,0.84,,We Defeated THE ICE BEAR MOD
+MC-L2,al1,@al1craft.,1.71M,long,esoTS21OwmE,2026-10-03T12:00,1631.8,808245,,,1351630,0.6,0.47,,Something is Obsessed With Us
+MC-L2,al1,@al1craft.,1.71M,long,9yzn0wcqBmY,2026-09-13T12:00,2111.8,2217365,,,1120786,1.98,1.3,,We Played THE ICE BEAR MOD
+MC-L2,al1,@al1craft.,1.71M,long,Dyk0mXyoK_g,2026-08-30T12:00,2447.8,1708583,,,1120786,1.52,1.0,,Something is Obsessed With You
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,kUnfajMLDvM,2026-12-07T21:01,62.8,2315,,,25592,0.09,0.08,,NOOB vs PRO vs HACKER Accidentally Enter BLOX WORLD?! 🌀😱
+MC-S1,Cube Clash,@CubeClash_09,29.1K,long,WX5zA1QacTY,2026-12-05T21:16,110.6,205,,,,,0.01,,"NOOB vs PRO vs HACKER: Escaping 10 IMPOSSIBLE Prisons! ($1 to $1,000,000)"
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,_OEnX0Pj208,2026-12-04T21:12,134.6,2444,,,25592,0.1,0.08,,NOOB'S 0 DMG RUSTY DAGGER vs PRO'S 9999 DMG DRAGON SWORD?! 🗡️💥 #shorts
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,Y-snLXYRX8E,2026-12-03T22:00,157.8,4102,,,25592,0.16,0.14,,NOOB vs PRO: Who Is the BETTER School Principal?! 🏫🍕 #shorts
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,5pn56Ibm09I,2026-12-02T22:32,181.3,6467,,,25592,0.25,0.22,,Can a $1 MIRROR Beat a $10 BILLION Space Laser?! 🔴🪞 #shorts
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,GuxoIOa8EBc,2026-12-01T22:00,205.8,25903,,,19620,1.32,0.89,,"NOOB vs PRO: Who Survives the 1,000-TON HYDRAULIC PRESS?! 🗜️💥"
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,I9opdTj3xrM,2026-11-29T22:00,253.8,15180,,,25592,0.59,0.52,,60 SECONDS to Build a TORNADO-PROOF House! 🌪️🏠
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,6I4fCGYUTP0,2026-11-28T22:00,277.8,19620,,,25592,0.77,0.67,,NOOB vs PRO: Who Survives QUICKSAND? ⏳🏜️
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,YRr9xZvRqAg,2026-11-27T22:00,301.8,25592,,,19620,1.3,0.88,,NOOB vs PRO: Who Survives THIN ICE? 🧊❄️
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,GRHMVeZDuFM,2026-11-27T06:23,317.4,90001,,,19620,4.59,3.09,A:>=3x_median_30d,NOOB vs PRO: Who Survives the ACID RAIN?! ☢️
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,z90e_bidSRk,2026-11-26T22:00,325.8,50480,,,19620,2.57,1.73,,60 SECONDS to Build a FLOOD-PROOF House! 🌊⏱️ Noob vs Pro
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,ArvbQ6PU-F0,2026-11-25T22:19,349.5,15390,,,25592,0.6,0.53,,NOOB vs PRO vs HACKER: Who Survives the ZOMBIE APOCALYPSE? 🧟 Part 2
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,CoL-oF5dEbs,2026-11-25T07:00,364.8,29977,,,19620,1.53,1.03,,NOOB vs PRO vs HACKER: Who Survives the ZOMBIE APOCALYPSE? 🧟 Part 1
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,Nlm9fUWUIkU,2026-11-24T07:00,388.8,103247,,,19620,5.26,3.55,A:>=3x_median_30d,60 SECONDS to Build an EARTHQUAKE-PROOF House! 🏠⏱️ NOOB vs PRO
+MC-S1,Cube Clash,@CubeClash_09,29.1K,short,ZhJeApOxtN0,2026-11-23T22:00,397.8,65260,,,19620,3.33,2.24,A:>=3x_median_30d,NOOB vs PRO vs HACKER: Who Survives the SOLAR STORM? ☀️⚡
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,long,xP2drWLof3M,2026-12-09T21:09,14.7,158,,,,,0.0,,BEST MINECRAFT BUILDS 🏰 - Noob vs Pro vs Hacker vs God 😱 Amazing Builds Compilation
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,Xu2HKTPojug,2026-12-07T19:50,64.0,88713,,,253927,0.35,0.86,,SPONGEBOB BUILD BATTLE 🧽 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,9KG0Qva18_0,2026-12-04T19:07,136.7,1192681,1066073,126608,217849,5.47,11.58,A:>=3x_median_30d;A:>=5x_subs,BURGER BUILD BATTLE 🍔 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,Q4wvZfNsEBY,2026-12-03T22:16,157.6,79470,,,253927,0.31,0.77,,SPIDER-MAN BUILD BATTLE 🕷️ - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,1_LN-Fs8d58,2026-11-28T17:58,281.9,179303,,,253927,0.71,1.74,,CAKE BUILD BATTLE 🎂 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,4scHFqIPAps,2026-11-14T11:36,624.2,190658,,,253927,0.75,1.85,,STAR WARS BUILD BATTLE 🌌 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,q2ntFPehfVM,2026-11-04T17:14,858.6,1743560,,,217849,8.0,16.93,,PIZZA BUILD BATTLE 🍕 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,sp-dxiu3fSE,2026-10-21T15:48,1196.0,172791,,,253927,0.68,1.68,,TROLLFACE STATUE BUILD BATTLE 🤪 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,dSsD1EIDAoQ,2026-10-13T19:08,1384.7,644244,,,217849,2.96,6.25,,IRON-MAN STATUE BUILD BATTLE 🔥 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,w53Jbu9ja0U,2026-10-10T16:30,1459.3,97626,,,253927,0.38,0.95,,DEER 99 NIGHTS STATUE BUILD BATTLE 🌲 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,jKcUK85UXD4,2026-10-05T16:44,1579.1,1562172,,,217849,7.17,15.17,,GOLEM STATUE BUILD BATTLE 🎃 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,LItqvXHuPuo,2026-10-04T16:13,1603.6,217849,,,253927,0.86,2.12,,UFO BUILD BATTLE 🛸 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,RjZvX3ouwC4,2026-09-28T21:01,1742.8,2931439,,,217849,13.46,28.46,,STEVE STATUE BUILD BATTLE ⛏️ - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,xSzHgmKtzzM,2026-09-27T20:56,1766.9,1149405,,,217849,5.28,11.16,,HULK BUILD BATTLE 😤💥 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,@HamsterWorker,103K,short,UebFVkB_z9Q,2026-09-25T17:38,1818.2,253927,,,217849,1.17,2.47,,VERITY BUILD BATTLE 🙂  - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,oWX_iMA_bWw,2026-12-09T22:19,13.5,99431,,,90330,1.1,10.93,A:>=5x_subs,Who can build the best roller coaster?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,pMAJS6bEd4w,2026-12-08T21:19,38.5,211497,,,90330,2.34,23.24,A:explosive_5d;A:>=5x_subs,Giant Netherite Pickaxe vs Diamond ⛏️
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,U-5gAwETk9E,2026-12-08T11:30,48.3,71329,,,95160,0.75,7.84,A:>=5x_subs,Who can beat the most zombies?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,bCgKcylfclY,2026-12-07T11:00,72.8,43372,,,95160,0.46,4.77,,Don't jump without a water bucket…
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,Vo3ToMyydSs,2026-12-06T11:15,96.6,92550,,,92940,1.0,10.17,A:>=5x_subs,Don't dig straight up…
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,OSpPZSptzYU,2026-12-05T11:58,119.9,88110,,,95160,0.93,9.68,A:>=5x_subs,Who hatches the best pet?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,long,r3DAa5-xeWA,2026-12-04T21:53,133.9,3097,,,,,0.34,,"Last to Leave the Island Wins 1,000 Diamonds!"
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,mvJT-fng5xw,2026-12-04T11:00,144.8,589237,572425,16812,90330,6.52,64.75,A:>=3x_median_30d;A:>=5x_subs,Don't dig in the wrong spot…
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,JPtn_N-dkc4,2026-12-03T21:53,157.9,97770,,,90330,1.08,10.74,A:>=5x_subs,LVL 1 vs LVL 10 House vs TNT
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,kbCqTfdW0IE,2026-12-02T11:36,192.2,40748,,,95160,0.43,4.48,,Who can stack the most on their head?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,S9hRQ_YNhFE,2026-12-01T11:15,216.6,135270,,,90330,1.5,14.86,A:>=5x_subs,Never dig straight down…
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,SoLcEA4MC9g,2026-11-30T11:30,240.3,155382,,,90330,1.72,17.07,A:>=5x_subs,Who can build the best cloud house?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,kRev8F484P8,2026-11-29T12:38,263.2,69960,,,95160,0.74,7.69,A:>=5x_subs,Who can fly the farthest?
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,long,-H8YYtIfHZY,2026-11-29T11:30,264.3,6089,,,,,0.67,,"Minecraft Build Battle: Castle, Rocket & Self-Portrait?!"
+MC-S1,Mochi & Pals,@Mochiandpalstv,9.1K,short,XPWDQeYwlSg,2026-11-28T22:23,277.4,76490,,,95160,0.8,8.41,A:>=5x_subs,Who can get the crown first?
+MC-S1,Yam Technology,@YamTechnology,131K,short,R1Ke_dBt924,2026-12-10T07:00,4.8,28440,,,121459,0.23,0.22,,Minecraft Mobs vs Hungry Frog! 🐸🔥 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,eVaVlGSVmg0,2026-12-09T13:00,22.8,30874,,,121459,0.25,0.24,,3 Steves vs Lava: Who Survives? 🌋🔥 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,FtDCqeqq-oU,2026-12-09T07:00,28.8,20013,,,121459,0.16,0.15,,Iron Golem’s Cleaning Day 😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,apsWwGEVQuc,2026-12-08T15:42,44.1,338493,269499,68994,97998,3.45,2.58,A:>=3x_median_30d;A:explosive_5d,Which Steve Fits In The Yellow Box? 📦👀 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,w8Q5tFFZ8gM,2026-12-08T07:00,52.8,82858,,,121459,0.68,0.63,,What Happens When You Drop Random Items on Steve? 👀 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,En1aM1qV5MQ,2026-12-07T16:55,66.9,314671,259129,55542,97998,3.21,2.4,A:>=3x_median_30d;A:explosive_5d,Who Survives The Bridge? 😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,XNWRZdxSgug,2026-12-07T07:00,76.8,129781,,,97998,1.32,0.99,,Never Shoot an Iron Golem! 🏹💀 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,SaeT4ozJgYI,2026-12-06T16:10,91.7,41875,,,121459,0.34,0.32,,Instant Karma for Giant Frog! 🐸😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,uYPXb4mrQIY,2026-12-06T07:00,100.8,28855,,,121459,0.24,0.22,,Can Steve Survive 3 Traps? ⚠️😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,X_0tUVRjBu8,2026-12-05T17:16,114.6,49149,,,121459,0.4,0.38,,Which Steve Survives The Bridge? 🌉👀 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,zKBbykjOTQI,2026-12-05T07:00,124.8,113138,,,106319,1.06,0.86,,"Dropping Ghast, TNT & Cake on Steve! 👻🧨 #minecraft"
+MC-S1,Yam Technology,@YamTechnology,131K,short,OBc2CqBafl4,2026-12-04T15:00,140.8,1203689,,,97998,12.28,9.19,A:>=3x_median_30d;A:>=5x_subs,Can 3 Steves Survive The Hammer? 🔨😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,zQNPAu6UIsc,2026-12-04T07:00,148.8,1553552,1490122,63430,97998,15.85,11.86,A:>=3x_median_30d;A:>=5x_subs,Who Falls Off The Bridge First? 💧😱 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,xnD7m_H-4Pc,2026-12-03T18:07,161.7,1679929,,,97998,17.14,12.82,A:>=3x_median_30d;A:>=5x_subs,Putting 3 Steves in a Box! 📦🔥 #minecraft
+MC-S1,Yam Technology,@YamTechnology,131K,short,B3r-y1j0CO0,2026-12-03T07:00,172.8,1895264,,,97998,19.34,14.47,A:>=3x_median_30d;A:>=5x_subs,3 Steves vs Giant Cookie! 🍪💥 #minecraft
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,Lb1cRlzwGfw,2026-12-10T05:41,6.2,43407,,,180705,0.24,3.44,,Steve build a monster army! #minecraft #shorts
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,J7HEqIhurx4,2026-12-08T06:27,53.4,551689,,,170592,3.23,43.78,A:>=3x_median_30d;A:explosive_5d;A:>=5x_subs,Who is the Monster?! #Minecraft #animation
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,5qwD4fiB_qk,2026-12-07T07:55,76.0,266170,,,170592,1.56,21.12,A:>=5x_subs,Minecraft with guns part12! #Minecraft #animation
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,N1juWCoegEw,2026-12-06T13:51,94.0,61563,,,180705,0.34,4.89,,"Minecraft, but bad guys win! #Minecraft #shorts"
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,hqco_ospHmk,2026-12-06T07:03,100.8,170592,,,180705,0.94,13.54,A:>=5x_subs,Can Steve POP the Zombie?! Every Pump is STRONGER! #Minecraft #shorts
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,4iDYyCRto3E,2026-12-05T05:42,126.2,896548,,,170592,5.26,71.15,A:>=3x_median_30d;A:>=5x_subs,Minecraft with guns part11! #Minecraft #animation
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,lWGJLfURBjU,2026-12-04T12:57,142.9,35672,,,180705,0.2,2.83,,"Steve Vs 1,000,000,000 Verities (Falsity)! #Minecraft #shorts #verity"
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,oZgAbjrtci0,2026-12-03T06:49,173.1,376581,,,170592,2.21,29.89,A:>=5x_subs,"Minecraft With Guns part 10🔫 Steve VS 1,000,000,000 Zombies, Ep. 90! #minecraft #action #challenge"
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,zcm4WEpSNos,2026-12-02T11:05,192.8,5281,,,180705,0.03,0.42,,Steve Takes On A Titan Zombie Horde #minecraft #shorts #survival
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,Vt8gnglEnXM,2026-12-02T06:19,197.6,290148,,,170592,1.7,23.03,A:>=5x_subs,Steve vs The Ultimate Enderman Titan Part 2! 🤯 #minecraft #shorts #animation
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,1CMLmoiPkj8,2026-11-30T07:29,244.4,39677,,,180705,0.22,3.15,,"When Steve uses 100% of his mind 💀💀💀 Steve Vs 1,000,000,000 Zombies"
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,long,HnlIglf20sA,2026-11-29T11:45,264.1,279,,,,,0.02,,How Xteve animated shorts are created #1
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,8WHEmBtCe00,2026-11-29T06:18,269.6,180705,,,170592,1.06,14.34,A:>=5x_subs,Minecraft Slaying bloodbath Godzilla? Minecraft with guns #minecraft #shorts #animation
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,3AzRPQZyYCg,2026-11-28T05:36,294.3,81624,,,180705,0.45,6.48,A:>=5x_subs,"Verity Family trying to kill Steve 🔫❌ Steve Vs 1,000,000,000 Zombies #Minecraft #animation #shorts"
+MC-S1 adjacent,XTEVE ANIMATION!,@XteveAnimation,12.6K,short,c6a-1-SOn_A,2026-11-25T05:56,365.9,437448,,,170592,2.56,34.72,,Minecraft with guns part 7 💀Steve Vs Verity Army! #minecraft #shorts #animation
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,AUrF76hq9OA,2026-12-10T11:00,0.8,1019,,,51261,0.02,0.0,,How Many PUMPKINS Will Destroy Giant Steve?! 🎃💥 #minecraft #teardown #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,i9fBPSgeW1A,2026-12-09T16:00,19.8,49815,,,50791,0.98,0.1,,Tiny to Colossal Earths VS Horror Steve! 🌍😱💥 #minecraft #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,LgoxMFGG6J4,2026-12-09T11:00,24.8,52707,,,49345,1.07,0.11,,How Many Mars Destroy Giant Steve? 🔴🌪️ #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,JANue7PkXz4,2026-12-08T17:00,42.8,93807,,,49345,1.9,0.19,,How Many Jupiters Destroy Giant Steve? 🟠⚡ #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,CCEWW0vhF1s,2026-12-08T11:00,48.8,86231,,,49345,1.75,0.17,,How Many Uranus Destroy Giant Steve? 🩵💎 #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,long,gVTQoUjl2EQ,2026-12-07T14:00,69.8,739,,,,,0.0,,an Steve Survive 100-Block Drops & 100 Creepers?
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,x82g0WYc110,2026-12-07T11:00,72.8,62797,,,49345,1.27,0.13,,Tiny to Giant Tridents vs Mobs! 🔱⚡ #minecraft #teardown #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,S9it0OTl1-I,2026-12-06T16:00,91.8,27561,,,51261,0.54,0.06,,Tiny to COLOSSAL Wrecking Balls vs Giant Steve's Castle! ⛓️🏰 #minecraft #teardown #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,fEhSDLZOK-o,2026-12-06T10:00,97.8,7718,,,51261,0.15,0.02,,0% vs 100% Soft Body vs Steel Shredder 😱 #softbody #physics #3danimation
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,kOU9lxVebfE,2026-12-05T16:50,115.0,477874,406199,71675,49345,9.68,0.97,A:>=3x_median_30d;A:explosive_5d,Mercury vs Every Size Steve! ☄️🌳 (Tiny to Colossal) #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,long,Okoy6KpUoBw,2026-12-05T13:00,118.8,4535,,,,,0.01,,What Happens at Cut 616? Slicing Down to Planck Scale
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,4cMQv1QLjy8,2026-12-05T10:00,121.8,40295,,,51261,0.79,0.08,,1 vs 10 vs 100 CHARGED CREEPERS vs Giant Armored Steve! ⚡💥 #minecraft #teardown #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,y4idx_RuAyo,2026-12-04T16:30,139.3,20769,,,51261,0.41,0.04,,Wood to Netherite Giant Spring Mousetrap (Diamond Bait!) vs 6 Mobs! 😱💥 #minecraft #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,PruvWzlt-UQ,2026-12-04T10:30,145.3,48876,,,51261,0.95,0.1,,How Many Spears will Destroy ALL Planets? 🌍💥 #minecraft #shorts
+MC-S2,3D Animation Blender,@3DAnimationBlender-17,495K,short,rIpvow3G6dM,2026-12-03T17:00,162.8,204178,,,49345,4.14,0.41,A:>=3x_median_30d,How Many Black Holes Destroy Giant Steve? 🕳️🟣 #shorts
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,Y5fYDPd_uWU,2026-12-09T08:08,27.7,77808,,,240385,0.32,2.35,,Cone x Torus Soft Body Simulation🍩
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,dIWlHUtSCLQ,2026-11-29T08:05,267.8,1381558,1369462,12096,200745,6.88,41.74,A:>=3x_median_30d;A:>=5x_subs,Can it make it to the end? 🟢
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,LzSYASmIkP0,2026-11-25T11:12,360.6,46295,,,240385,0.19,1.4,,"Steel Ball vs 4 Materials, Which Sound Wins? 😳"
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,jdr729zsnps,2026-11-21T08:52,459.0,420330,,,200745,2.09,12.7,,"Filling Minecraft Steve with 100,000 Balls #minecraft #satisfying #animation"
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,hKcgn3BY2SA,2026-11-17T09:43,554.1,167024,,,240385,0.69,5.05,,Minecraft Alex vs Glass Full of Lava 💀🔥
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,r8MD4TyO4P0,2026-11-13T09:50,650.0,147620,,,240385,0.61,4.46,,Energy Balls vs Grass Simulation 🌿🔥
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,long,NVShQzM67b0,2026-11-08T12:24,767.4,63168,,,,,1.91,,The Most Relaxing Physics Simulations in 4K 🔥
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,oVfyMC-XR50,2026-11-04T12:08,863.7,421466,,,200745,2.1,12.73,,Can Steve Pop the Balloon?
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,7YVglHFcDaA,2026-11-02T10:32,913.3,234467,,,206664,1.13,7.08,,Soft 0% vs Soft 98% Physics Simulation 💧
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,VD6pU24BBS0,2026-10-30T09:45,986.1,100959,,,240385,0.42,3.05,,Steve Got Trapped In A Spider Web 🕷️🕸️
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,long,Bxas0QpSgVw,2026-10-29T02:15,1017.6,62559,,,,,1.89,,The Most Epic Minecraft Simulations of 2026🔥4K
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,cUUuB9q3JcA,2026-10-21T09:40,1202.2,14152866,,,200745,70.5,427.58,,Soft 0% vs Soft 99% Soft Body Simulation
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,pmgE4hAIZMI,2026-10-17T08:36,1299.2,246304,,,200745,1.23,7.44,,Can Verity Survive Lava? 💀
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,IVGpRoypaZQ,2026-10-14T11:30,1368.3,144383,,,240385,0.6,4.36,,Water Physics on Minecraft Alex💧💦
+MC-S2,Blendverse 3D,@Blendverse3d,33.1K,short,r7ZwL1XAUyw,2026-10-12T11:04,1416.8,751431,,,200745,3.74,22.7,,The Most Satisfying Slime Simulation
+MC-S2,Craft Lab3D,@craftlab3d,203K,long,jpvLbFh3Op8,2026-12-10T08:30,3.3,499,,,,,0.0,,The Most Incredible Minecraft Physics Simulations 🔥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,vP3M-TbZ0Xw,2026-12-08T08:15,51.6,8689,,,662910,0.01,0.04,,Minecraft Steve vs Hydraulic Press 💥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,EDRU7-Mzshw,2026-12-05T08:15,123.6,70896,,,662910,0.11,0.35,,Minecraft Steve vs Impossible Sword 💎
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,7MCHTp_75UI,2026-12-02T08:15,195.6,242275,,,662910,0.37,1.19,,Minecraft Steve vs Dangerous Cannons 💥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,fho64YZLnEo,2026-11-29T08:00,267.8,3309169,3098076,211093,339198,9.76,16.3,A:>=3x_median_30d;A:>=5x_subs,Minecraft Steve Goes to JAIL 🚔🔒
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,vg67O3xa6-Y,2026-11-26T08:15,339.6,5215720,,,339198,15.38,25.69,A:>=3x_median_30d;A:>=5x_subs,Satisfying Minecraft Wood Factory 🪓🪵
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,NNB87EjqpY8,2026-11-23T08:45,411.1,57096,,,662910,0.09,0.28,,Minecraft Alex vs Dangerous Glass 🔥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,DKNNaO86rQ4,2026-11-19T08:30,507.3,991323,,,339198,2.92,4.88,,Minecraft Steve vs Broken Car 💀
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,YTJ05GVjCMI,2026-11-17T08:30,555.3,122338,,,662910,0.18,0.6,,Minecraft Steve vs Cannon 💥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,KaSGoW_2h0Y,2026-11-13T08:15,651.6,889699,,,339198,2.62,4.38,,Minecraft Steve vs Death Machine 💀
+MC-S2,Craft Lab3D,@craftlab3d,203K,long,SurgrqBCTzw,2026-11-12T08:30,675.3,98849,,,,,0.49,,Minecraft Steve vs Deadliest Experiments – Satisfying Compilation 💀🔥
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,QHZOhx9J33U,2026-11-10T08:15,723.6,436122,,,565987,0.77,2.15,,Minecraft Alex vs Unbreakable Glass 💀
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,q3Ngg9LTEFI,2026-11-07T08:15,795.6,6709370,,,339198,19.78,33.05,,Minecraft Steve vs Hair Factory 💈
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,uiLAXLyBwlY,2026-10-30T08:15,987.6,13153840,,,339198,38.78,64.8,,Minecraft Steve vs Death Factory 💀
+MC-S2,Craft Lab3D,@craftlab3d,203K,short,lgkRh9JsYWk,2026-10-27T07:15,1060.6,75700,,,662910,0.11,0.37,,Minecraft Alex Tests Steve’s Armor 💥
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,dS1uqIMsqM0,2026-12-09T20:20,15.5,172230,,,597073,0.29,6.22,A:>=5x_subs,Tiny to Colossal Steve VS Mob Heads #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,gST3YuB0jfk,2026-12-08T19:57,39.9,965902,598810,367092,426620,2.26,34.87,A:explosive_5d;A:>=5x_subs,Which Earth Will Destroy All Zombies? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,JXzfMs1wFvE,2026-12-07T18:39,65.2,39038,,,597073,0.07,1.41,,Which Sulfur Cube Will Destroy All Planets? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,n_UXTeMZaXc,2026-12-06T16:39,91.2,487283,466618,20665,536410,0.91,17.59,A:>=5x_subs,How Many Axes Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,_oPOVqnQaa0,2026-12-05T16:15,115.6,706863,,,426620,1.66,25.52,A:>=5x_subs,How Many Swords Will Destroy All Minecraft Mobs? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,S4K3aT-6-Uk,2026-12-04T18:14,137.6,185049,,,597073,0.31,6.68,A:>=5x_subs,Tiny to Colossal Skeleton VS Planets #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,s5siZ7TSjEw,2026-12-03T10:26,169.4,167413,,,597073,0.28,6.04,A:>=5x_subs,Which Mars Will Destroy All Steves? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,NqGFFIvY1bw,2026-12-02T12:18,191.5,195651,,,597073,0.33,7.06,A:>=5x_subs,How Many Beacons Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,05-Yts9uX8o,2026-11-30T22:28,229.4,1025557,,,426620,2.4,37.02,A:>=5x_subs,How Many Tridents Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,0QNPnAds6Jw,2026-11-29T22:20,253.5,365958,,,597073,0.61,13.21,A:>=5x_subs,Tiny to Colossal Grinch VS Earths #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,HGf7t7hv9ac,2026-11-28T21:01,278.8,1232035,,,426620,2.89,44.48,A:>=5x_subs,Tiny to Colossal Zombie VS Steves #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,ehyjliRh3Xk,2026-11-27T22:45,301.1,219229,,,597073,0.37,7.91,A:>=5x_subs,How Many Gifts Will Destroy Giant Santa Steve? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,OgkQHl1dSvc,2026-11-26T21:24,326.4,1155558,,,426620,2.71,41.72,A:>=5x_subs,Which Earth Will Destroy All Steves? #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,BhW0zD3apMQ,2026-11-25T11:59,359.9,1993187,,,426620,4.67,71.96,A:>=3x_median_30d;A:>=5x_subs,Tiny to Colossal Zombie VS Mob Heads #minecraft #teardown
+MC-S2,CuBerry Gaming,@CuBerry-n8k,27.7K,short,oYDTtEQQO_0,2026-11-24T10:54,384.9,2162435,,,426620,5.07,78.07,A:>=3x_median_30d,Which Planet Will Destroy All Steves? #minecraft #teardown
+MC-S2,Ender,@Enderg2,19.5K,short,VXnyHc2XRPQ,2026-12-09T18:12,17.6,44170,,,71682,0.62,2.27,,Minecraft Vs Real Acacia Sign 🪧🪧#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,TfCqWwVn8Xo,2026-12-07T22:45,61.1,39000,,,71682,0.54,2.0,,Minecraft Vs Wooden Axe🪓🪓#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,9N-LMM6qjpg,2026-12-06T16:55,90.9,54446,,,71682,0.76,2.79,,Minecraft Vs Real Pale Moss🌳🌳#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,1OpEptFbNuw,2026-12-04T19:49,136.0,33087,,,71682,0.46,1.7,,Minecraft Vs Real Packed Ice🧊🧊#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,BAv_FA2rCwc,2026-12-03T18:56,160.9,59142,,,69334,0.85,3.03,,Minecraft Vs Real Mirrored Stone🪨💎#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,RZWN4q5VZJ0,2026-12-02T16:53,186.9,44659,,,71682,0.62,2.29,,Minecraft Vs Real Netherite Ingot🧩🧩#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,eDMyeCQQe1c,2026-12-01T17:42,210.1,106707,,,56794,1.88,5.47,A:>=5x_subs,Minecraft Vs Real Piston Head🎯🎯#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,3DIUjaoz-pI,2026-11-30T22:41,229.2,196998,,,56794,3.47,10.1,A:>=3x_median_30d;A:>=5x_subs,Minecraft Vs Real Ladder🪜🪜#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,u1SbNL7Ud1c,2026-11-29T21:14,254.6,54427,,,71682,0.76,2.79,,Minecraft Vs Real Sticks🪾🪾#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,Q5wLpToEErQ,2026-11-28T17:23,282.4,46453,,,71682,0.65,2.38,,Minecraft Vs Real Quartz Pillar⚒️⛏️#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,m6OGYNSHIVM,2026-11-27T16:17,307.6,210186,210135,51,56794,3.7,10.78,A:>=3x_median_30d;A:>=5x_subs,Minecraft Vs Real Fire Coral🪸🪸#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,FneNvxE5Bts,2026-11-26T16:07,331.7,340219,,,56794,5.99,17.45,A:>=3x_median_30d;A:>=5x_subs,Minecraft Vs Real Barrier🚧🚧#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,0koxRjqRKyA,2026-11-25T16:04,355.8,99100,,,56794,1.74,5.08,A:>=5x_subs,Minecraft Vs Real Stone Bricks🧱🧱#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,OFTCwdXHowU,2026-11-25T00:24,371.4,338130,,,56794,5.95,17.34,A:>=3x_median_30d,Minecraft Vs Real Barrel🛢🛢#blender3d #3dart #3danimation #minecraft
+MC-S2,Ender,@Enderg2,19.5K,short,HmrNT4X2VyU,2026-11-23T18:18,401.5,84222,,,56794,1.48,4.32,,Minecraft Vs Real Lodestone🪨⚔️#blender3d #3dart #3danimation #minecraft
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,7BvfbafhgZE,2026-12-10T03:00,8.8,30136,,,32768,0.92,1.29,,Steve Hid a Cheat Sheet in His Sleeve. Mom Was Watching 😳
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,14j8jrEpchE,2026-12-09T17:00,18.8,20738,,,32933,0.63,0.89,,Steve Told His Whole Class His Mom Is a Famous Chef 👩‍🍳
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,lmUpWC2WYa4,2026-12-09T10:00,25.8,4728,,,32933,0.14,0.2,,"Alex's Piggy Bank, a Doll House and a Puppy in the Snow 🐶"
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,qEJ8DREUwqg,2026-12-09T03:00,32.8,28359,,,32933,0.86,1.21,,Did Steve Really Brush His Teeth? Mom Has a Test 😂
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,o076DN8khQ0,2026-12-08T20:00,39.8,55300,,,29971,1.85,2.36,,Steve Called His New Glasses Uncool. He Didn't Know What Mom Did 😢
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,L6NYMQFM_wA,2026-12-08T17:00,42.8,9112,,,32933,0.28,0.39,,Pancakes on the Ceiling: Steve and Alex's Breakfast-in-Bed Surprise for Mom 😱
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,n6qHUvwgTJs,2026-12-08T10:00,49.8,58613,,,29971,1.96,2.5,,Steve at 5 vs Steve at 15 🥹
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,VTmy4q2aExE,2026-12-08T03:00,56.8,36067,,,29971,1.2,1.54,,Should Steve Give Grandma Her Bus Money Back? #minecraft
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,1Qnx7hZMpkc,2026-12-07T20:00,63.8,35730,,,29971,1.19,1.53,,Steve Wished His Little Sister Would Disappear 😳
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,5bFGzCV2_vg,2026-12-07T18:00,65.8,61712,,,29971,2.06,2.64,A:explosive_5d,Steve's Night With Mom vs His Night With Grandma 😂
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,GpRFFEU1TfI,2026-12-07T17:00,66.8,29806,,,32933,0.91,1.27,,"Little Steve Spilled His Soup. 20 Years Later, Mom Spilled Hers 😢"
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,5Lc10tuy0TQ,2026-12-07T16:00,67.8,14200,,,32933,0.43,0.61,,Steve Won the Gingerbread Contest With Alex's House. Then He Lifted It 😳
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,fGwJekH56mQ,2026-12-07T03:00,80.8,58295,,,29971,1.95,2.49,,"Alex Only Got One Cookie, So She Wrote Steve a Note 😂 #minecraftanimation"
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,BqOMEM4v5B8,2026-12-06T17:00,90.8,16722,,,32933,0.51,0.71,,Would You Spend Your Game Money on a Stranger in the Rain? ☔
+MC-S2,Gargamel Land,@GargamelLand,23.4K,short,TL-48LEqcr8,2026-12-06T10:00,97.8,210629,,,29971,7.03,9.0,A:>=3x_median_30d;A:explosive_5d;A:>=5x_subs,A Real Mole Is Trapped in the Arcade Game. Alex Has Her Piggy Bank 🥺
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,78BnWLA4vxg,2026-12-09T18:30,17.4,35749,,,29901,1.2,353.95,A:>=5x_subs,Steve vs Giant Shredder ⚙️ / Small to Giant #Minecraft #Steve #Shredder #VoxelDestruction #Blender
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,sNFA8uZ6Ymg,2026-12-08T20:25,39.5,37756,,,29901,1.26,373.82,A:>=5x_subs,Steve vs Sledgehammer 🔨 / Small to Giant #Minecraft #Steve #Sledgehammer #VoxelDestruction #Blender
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,bWcmHrkIyYo,2026-12-06T00:01,107.9,32703,,,29901,1.09,323.79,A:>=5x_subs,Steve vs. GIANT Domino Chain #Minecraft #Steve #DominoChain #VoxelDestruction #Blender #shorts
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,Ee8RMUZNDqE,2026-12-04T15:18,140.6,43423,,,29901,1.45,429.93,A:>=5x_subs,Steve vs. Bowling Balls 🎳 (Small to Giant) #Minecraft #Steve #Bowling #VoxelDestruction #Blender
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,K14JURRcFwg,2026-12-03T16:47,163.1,29901,,,30253,0.99,296.05,A:>=5x_subs,Steve vs. Hydraulic Press 💥/ Small to Giant #Minecraft #Steve #HydraulicPress #VoxelDestruction
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,ah1gCGej5AY,2026-12-02T17:48,186.1,34529,,,29901,1.15,341.87,A:>=5x_subs,Steve vs. Wrecking Ball  / Small to Giant #Minecraft #Steve #WreckingBall #VoxelDestruction #Blender
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,nB-0-z7DxD0,2026-12-01T14:08,213.8,30253,,,29901,1.01,299.53,A:>=5x_subs,Minecraft Steve vs. Meteorite ☄️ Small to Giant #Minecraft #Steve #VoxelDestruction #Blender #Shorts
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,dKAyztuPWSw,2026-11-30T22:40,229.2,32364,,,29901,1.08,320.44,A:>=5x_subs,Minecraft Steve vs. 4 Sizes of TNT 💥#Minecraft #Steve #TNT #VoxelDestruction #Blender #Shorts
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,9_8fZ4FJRDY,2026-11-29T18:00,257.9,24899,,,30253,0.82,246.52,A:>=5x_subs,Zombie vs. Falling Cloth #Shorts #Minecraft #Zombie #Blender #clothsimulation
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,HKauh04swho,2026-11-29T15:00,260.9,3887,,,30253,0.13,38.49,A:>=5x_subs,"Steve vs. Milk, Water & Lava #Shorts #Minecraft #Steve #Blender #Lava"
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,HhtrIVmgoPc,2026-11-29T12:57,262.9,7375,,,30253,0.24,73.02,A:>=5x_subs,Magma Cube vs. Falling Cloth #Shorts #Minecraft #MagmaCube #Blender #clothsimulation
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,X5flXDE4K0k,2026-11-28T23:00,276.9,1846,,,30253,0.06,18.28,A:>=5x_subs,Shulker vs. Falling Cloth #Shorts #Minecraft #Shulker #Blender #clothsimulation  #blender #minecraft
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,SNYr-tcB_Bk,2026-11-28T20:32,279.4,5586,,,30253,0.18,55.31,A:>=5x_subs,Minecraft Bed vs. Falling Cloth #Shorts #Minecraft #Blender #clothsimulation
+MC-S2,Robinson Animations,@RobinsonAnimations,101,short,xh62hovt4Qs,2026-11-28T18:13,281.7,1459,,,30253,0.05,14.45,A:>=5x_subs,Minecraft Villager vs. 1024 Faces #Blender #Minecraft #ClothSimulation #shortsfeed #shorts
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,_NPz9-slLzI,2026-12-09T13:00,22.8,173938,,,148649,1.17,2.29,,1 to 6000 Baby Creepers VS Giant Steve #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,bcSG1aGskls,2026-12-08T13:13,46.6,89473,,,164036,0.55,1.18,,Which Creeper Will Eat all Earths? #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,VKSBXFtHruk,2026-12-07T19:53,64.0,180715,,,148649,1.22,2.37,,Small to Giant Sun VS Zombies! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,GBdFKyIVBFE,2026-12-06T14:56,92.9,219126,217585,1541,148649,1.47,2.88,,Tiny to Colossal Earth VS Creepers! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,wVVkIazfc0Q,2026-12-05T13:05,118.8,58893,,,164036,0.36,0.77,,Small to Giant Enderman VS Mobs! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,xQndPTDf_4k,2026-12-04T13:00,142.8,658404,,,148649,4.43,8.65,A:>=3x_median_30d;A:>=5x_subs,How Many Swords will Destroy ALL Planets? #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,d2vDDyCCAqE,2026-12-03T13:00,166.8,3198431,,,148649,21.52,42.03,A:>=3x_median_30d;A:>=5x_subs,Tiny to Colossal Creeper VS Planets! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,OOEmxolNvq0,2026-12-02T16:24,187.4,520672,,,148649,3.5,6.84,A:>=3x_median_30d;A:>=5x_subs,Tiny to Colossal Jupiter VS Steves! #mincraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,wbM9Ga4Aeno,2026-12-02T06:03,197.8,143163,,,164036,0.87,1.88,,How many Totems will destroy Giant Steve? #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,bYKv2CQ4jSQ,2026-11-30T13:35,238.2,110908,,,164036,0.68,1.46,,Small to Colossal Planet VS Chest Monsters ! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,QSBY4X7x__k,2026-11-29T12:15,263.6,453058,,,148649,3.05,5.95,A:>=3x_median_30d;A:>=5x_subs,Small to Giant Monster Chest VS Earths ! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,o6EdDjHfkBI,2026-11-28T18:47,281.1,154135,,,158550,0.97,2.03,,How many Spears will destroy Santa Steve? #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,7rrwURN0ZIk,2026-11-27T20:10,303.7,49013,,,164036,0.3,0.64,,Tiny to Colossal Steve VS Minecraft Mobs ! #minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,bkRP2Mkcnpw,2026-11-26T19:17,328.6,133859,,,164036,0.82,1.76,,How many Gifts will destroy Giant Steve? 💀🎁#minecraft #teardown
+MC-S2,TeardownTown,@TeardownTown,76.1K,short,J1tJZVFYl30,2026-11-25T19:59,351.9,11029,,,164036,0.07,0.14,,Tiny to Colossal Zombie VS Planets! #minecraft #teardown
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,SdldIZPsHDY,2026-12-08T12:00,47.8,880820,630287,250533,190512,4.62,26.69,A:>=3x_median_30d;A:explosive_5d;A:>=5x_subs,Nitwit vs Every Job Block 💚 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,long,Zcdyw56WpMU,2026-12-05T11:15,120.6,50542,,,,,1.53,,How Happy Ghasts Are Made 👻 / Minecraft Factory
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,cDhAF1lZLYY,2026-12-03T12:00,167.8,435411,411829,23582,190512,2.29,13.19,A:>=5x_subs,Sheep → Rainbow 🌈 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,U3kn7ZijFZc,2026-12-01T12:00,215.8,55184,,,245872,0.22,1.67,,Frog → Froglight 🐸 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,UlrvL4OL2-0,2026-11-29T12:00,263.8,245872,,,190512,1.29,7.45,A:>=5x_subs,"Steve vs 1,000+ Creepers 🐱 / Minecraft Factory / Satisfying Loop"
+MC-S2,VOXCRASH,@VOXCRASH,33K,long,smLyr7hTXwM,2026-11-28T11:15,288.6,39157,,,,,1.19,,How Copper Golems Are Made 🤖 / Minecraft Factory
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,m8GfaT3lVuQ,2026-11-25T12:00,359.8,43827,,,245872,0.18,1.33,,Creeper → Walking TNT 🧨 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,GPYr0NsQq9Q,2026-11-23T12:00,407.8,342367,,,190512,1.8,10.37,,Steve → Enderman 👁 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,XkHyNQOUxHc,2026-11-21T13:00,454.8,1836728,1754665,82063,190512,9.64,55.66,A:>=3x_median_30d,Creeper → Cat 🐱 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,ZGQBCQT7-C0,2026-11-18T12:00,527.8,408084,,,190512,2.14,12.37,,Slime → Slime Block 🟩 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,wy5F37OSMKs,2026-11-16T12:00,575.8,56158,,,245872,0.23,1.7,,"1 TNT → 1,000,000 TNT 💥 / Minecraft Factory / Satisfying Loop"
+MC-S2,VOXCRASH,@VOXCRASH,33K,long,3F5sIagB-ZM,2026-11-15T12:00,599.8,30150,,,,,0.91,,How Villager Potions Are Made 🧪 / Minecraft Factory
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,v54V8aJSd4E,2026-11-13T12:00,647.8,148040,,,245872,0.6,4.49,,Creeper → Firework 🎆 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,Q59eo_0Fqlk,2026-11-11T12:00,695.8,190512,,,245872,0.77,5.77,,Bed → Nether 💥 / Minecraft Factory / Satisfying Loop
+MC-S2,VOXCRASH,@VOXCRASH,33K,short,vHLG-2ST_yU,2026-11-09T12:00,743.8,128328,,,245872,0.52,3.89,,Pig + Zombie = Zombified Piglin 🐷 / Minecraft Factory / Satisfying Loop
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,WFCZKwDUBn8,2026-12-09T19:49,16.0,36174,,,200984,0.18,38.81,A:>=5x_subs,1 to 5000 Emeralds VS Giant Villager #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,q2AqfnPdMB0,2026-12-08T20:49,39.0,697442,490977,206465,117745,5.92,748.33,A:>=3x_median_30d;A:explosive_5d;A:>=5x_subs,1 to 10000 Golden Apples VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,F7WN7RcWP-I,2026-12-07T20:47,63.0,907663,901682,5981,117745,7.71,973.89,A:>=3x_median_30d;A:explosive_5d;A:>=5x_subs,1 to 10000 Hearts VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,XmZ9UZPF1cI,2026-12-06T17:34,90.3,200984,,,117745,1.71,215.65,A:>=5x_subs,1 to 10000 Arrows VS Giant Zombie! #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,IkE3fAfAOqE,2026-12-04T12:52,143.0,115549,,,200984,0.57,123.98,A:>=5x_subs,Which Zombie will Eat ALL Mobs? #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,ywINfPx5G1U,2026-12-03T18:40,161.2,117745,,,200984,0.59,126.34,A:>=5x_subs,1 to 5000 Baby Zombies VS Giant Steve! #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,EdAPd7b5GNk,2026-12-02T18:23,185.4,321352,,,117745,2.73,344.8,A:>=5x_subs,1 to 10000 Arrows VS Steve ! #minecraft #teardown
+MC-S2,Voxelizer,@Voxelizer-f3c,932,short,Q-WsDSc3gG8,2026-12-01T20:41,207.2,4808,,,200984,0.02,5.16,A:>=5x_subs,Small To Giant Steve VS Planets #minecraft #teardown
+MC-S2,Windie 3D,@windiej,179K,short,E6QlrGUBk18,2026-12-04T23:47,132.1,35683,,,210006,0.17,0.2,,Steve Vs Satisfying 3D Fluid simulations
+MC-S2,Windie 3D,@windiej,179K,short,IWwqQPOJR9g,2026-11-20T13:07,478.7,39286,,,210006,0.19,0.22,,Steve Vs Barber Realistic Hair Simulation
+MC-S2,Windie 3D,@windiej,179K,short,9ghIZdMmKek,2026-11-07T16:43,787.1,49425,,,210006,0.24,0.28,,Steve Vs Realistic Shower 3D Fluid Simulation
+MC-S2,Windie 3D,@windiej,179K,short,pF5Zf-Y0C8w,2026-10-30T21:23,974.5,835482,,,123017,6.79,4.67,,Steve Vs Villager 3D Minecraft Simulation
+MC-S2,Windie 3D,@windiej,179K,short,lkIcB4-UTxQ,2026-10-20T18:07,1217.7,87536,,,210006,0.42,0.49,,Minecraft Creeper gets BLOWN up!  / 3D Physics Simulation
+MC-S2,Windie 3D,@windiej,179K,short,UBZH3jUrUbg,2026-10-15T17:46,1338.1,901794,,,123017,7.33,5.04,,Minecraft Realistic Armour Physics Vs Villager
+MC-S2,Windie 3D,@windiej,179K,short,tPLuYQmuzRs,2026-10-02T22:33,1645.3,100297,,,210006,0.48,0.56,,Steve Vs Satisfying Blankets
+MC-S2,Windie 3D,@windiej,179K,short,TP9EpD2JCAA,2026-09-19T18:19,1961.5,57575,,,210006,0.27,0.32,,Minecraft Steve Vs Toilet Fluid Simulation
+MC-S2,Windie 3D,@windiej,179K,short,l9Fnz9k4A1U,2026-09-02T21:30,2366.3,123017,,,210006,0.59,0.69,,Minecraft Boat Realistic Fluid Simulation
+MC-S2,Windie 3D,@windiej,179K,long,KTAHw64BFk8,2026-08-21T20:20,2655.5,167357,,,,,0.93,,Minecraft Steve Vs Realistic Armour Physics Compilation
+MC-S2,Windie 3D,@windiej,179K,short,SD2gRTMJ2iM,2026-08-14T23:59,2819.8,9922806,,,123017,80.66,55.43,,Minecraft Testing Realistic Armour Against Mobs
+MC-S2,Windie 3D,@windiej,179K,short,8o9IjGza48Y,2026-08-04T02:09,3081.7,210006,,,123017,1.71,1.17,,Realistic Minecraft Shower Fluid Simulation
+MC-S2,Windie 3D,@windiej,179K,short,SLBnOKKCV0I,2026-07-26T23:57,3275.9,772998,,,123017,6.28,4.32,,Iron Golem Realistic Minecraft Armour Testing
+MC-S2,Windie 3D,@windiej,179K,short,432wcR11Ks8,2026-07-17T15:00,3500.8,322302,,,123017,2.62,1.8,,Minecraft Low Vs High Quality Realistic Fluid Simulations
+MC-S2,Windie 3D,@windiej,179K,short,hp2EPvnJaSE,2026-07-03T14:38,3837.2,1495770,,,123017,12.16,8.36,,Minecraft Realistic Armour Physics
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,Yrw2ZpeI70o,2026-12-07T17:00,66.8,530,,,2590,0.2,0.07,,Your Way Down From a Saturn V Is a Zip Line 🚀
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,YHEpF7W5dgo,2026-12-06T17:00,90.8,907,,,2590,0.35,0.13,,Your Way Out of a Sunken Submarine Is a Rubber Bag 🫧
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,h04E1VZhl0Q,2026-12-05T17:00,114.8,11593,,,1894,6.12,1.61,A:>=3x_median_30d;A:explosive_5d,Why Would Anyone Volunteer to Be Shot Out of a Jet?
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,XL7ntt08TDE,2026-12-04T18:00,137.8,1894,,,2590,0.73,0.26,,How Did 38 Men Drill Their Way Out of a Sunken Submarine?
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,50RVj10jmSo,2026-12-03T23:00,156.8,1876,,,2590,0.72,0.26,,How Did 9 Men Survive 60 Hours Inside a Stuck Tank?
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,wLjtr56ZWRg,2026-12-03T17:00,162.8,410,,,2590,0.16,0.06,,They Hid Inside a Chimney for 8 Days 😨
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,5EcVR1cHJcg,2026-12-02T17:00,186.8,1854,,,2590,0.72,0.26,,"He Climbed Onto a Burning Wing 13,000 Feet Up ✈️"
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,xADUzglh9EU,2026-12-01T17:00,210.8,4737,,,1894,2.5,0.66,,They Drove a Tank Into a River on Purpose 😳
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,5qvYbRz3_4A,2026-11-30T18:30,233.3,1662,,,2590,0.64,0.23,,They Actually Made a Tank Fly 😳
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,9zQpEhOKTx4,2026-11-30T01:00,250.8,5464,,,1894,2.88,0.76,,Britain Built a Giant Rocket Wheel to Beat Hitler 😳
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,long,tMHUu2qRYK0,2026-11-24T20:09,375.7,348,,,,,0.05,,"9 Bizarre Military Machines, Escapes & Disguises"
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,1J2QohsD5rM,2026-11-23T20:20,399.5,2590,,,1894,1.37,0.36,,They Made a Brass Wrench Just to Open This Mine 😳
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,eHfo0Dt3t30,2026-11-22T23:00,420.8,76619,,,1894,40.45,10.66,A:>=3x_median_30d,The Navy Sent an Elevator 243 Feet Down 😳
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,RgjWa9bLOVQ,2026-11-20T18:06,473.7,11019,,,1894,5.82,1.53,A:>=3x_median_30d,How To Hide A Bomber Factory In Plain Sight🏡
+X-S1,Bureau of Odd Things,@BureauofOddThings,7.19K,short,cV0EWa2ZWnc,2026-11-20T01:30,490.3,38028,,,1894,20.08,5.29,A:>=3x_median_30d,This Dead Tree Had a Man Inside It / WW1 🌳
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,h0QgbdcYlYo,2026-12-03T14:00,165.8,58049,,,1308863,0.04,0.13,,How the First Combat Submarine Actually Worked / H.L. Hunley
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,RwtXKMErh80,2026-11-10T23:31,708.3,533572,,,1308863,0.41,1.2,,Inside the SS United States — The Fastest Ocean Liner Ever Built
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,TF6GVMaH148,2026-09-17T19:16,2008.5,1067162,,,1308863,0.82,2.4,,The Insane Engineering of the B-24 Liberator
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,JPIoKeW4808,2026-08-14T17:39,2826.2,2641984,,,1170379,2.26,5.94,,The 19th-Century Submarine That Simply Shouldn’t Exist
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,ZLHCdo9VWeg,2026-07-10T16:00,3667.8,1273597,,,1205645,1.06,2.86,,Ancient Greek Warships Were Nothing Like What You've Seen in Movies
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,rQl3GRPxAEI,2026-06-12T18:18,4337.5,3264583,,,1170379,2.79,7.34,,We Finally Know What Actually Happened To The Hindenburg
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,tCHk2ZteXEo,2026-05-15T14:57,5012.9,1567681,,,1170379,1.34,3.52,,Medieval Siege Weapons Were More Than Just Catapults
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,MfdZXTNTe24,2026-04-17T13:59,5685.8,649866,,,1308863,0.5,1.46,,How an Explorer’s Sailing Ship Actually Worked / HMS Beagle
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,hqmKhFXAjZA,2026-03-31T20:01,6087.8,959180,,,1308863,0.73,2.16,,How the First Modern Military Submarine Actually Worked
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,_YC-YyFGg8E,2026-03-14T13:00,6502.8,713826,,,1308863,0.55,1.6,,The Genius Design of Alcatraz
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,jO30q8FSyM8,2026-02-10T14:16,7269.6,2615267,,,1170379,2.23,5.88,,Wooden Warships Were Far More Complex Than You Think
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,QDk1KvPoWoY,2026-01-17T13:47,7846.0,262862,,,1308863,0.2,0.59,,The Genius Design of the Eiffel Tower’s Elevators
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,7uAkLk2zFOE,2025-11-28T14:00,9045.8,1498505,,,1170379,1.28,3.37,,Inside the USS Monitor: How It Actually Worked
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,AIBGUHFGeLc,2025-11-05T16:00,9595.8,1344129,,,1170379,1.15,3.02,,Missile Silos Were Far More Complex Than You Think
+X-S1,Deconstructed,@Deconstructed_Animations,445K,long,0KKHYtSLI1g,2025-10-04T12:00,10367.8,1667668,,,1170379,1.42,3.75,,Inside the Sub That Reached Earth's Deepest Point / Bathyscaphe Trieste
+X-S1,Exploded Works,@explodedworks,30.9K,long,tt9U3MjpTm0,2026-12-08T13:00,46.8,115293,,,95439,1.21,3.73,,How Phone Signal Actually Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,u6iVcu-BDBE,2026-12-04T13:00,142.8,454323,414882,39441,86896,5.23,14.7,A:>=3x_median_30d;A:>=5x_subs,How Fuel Is Actually Made From Crude Oil (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,Lv8aTcYV_MI,2026-12-01T13:00,214.8,659170,628639,30531,86896,7.59,21.33,A:>=3x_median_30d;A:>=5x_subs,How WiFi Actually Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,woVAlY5rqoY,2026-11-27T13:00,310.8,58500,,,123836,0.47,1.89,,How Cars Are Actually Made (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,dV5WhAYSmkQ,2026-11-24T13:00,382.8,517395,,,86896,5.95,16.74,A:>=3x_median_30d,How Electricity Actually Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,6WHizJ8CSPY,2026-11-20T13:00,478.8,202341,,,86896,2.33,6.55,,How Computers Actually Work (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,WE11LXhN7d8,2026-11-17T13:00,550.8,132379,,,86896,1.52,4.28,,How Planes Find Their Way (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,rMnwg7vwxKA,2026-11-13T13:00,646.8,798151,,,86896,9.19,25.83,A:>=3x_median_30d,How the Internet Actually Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,YvDZerYC5LM,2026-11-10T13:00,718.8,14967,,,123836,0.12,0.48,,How Money Is Actually Made (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,cIhJcazZ3u4,2026-11-06T13:00,814.8,52656,,,123836,0.43,1.7,,How a Car Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,2NxIT7mUIiw,2026-11-03T13:00,886.8,36371,,,123836,0.29,1.18,,How a Jet Engine Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,EZWg_McCrkI,2026-10-31T01:00,970.8,319541,,,86896,3.68,10.34,,How a Transmission Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,FSbSlaxH2sE,2026-10-28T01:00,1042.8,4794,,,123836,0.04,0.16,,How the B-2 Spirit Stealth Bomber Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,IVcL5vWE38k,2026-10-26T01:00,1090.8,9745,,,123836,0.08,0.32,,How the SR-71 Blackbird Works (3D Animation)
+X-S1,Exploded Works,@explodedworks,30.9K,long,P6DiKm1aD3M,2026-10-24T01:00,1138.8,5696,,,123836,0.05,0.18,,How the A-10 Warthog Works (3D Animation)
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,x9NUYBw1WVE,2026-12-09T16:00,19.8,47,,,209,0.22,0.0,,Why It's Impossible to Put Out the Fire Under Centralia
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,siv0KmmkWmc,2026-12-07T15:00,68.8,136,,,209,0.65,0.01,,Why It's Now Impossible to Go Inside Fukushima's Reactors
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,JjAT9x_qSkg,2026-12-06T13:26,94.4,113,,,209,0.54,0.01,,The Titan Crew's Real Last Messages (The Leaked One Was Fake)
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,rAazs9bHi4s,2026-12-05T15:00,116.8,407,,,136,2.99,0.04,A:explosive_5d,Inside Chernobyl Reactor 4 Today: Why No One Can Go Back In
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,H1Po30Rpr2M,2026-12-04T15:52,139.9,209,,,136,1.54,0.02,,Space Shuttle Columbia: What the Crew Did in 40 Seconds
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,Z1vDTOAopIY,2026-12-03T00:00,179.8,603,,,723,0.83,0.05,,Learjet 60 Crash: Deer Fur in One Switch Fooled the Jet
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,Os_hZuxk8RU,2026-12-02T17:00,186.8,1064,,,517,2.06,0.1,,Learjet 60: The Pilots Braked. The Jet Sped Up.
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,vDk2GpV7UL0,2026-12-02T13:51,190.0,105,,,209,0.5,0.01,,New Orleans Cruise Ship Crash: The 22 Minutes That Saved 190 Lives
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,6TzpK03qpqE,2026-12-02T02:05,201.7,432,,,809,0.53,0.04,,Warren Buffett Dies at 96: How a 12½-Cent Mistake Built Berkshire
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,UUpF_KXUw6g,2026-12-02T01:29,202.3,1015,,,517,1.96,0.09,,New Orleans Riverboat Capsized: The 22 Minutes
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,eqjje4dzxiY,2026-12-02T00:00,203.8,339,,,809,0.42,0.03,,Challenger's Crew Cabin Kept Climbing After the Breakup
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,srF9eUmCkYc,2026-12-01T17:00,210.8,151,,,809,0.19,0.01,,3 of Challenger's 4 Air Packs Were Switched On
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,2goltlnCivQ,2026-12-01T15:00,212.8,576,,,136,4.24,0.05,A:>=3x_median_30d,The Florida Learjet Crash Wasn't the First. It Happened Before
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,short,c61iRrLlreU,2026-12-01T01:19,226.5,1246,,,517,2.41,0.11,,The Last Thing Challenger's Recorder Caught
+X-S1,Fault Lines Official,@FaultLinesOficial,11.1K,long,QsM6Xf1-xsg,2026-11-30T23:44,228.1,1276,,,136,9.38,0.11,A:>=3x_median_30d,Challenger's Crew Cabin Didn't Explode. So What Happened Inside?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,eJB9DkWyZ48,2026-12-09T23:38,12.2,84619,,,101407,0.83,0.68,,He Cut Every Leaf Off His Banana Farm Before a Cyclone
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,d9UWlUraKPY,2026-12-09T13:50,22.0,84535,,,101407,0.83,0.68,,What If You Drilled a Hole in a Frozen Lake?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,Gc0_1OZYDz0,2026-12-09T12:38,23.2,49229,,,101407,0.49,0.4,,He Ran 500 Sheep Across His Brand-New Dam
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,Wdak3qXjY5A,2026-12-09T07:22,28.4,256231,,,86621,2.96,2.07,A:explosive_5d,He Painted His Phone Number on Every Cow in a Hurricane
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,zODqA4iRO_o,2026-12-09T05:00,30.8,7634,,,101407,0.08,0.06,,"If Germs Glowed, Your House Would Look Like This"
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,OCquAzFlnMk,2026-12-07T17:59,65.8,564713,452690,112023,86621,6.52,4.55,A:>=3x_median_30d;A:explosive_5d,He Plugged His Drain in the Middle of a Flood
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,fHHebrramms,2026-12-06T12:04,95.8,458040,429415,28625,86621,5.29,3.69,A:>=3x_median_30d;A:explosive_5d,He Fed the Wild Hogs While His Neighbors Shot Them
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,JTDai1yKHe8,2026-12-06T10:45,97.1,203415,,,86621,2.35,1.64,A:explosive_5d,He Sank Fire Ant Rafts With Dish Soap
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,XPjtuvFOHdQ,2026-12-06T09:42,98.1,114191,,,86621,1.32,0.92,,What If You Dug a Hole Under Prague?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,BKgZNiZI7Ls,2026-12-05T23:36,108.2,72061,,,101407,0.71,0.58,,What If You Dug a Hole Under Your Town?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,r4VfB7CUkFI,2026-12-04T23:46,132.1,83944,,,101407,0.83,0.68,,What If You Dug a Hole at the South Pole?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,GVSOSdhiTkE,2026-12-04T17:42,138.1,88623,,,99405,0.89,0.71,,What If You Dug a Hole in the Ocean?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,jQ3t7HJ6akE,2026-12-03T21:53,157.9,196158,,,86621,2.26,1.58,,What If You Dug a Hole in Your Yard?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,JnYJsjV7hko,2026-12-03T10:01,169.8,71121,,,101407,0.7,0.57,,What If You Dug a Hole in a Mountain?
+X-S1,Mildly Elsewhere,@MildlyElsewhere,124K,short,SDAnJTzdf04,2026-12-03T07:52,171.9,197638,,,86621,2.28,1.59,,What If You Dug a Hole Around Your Castle?
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,729iQKOAXyI,2026-11-30T14:24,237.4,1075,,,1074,1.0,0.73,,Why Every Airplane Window Has This Tiny Hole 😳 #Shorts #Aviation
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,nNfLzG-1dWo,2026-11-28T16:22,283.4,1517,,,1074,1.41,1.03,,Why No Plane Flies This Shortcut Over Antarctica ✈️ #Shorts #Aviation
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,7C_vl1clTfg,2026-11-27T18:26,305.4,692,,,1075,0.64,0.47,,Is AI Really Draining Our Fresh Water? #Shorts #AI
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,long,5jY43miN_Mw,2026-11-25T16:51,355.0,20,,,,,0.01,,How Much Water Do AI Data Centers Actually Waste?
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,XTrSrRaz4M8,2026-11-19T00:00,515.8,558,,,1075,0.52,0.38,,"Why Driving Is 1,200× Deadlier Than Flying #Aviation #Shorts"
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,Q-VfkgLgWbc,2026-11-18T00:00,539.8,1896,,,1074,1.77,1.29,,Why Was This Piece MILES From the Crash? #Shorts #aviation
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,3SRuVzk38Y4,2026-11-17T00:00,563.8,1074,,,1075,1.0,0.73,,Why a Jet Can Shake Going Too Fast or Too Slow #Aviation #Shorts
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,FLHu3piuRVg,2026-11-15T00:00,611.8,2148,,,1074,2.0,1.46,,Why the SR-71 Blackbird Leaked Fuel on Purpose (3D Animation) #Shorts #Aviation #History
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,awLlrUnROx8,2026-11-14T07:27,628.4,950,,,1075,0.88,0.65,,Jensen Huang Is Out. Who Wanted Him Gone? #shorts
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,long,aTOEC-ljOTU,2026-11-14T06:59,628.8,45,,,,,0.03,,Jensen Huang Resigned. Then the Story Got Stranger.
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,Nz1s03AMpa0,2026-11-12T17:37,666.2,1347,,,1074,1.25,0.92,,Why a Bubble With the heat of the Sun Doesn’t Cook This Shrimp #Shorts #PistolShrimp
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,pYvi-ccPvYc,2026-11-12T07:27,676.4,944,,,1075,0.88,0.64,,Your Boat Flips. Stranded Alone. #Shorts #Survival
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,long,cFR-gyl9Xmk,2026-11-11T19:16,688.5,98,,,,,0.07,,11 Hours on an Overturned Boat. Could You Survive? #Survival
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,2K7znS8jYBM,2026-11-09T14:57,740.9,268,,,1075,0.25,0.18,,Jensen Huang Spy Story: Confirmed vs. Alleged #shorts
+X-S1,Robots Taught Me,@RobotsTaughtMe,1.47K,short,xVkY5kTpmQs,2026-11-08T16:58,762.9,2376,,,1074,2.21,1.62,,What Is Rhabdo? The Rare Muscle Condition in the NYC Marathon News #Shorts
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,nOblk0G4zEc,2026-12-04T11:23,144.4,5381,,,36614,0.15,0.24,,You Just Invented the Hair Dryer / Invention Series Ep #040 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,URkg9Z0EPX8,2026-12-03T20:30,159.3,2519,,,36614,0.07,0.11,,Why Do Airplane Windows Have Round Corners? / Curiosity Series Ep #001 / Stumblework Studios #shorts
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,NU3c9vArn28,2026-12-02T20:39,183.2,6012,,,36614,0.16,0.27,,You Just Invented the Vacuum Cleaner / Invention Series Ep #039 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,yYWL0Xo6SLs,2026-12-02T08:29,195.3,4913,,,36614,0.13,0.22,,You Just Invented the Air Fryer / Invention Series Ep #038/ Stumblework Studios #didyouknow #science
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,BGSVhT0YRXc,2026-12-01T19:11,208.6,6675,,,36614,0.18,0.3,,You Just Invented the Inkjet Printer / Invention Series Ep #037 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,kqRyYDk4LNU,2026-12-01T09:21,218.5,139577,,,33919,4.11,6.29,A:>=3x_median_30d;A:>=5x_subs,You Just Invented the Dot Matrix Printer / Invention Series Ep #036/ Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,sakcugNBVwE,2026-11-14T18:41,617.1,99994,,,33919,2.95,4.5,,You Just Invented the Speaker / Invention Series Ep #025 / Stumblework Studios #didyouknow #diy
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,JsGOogejcd8,2026-11-10T13:12,718.6,23112,,,36614,0.63,1.04,,You Just Invented the Microwave Oven / Invention Series Ep #022 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,p_uDQcsaw_E,2026-11-07T16:18,787.5,86381,,,33919,2.55,3.89,,You Just Invented the Knitting Machine / Invention Series Ep #019 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,1UIMRPlU47A,2026-11-05T08:16,843.5,32995,,,36614,0.9,1.49,,You Just Invented the Wristwatch / Invention Series Ep #017 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,a2-Jqpr_5vs,2026-11-02T19:14,904.6,1315894,,,33919,38.79,59.27,,You Just Invented the Sewing Machine / Invention Series Ep #007 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,JdLHaRHX4Sw,2026-11-02T04:13,919.6,34844,,,35690,0.98,1.57,,You Just Invented the Bowling Pinsetter / Invention Series Ep #016 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,bKNjGt5rWnA,2026-11-01T19:07,928.7,38385,,,33919,1.13,1.73,,You Just Invented the Telephone / Invention Series Ep #009 / Stumblework Studios #didyouknow  #diy
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,h9XLGgT2PRY,2026-10-28T22:29,1021.3,2244150,,,33919,66.16,101.09,,You Just Invented the Film Projector / Invention Series Ep #008 / Stumblework Studios #didyouknow
+X-S1,Stumblework Studios,@StumbleworkStudios,22.2K,short,trpYWJMqxi8,2026-10-27T11:00,1056.8,44094,,,33919,1.3,1.99,,You Just Invented the Lock / Invention Series Ep #005 / Stumblework Studios  #didyouknow #howitworks
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,l8PZDKQ3f9Q,2026-12-05T15:45,116.0,81423,,,12127,6.71,2.21,A:>=3x_median_30d;A:explosive_5d,How to Build a Secret Nuclear Bunker
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,7RiY_o6cydM,2026-12-04T16:30,139.3,7236,,,13833,0.52,0.2,,How to Power Your House with Nuclear Energy
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,jYioA0qwQoo,2026-12-03T17:00,162.8,3681,,,13833,0.27,0.1,,How to Build a House Floating in the Sky
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,GTMMQSiFlgg,2026-12-01T16:30,211.3,5401,,,13833,0.39,0.15,,How to Build a Huge Sandcastle
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,Ly2p4RSDRlI,2026-11-30T16:00,235.8,10598,,,13833,0.77,0.29,,How to Clean Your Backyard from Snow
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,l4tHkp8f0Bs,2026-11-29T16:45,259.1,21301,,,12127,1.76,0.58,,How to Build a Bunker Inside a Mountain
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,5NAjT1YEqAM,2026-11-28T16:11,283.6,9537,,,13833,0.69,0.26,,How to Start a Fire Underwater
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,5wrdWmSiuHA,2026-11-27T15:30,308.3,13657,,,12303,1.11,0.37,,How to Power a Car with Water
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,7rh7vXM9Pwg,2026-11-26T16:00,331.8,14009,,,12127,1.16,0.38,,How to Make a BBQ and Cook in Nature
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,w0W_0esXfpo,2026-11-25T15:00,356.8,20206,,,12127,1.67,0.55,,How to Make Sea Water Drinkable
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,VAm6xXE8vz8,2026-11-24T15:30,380.3,20982,,,12127,1.73,0.57,,How to Build an Oil Rig
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,wA8xVatyoOo,2026-11-23T15:45,404.1,18896,,,12127,1.56,0.51,,How to Build a Gym in Nature
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,UuQfoG2Eex8,2026-11-22T15:56,427.9,21044,,,12127,1.74,0.57,,How to Build a House on the Beach
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,wWWgXIiGZOE,2026-11-21T15:30,452.3,4671,,,13833,0.34,0.13,,How to Start a Fire in the Snow
+X-S1,Tekto Explains,@tektoexplains,36.9K,short,dBF_M1B_RBE,2026-11-20T16:00,475.8,8901,,,13833,0.64,0.24,,How to Wildfire Proof Your Home
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,dzaZ-O8Ho5c,2026-12-02T21:08,182.7,33359,,,174268,0.19,0.82,,How A Snow Drift In Your Backyard Turns to A Cave..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,yIYeJ7D5Vis,2026-11-29T01:02,274.8,47363,,,174268,0.27,1.16,,Your Neighbor Cleevis Won't Stop Parking His Truck On Your Lawn 🤬
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,6Saxp26l16E,2026-11-28T18:06,281.7,48117,,,174268,0.28,1.18,,You Neighbor Won’t Stop Blowing His Leaves In Your Yard So You Do This..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,PJFbS1ygGOQ,2026-11-17T20:09,543.7,49266,,,174268,0.28,1.21,,How  A Spoon Becomes An Escape From Alcatraz..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,iMJICG8w5mA,2026-11-16T22:45,565.1,106419,,,154323,0.69,2.61,,How A Leaf Blower Attached to Your Little Brother Turns to An American Helicopter In Your Backyard..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,HO1D66guoBw,2026-11-16T19:48,568.0,52069,,,174268,0.3,1.28,,How A Flooded Bathroom Turns to An Aquarium..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,ZuTlzIWbzuY,2026-11-15T22:30,589.3,1387390,,,86473,16.04,34.09,A:>=3x_median_30d,How A Chicken Fence Becomes A Tiger Sanctuary For Rescuing Tiger's In Your American Backyard..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,HDzqbcB5tR4,2026-11-15T19:24,592.4,242118,,,86473,2.8,5.95,,How Kiddie Pool On A Cliff Becomes A Glass Bottom Pool Over A 400 ft Drop..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,mmRmt1mNTXQ,2026-11-15T04:00,607.8,858801,,,86473,9.93,21.1,A:>=3x_median_30d,How  A Backyard Pond Turns to A Coral Reef..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,WjvQi5foGeg,2026-11-15T01:00,610.8,50788,,,174268,0.29,1.25,,How Boarding Up A Few Windows Turns to A Hurricane Proof House..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,_-4UwSvvlFs,2026-11-14T21:03,614.8,1174739,,,86473,13.58,28.86,A:>=3x_median_30d,How A Bird Feeder Turns to A Ginormous Bird Sanctuary In Your Backyard..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,p_soA44v7S8,2026-11-13T19:30,640.3,416441,,,86473,4.82,10.23,A:>=3x_median_30d,How An Aligator Pond Turns to A Sanctuary With A Swimming Pool And A Viewing Window..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,R1-HtQx6Wls,2026-11-12T23:18,660.5,2773946,,,86473,32.08,68.16,A:>=3x_median_30d,How a Hole In Your Roof Turns to A Three Story Waterfall In Your House..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,Jc7MuA6LAdY,2026-11-12T00:40,683.1,66528,,,174268,0.38,1.63,,How A Log And A Creek In Your Backyard Become A Log Flume Ride..
+X-S1,The Building Box,@TheBuildingBox,40.7K,short,W7WWQoaI1jA,2026-11-11T19:30,688.3,3987480,,,86473,46.11,97.97,A:>=3x_median_30d,How A Piece Of Glass Becomes A Glass  Bottom Bridge Over A Canyon In Your Backyard..
+X-S1,The Cross Section,@TheCrosssSection,5.06K,long,riU7cB2ejUs,2026-12-09T15:27,20.4,38,,,,,0.01,,Why a U.S. Aircraft Carrier Is Never Allowed to Sail Alone
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,dhPF1LvdvCY,2026-12-08T15:41,44.1,5789,,,7035,0.82,1.14,,"How a Chinese ""Science"" Satellite Fired a Weapon From 300 Miles Up"
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,kdmXJGCTTuk,2026-12-07T14:14,69.6,1483,,,7035,0.21,0.29,,Why a $60M F-16's Sensors Can't Stop Friendly Fire ✈️
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,sHtEjbrUt-E,2026-12-05T20:38,111.2,2154,,,7035,0.31,0.43,,How China's 48-Drone Truck Launches a Self-Healing Swarm
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,fBpBShG4IQM,2026-11-30T05:00,246.8,2671,,,7035,0.38,0.53,,"How 7 Unmanned Boats Crossed 1,500 Miles Past a Locked Strait"
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,0A5M3tPxuRw,2026-11-29T16:07,259.7,12568,,,5828,2.16,2.48,,How a 24-Foot Unmanned Boat Shot Down a $50M Fighter Jet
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,2OazhOV2oFk,2026-11-27T14:30,309.3,8204,,,5828,1.41,1.62,,An F-22 Pilot Just Commanded a Pilotless Fighter Jet Mid-Flight
+X-S1,The Cross Section,@TheCrosssSection,5.06K,long,HKOSHJc7F04,2026-11-25T22:23,349.4,81,,,,,0.02,,"How 7 Sea Drones Sank a Russian Stealth Warship 1,500 Miles Away"
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,ZaGThnArUhI,2026-11-25T15:00,356.8,5867,,,6996,0.84,1.16,,How an Airbus Flew 24 Hours Without Landing ✈️
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,9S8FEmsqM5Q,2026-11-24T15:00,380.8,8239,,,5828,1.41,1.63,,How a 39-Foot Fighter Jet Takes Off Standing on Its Tail
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,8sN-HdEWjnc,2026-11-24T15:00,380.8,5408,,,7035,0.77,1.07,,Why China's $300K Flying Car Lives in a Van
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,4cb9x1818-0,2026-11-24T15:00,380.8,97380,,,5828,16.71,19.25,A:>=3x_median_30d,"How a Steel Tube Flies a Drone 1,100 km"
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,dd2ptZ8ritc,2026-11-23T14:30,405.3,141887,,,5828,24.35,28.04,A:>=3x_median_30d,Why China's Carrier-Killer Missile Trains on a Fake Carrier
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,iqGaeHMV8cU,2026-11-19T18:22,497.4,3762,,,7035,0.53,0.74,,How One Nuclear Blast in Orbit Kills 98% of Satellites
+X-S1,The Cross Section,@TheCrosssSection,5.06K,short,-Zv9xojbsxQ,2026-11-18T13:00,526.8,35409,,,5828,6.08,7.0,A:>=3x_median_30d,The Cruise Missile That Kills Computers Through Solid Walls
+X-S1,Zack D. Films,@zackdfilms,30M,short,qmDCsiQ7lns,2026-12-09T22:30,13.3,2701790,,,3211028,0.84,0.09,,Who Would Be Liable For The Orangutan’s Throw? 🤔
+X-S1,Zack D. Films,@zackdfilms,30M,short,-rjDxaPASqQ,2026-12-09T20:30,15.3,1002699,,,3211028,0.31,0.03,,How A Vibrating Machine Helps You Talk 😮
+X-S1,Zack D. Films,@zackdfilms,30M,short,hcahsvfK6W4,2026-12-09T18:30,17.3,1623534,,,3211028,0.51,0.05,,Why This Hiccup Trick Might Work 🤔
+X-S1,Zack D. Films,@zackdfilms,30M,short,a2tpRF1IKq8,2026-12-09T15:30,20.3,3124752,,,2999547,1.04,0.1,,The Plate With No Fish 😮 (parable)
+X-S1,Zack D. Films,@zackdfilms,30M,short,hXOcVdngiDQ,2026-12-09T13:30,22.3,4077581,,,2913271,1.4,0.14,,How This Machine Made Tiny Portraits 🤔
+X-S1,Zack D. Films,@zackdfilms,30M,short,BOQ7bYmEjIw,2026-12-08T20:30,39.3,2475272,,,3211028,0.77,0.08,,The Murderer With A Fake YouTube Alibi 🤨
+X-S1,Zack D. Films,@zackdfilms,30M,short,55s4jBuVNFA,2026-12-08T18:30,41.3,3647504,,,2913271,1.25,0.12,,How Squirrels Were Trained For A Movie 😮
+X-S1,Zack D. Films,@zackdfilms,30M,short,ePPFoLQn_wo,2026-12-08T15:30,44.3,5566174,,,2913271,1.91,0.19,,He Fell With A Collapsing Skyscraper 😱
+X-S1,Zack D. Films,@zackdfilms,30M,short,yFg_CkJnUAU,2026-12-08T13:30,46.3,5569182,,,2913271,1.91,0.19,,How To Make Chalk From Eggshells 😮
+X-S1,Zack D. Films,@zackdfilms,30M,short,y5AxNh-KsiE,2026-12-07T22:30,61.3,1814770,,,3211028,0.57,0.06,,How Ancient China Verified Military Orders 🤔
+X-S1,Zack D. Films,@zackdfilms,30M,short,j4-TjOXh9mU,2026-12-07T20:30,63.3,2339796,,,3211028,0.73,0.08,,He Was Wrongly Declared Brain Dead 😱
+X-S1,Zack D. Films,@zackdfilms,30M,short,v0iSrGWmJ3M,2026-12-07T18:30,65.3,6374555,,,2913271,2.19,0.21,A:explosive_5d,Why We Stay When We Should Leave 😢
+X-S1,Zack D. Films,@zackdfilms,30M,short,7MJxHk4iv5E,2026-12-07T15:30,68.3,3297305,,,2913271,1.13,0.11,,The Voice On The Line 😨 (murder mystery)
+X-S1,Zack D. Films,@zackdfilms,30M,short,hwpWAk6MxqU,2026-12-07T13:30,70.3,2264018,,,3211028,0.71,0.08,,How The CIA Used Dead Rats 🤨
+X-S1,Zack D. Films,@zackdfilms,30M,short,vHE_9gQSU1U,2026-12-06T21:00,86.8,6141527,5676842,464685,2913271,2.11,0.2,A:explosive_5d,How Blocks Balance Past A Table’s Edge 🤔

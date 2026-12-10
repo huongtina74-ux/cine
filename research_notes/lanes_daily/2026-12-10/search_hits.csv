@@ -1,0 +1,44 @@
+# OBSERVED 2026-12-10 ~11:51-11:53 UTC: 20 public YouTube search loads (hl=en, filter "This week"; 2 of them with the Shorts-type filter returned nothing). Long-form views exact; Shorts views rounded by YouTube (ESTIMATED precision). Notable rows only. Blank channel = not shown in search.
+query,video_id,views_1210,views_1209,age,length,channel,title
+minecraft 100 days,1N0-0PYgr1g,1132207,1019231,4d,1:10:16,EYstreem,I Survived 100 Days as a ROCK in Minecraft
+minecraft 100 days,wXLtXtWMqoE,928392,849085,4d,40:27,Gazer,I Survived 100 Days as the ALPHA NIGHT FURY in Hardcore Minecraft!
+minecraft 100 days,Au5Pn2ziDc0,347920,332446,5d,1:40:35,Ryguy v2,I Survived 100 Days as a TNT GOD in Minecraft!
+minecraft 100 days,CY2mS_XZItQ,291175,253942,4d,1:14:16,Mozi,I Survived 100 Days On A DESERTED ISLAND In Minecraft Hardcore!
+minecraft 100 days,a9CdF7EAWzk,253065,,3d,3:59:55,Dr Duke,I Spent 100 Days as a MEGA ULTRA LEGENDARY TRAINER in Pokemon Minecraft Vs my Rival
+minecraft 100 days,9kddk8fo28Q,244289,212516,3d,1:14:14,Cryptozoology,I Survived 100 Days in Minecraft's COLDEST WORLD
+minecraft 100 days,9wutDKkUhzk,133601,107422,3d,2:06:23,Phantom,I Survived 100 Days as a Cursed DEMIGOD in Cisco's ULTIMATE RPG..
+minecraft 100 days,ONyk2vu5P2I,90588,,1d,2:07:06,Doublesal,I Survived 100 Days in a WINTER HEATWAVE in Minecraft Hardcore
+minecraft 100 days,0a5EBVkbcjM,77032,,3d,37:08,SubCraft VN,I SURVIVED 100 DAYS IN A WOODEN BARREL AT THE BOTTOM OF THE OCEAN
+minecraft 100 days,-aOn7JJ0Bow,66482,,5d,2:03:19,CoffeeFuelledGenius,100 Days TRAPPED in a NUCLEAR ZOMBIE APOCALYPSE
+minecraft survival full movie / simulate civilization,b3WbX_30FMg,659110,570118,3d,1:07:53,JoofyLooby,Minecraft Biggest Civilization: THE MOVIE
+minecraft survival full movie / simulate civilization,qW3dnf9OZZA,615466,,6d,25:00,Bulky Star,HOW I BUILD THE WORLD'S BIGGEST CIVILIZATION in Minecraft Hardcore...
+minecraft survival full movie / simulate civilization,sTZygMXe4gg,147146,,5d,48:35,Mac & Ollie,Minecraft MARVEL CIVILIZATION: The Movie
+minecraft survival full movie / simulate civilization,tDKKI0Tb0KA,140424,124315,6d,3:55:32,Huge Deer,Surviving Minecraft's Realistic Winter Mod [FULL MOVIE]
+minecraft survival full movie / simulate civilization,pHs3HzqhcBQ,223658,207882,5d,1:40:49,Swaylemc,Why Is Nobody Talking About This Horror Mod... (FULL MOVIE)
+minecraft survival full movie / simulate civilization,XbNyc7Azh7A,7837193,,2d,3:59:57,FlameFrags,"Protecting the Tomb of the Minecraft Mafia (SMP, outside lane)"
+minecraft survival full movie / simulate civilization,rRcSULCJcAI,12113112,,4d,3:59:51,Wemmbu,"I Explored Beyond the Minecraft Nether (SMP, outside lane)"
+minecraft horror mod / horror something,nABINB9lMc0,448827,209985,1d,32:59,Swayle,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+minecraft horror mod / horror something,bVN5bXFlWu4,771421,,4d,10:37,LookOut2DD and 2 more,Something Wants You To Be A Good Boy...
+minecraft horror mod / horror something,25TzBSO4-88,436138,,4d,29:06,Covey,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+minecraft horror mod / horror something,yg3uoVpHqiU,489989,,5d,35:23,AustonBluBoy,(comedy reaction to a horror mod)
+minecraft horror mod / horror something,vcKqSHPtWXA,425237,397563,6d,24:49,Vrumpo and 2 more,3 Idiots Play The REAL ARACHNID Mod In Minecraft VR...
+minecraft horror mod / horror something,bxVhAAX8S98,257892,,2d,44:40,Vivilly,Minecraft's NEW 'DREAMSHIFT' Update is Crazy...
+minecraft horror mod / horror something,qCYwO3RMZyA,262774,,7d,25:24,SlipperyHC and 4 more,We Played OldCraft.Jar Minecraft's New HORRIFYING MOD!
+minecraft horror mod / horror something,PIGenXYcHQo,163049,,3d,16:17,Mob +,Don't Trust Timothy...
+minecraft horror mod / horror something,jbzyr6-v5VI,59969,54483,3d,44:16,Muffinz,This Horror Mod Combined Two Of My WORST Fears...
+shorts searches (who survives / which steve / every size steve),J7HEqIhurx4,551000,,2d,,XTEVE ANIMATION!,Who is the Monster?!
+shorts searches (who survives / which steve / every size steve),qPc6jRawd8A,299000,,3d,,,The Village's Last Survivor
+shorts searches (who survives / which steve / every size steve),hj5B8Frh6sA,121000,,16h,,Love Keys,Which Steve will fit?
+shorts searches (who survives / which steve / every size steve),XGYBz0xWKdw,38000,,1d,,,who will survive...
+shorts searches (who survives / which steve / every size steve),zlYUfJKYCFA,30000,,4d,,,Which Block Save The Steve ?
+shorts searches (who survives / which steve / every size steve),K1jq2VrYuWo,24000,,5d,,,Which Mob Can Survive Against Spikes ?
+shorts searches (who survives / which steve / every size steve),BzUU4CaPUGw,18000,,14h,,,Which Mob Survives Underwater?
+shorts searches (teardown / blender physics),_NPz9-slLzI,174000,,22h,,TeardownTown,1 to 6000 Baby Creepers VS Giant Steve
+shorts searches (teardown / blender physics),JvEupbZGp1g,39000,,2d,,,Cherry -> Golden Apple vs Alex Heads #teardown
+shorts searches (teardown / blender physics),sNFA8uZ6Ymg,37000,,1d,,Robinson Animations,Steve vs Sledgehammer | Small to Giant #VoxelDestruction #Blender
+shorts searches (teardown / blender physics),78BnWLA4vxg,35000,,17h,,Robinson Animations,Steve vs Giant Shredder | Small to Giant #VoxelDestruction #Blender
+shorts searches (teardown / blender physics),hxI4f6m1IF4,30000,,1d,,,Coal -> Ancient Debris vs Alex Heads #teardown
+shorts searches (teardown / blender physics),rHXreFaJX30,30000,,5d,,,How Many Spears Will Destroy Giant Steve? #teardown
+shorts searches (teardown / blender physics),gloE9C_gKj8,73000,,1d,,,CARTOON PHYSICS IN MINECRAFT
+shorts searches (teardown / blender physics),7p0kcB-iQiM,45000,,2d,,,Which One Has the Best Physics on Alex?
+shorts searches (teardown / blender physics),5m06M5y-YUk,16000,,1d,,,Upgrading Slime VS Steve Teardown!
