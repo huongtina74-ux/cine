@@ -18,7 +18,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 
 ## Nguyên tắc ngắn hạn / trend
 
-### S1 — Soft body "0% vs 100%" (thấy lần đầu 2026-11-13 · lần cuối 2026-12-10 · trạng thái: declining)
+### S1 — Soft body "0% vs 100%" (thấy lần đầu 2026-11-13 · lần cuối 2026-12-11 · trạng thái: declining)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** ArtikAnimates "Verity 0% vs 100% Soft Body" 571.660 / 13 ngày (IP bên thứ ba). Không bản gốc mới. Giữ declining.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** 3D Animation Blender "0% vs 100% Soft Body vs Steel Shredder" 7,7K / 4 ngày; Blendverse "Cone x Torus Soft Body" 77,8K / 28 giờ (0,3× trung vị) → watching → **declining**.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy Short "0% vs 100%" mới thắng (vòng 1).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** 3D Animation Blender "0% vs 100% Soft Body vs Steel Shredder" 5,7K (yếu); Blendverse "Soft 0% vs 99%" 13M (cũ). Thấy lại sau 3 vòng → giữ watching.
@@ -31,7 +32,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 
 - **Cập nhật 2026-11-17 (OBSERVED):** Blendverse "Soft 0% vs 99%" 8,68M → 9,5M. Nhưng các bản sau của ArtikAnimates chỉ 34K–138K, bản "Ice, Acid & Orbeez" 259K → khuôn đã bão hoà.
 
-### S2 — "Steve/Mob vs [X] FACTORY" (thấy lần đầu 2026-11-14 · lần cuối 2026-12-10 · trạng thái: hot)
+### S2 — "Steve/Mob vs [X] FACTORY" (thấy lần đầu 2026-11-14 · lần cuối 2026-12-11 · trạng thái: hot)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** VOXCRASH "Creeper → Cat" 1.937.092 (+100K/31 giờ, vẫn nở lại), "Nitwit vs Every Job Block" 934.821 (+54K, giảm từ +251K/24 giờ), Short mới "10,868 Sheep → Creeper" 202.816 / 24 giờ; Craft Lab3D "Wood Factory" 5.415.870 (+200K), "JAIL" 3.420.621 (+111K, giảm từ +211K). Giữ hot.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** VOXCRASH "Nitwit vs Every Job Block" **880.820 / 48 giờ (+251K/24 giờ) = 27× sub, 4,6× trung vị**; "Creeper → Cat" tăng tốc lại +82K/24 giờ (hôm qua +32K) → 1.836.728. Craft Lab3D "Wood Factory" 5.215.720 / 14 ngày (15× trung vị); **"JAIL" +211K/24 giờ (hôm qua +80K) → 3.309.169**: đợt nở lần 2 CHƯA kết thúc — sửa kết luận 09/12. Giữ hot.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** **VOXCRASH "Nitwit vs Every Job Block 💚 | Minecraft Factory | Satisfying Loop" 630.287 / 31 giờ = 19× sub** (33K), ≈4× trung vị 12 Short (~165K, ESTIMATED) → luật A bùng nổ ≤5 ngày. "Sheep → Rainbow" 411.829 (+22,7K/24 giờ, đã chững), "Creeper → Cat" 1.754.665 (+32K, giảm). Craft Lab3D "JAIL" 3.098.076 (+80,5K/24 giờ — đợt nở thứ 2 đã giảm từ +273K TB). Biến thể mới: "[mob] vs Every [khối]" (đi qua tất cả trạm). Giữ hot.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** **Craft Lab3D "Steve Goes to JAIL" nở lần 2: 1.651.757 → 3.017.538** (+273K/ngày TB, sau khi chỉ +97K/24 giờ ngày 4) → kết luận "spike-rồi-chết" hôm 03/12 là **sai, quá sớm**. VOXCRASH "Creeper → Cat" 1.722.261 (+86K/ngày TB, tăng từ +25K); "Sheep → Rainbow" **389.111 / 5 ngày = 12× sub**. Giữ hot.
@@ -54,7 +56,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Cập nhật 2026-11-18 (OBSERVED):** Windie Short mới nhất "Steve Vs Realistic Shower" 33K; "Steve Vs Villager" 789K.
 - **Evidence (OBSERVED 2026-11-17):** Windie 3D "Testing Realistic Armour Against Mobs" 9M (Short mới thứ 8), 31× trung vị; Blendverse "Realistic Chain Armor Simulation" 43M (cũ).
 
-### S4 — "Minecraft Vs Real [vật phẩm]" (thấy lần đầu 2026-11-18 · lần cuối 2026-12-10 · trạng thái: watching)
+### S4 — "Minecraft Vs Real [vật phẩm]" (thấy lần đầu 2026-11-18 · lần cuối 2026-12-11 · trạng thái: watching)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** Squishy 3D "Minecraft vs Real Life" 24–44K = 35–64× sub (681 sub), Ender "Real Barrier" 340.224 (phẳng). Giữ watching.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Ender: "Real Ladder" 196.998 / 9,5 ngày (3,5× trung vị), "Real Barrier" 340.219; 6 bản mới nhất chỉ 33–59K. Giữ watching.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Ender "Real Fire Coral" 210.135 (+18/24 giờ — chết). Tìm kiếm: "Minecraft Vs Wooden Axe🪓" 38K / 1 ngày. Giữ watching.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Ender "Minecraft Vs Real Fire Coral" **210.117 / 11 ngày = 10,8× sub**, ≈4× trung vị 10 Short (~50K) → luật A. "Real Barrier" dừng hẳn (340.176, +181/ngày). Giữ watching (1 kênh).
@@ -67,7 +70,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Evidence (OBSERVED 2026-11-18):** Ender (@Enderg2, 18,8K sub) "Minecraft Vs Real Key" 486K sau 3 ngày = 26× sub; Trident 212K, Beacon 203K. Cùng hướng với trend "ULTRA REALISTIC" ở MC-L1 (SoyCubo 1,92M/4 ngày). Squishy 3D làm cùng chủ đề nhưng chỉ 4–108K → cách làm quyết định, không chỉ chủ đề.
 - **Bản lề (INFERRED):** Short rất ngắn (~8 giây) đặt vật phẩm khối cạnh phiên bản thật, loop. Ta làm với vật phẩm/mascot gốc của ta: "[Mascot] Block Vs Real [Mascot]".
 
-### S5 — "Tiny → Colossal" / Steve vs hành tinh (thấy lần đầu 2026-11-24 · lần cuối 2026-12-10 · trạng thái: hot)
+### S5 — "Tiny → Colossal" / Steve vs hành tinh (thấy lần đầu 2026-11-24 · lần cuối 2026-12-11 · trạng thái: hot)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** 3D Animation Blender "Mercury vs Every Size Steve" **666.658 (+189K/31 giờ) — tăng tốc lần nữa ở ngày 5,8** (hôm qua +72K/24 giờ); CuBerry "Tiny to Colossal Steve VS Mob Heads" 263.159 / 40 giờ; TeardownTown "Tiny to Colossal Zombies VS Shields" 186.731 / 19 giờ. Giữ hot.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** CuBerry "Which Earth Will Destroy All Zombies?" **965.902 / 40 giờ (+367K/24 giờ) = 35× sub**; TeardownTown "Creeper VS Planets" 3.198.431 / 7 ngày (42× sub, 21× trung vị); 3D Animation Blender "Mercury" 477.874 (+72K, nhanh hơn hôm qua +52K). Giữ hot.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** **Lan sang ≥4 kênh làm bằng game voxel Teardown** (tag #teardown): TeardownTown (76,1K sub, Joined 09/01/2024) "Tiny to Colossal Creeper VS Planets!" 3,1M (tab), "Tiny to Colossal Earth VS Creepers!" 217.585 / 69 giờ; CuBerry Gaming "Tiny to Colossal Zombie VS Steves" 1,2M (tab). 3D Animation Blender "Mercury vs Every Size Steve" 406.199 (+52K/24 giờ, giảm), "Mars" 4.859.489 (+144K, phẳng ở ngày 20). Giữ **hot**; xem thêm S8 (biến thể đếm).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** 3D Animation Blender "Mercury vs Every Size Steve!" **353.965 / 67 giờ ≈ 8× trung vị 10 Short (~43K)** → luật A bùng nổ; "Mars vs Every Size Steve" 4.715.628 (+168K/ngày TB ở ngày 19); "How Many Earths" 1,74M. Giữ hot.
@@ -80,7 +84,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Evidence (OBSERVED 2026-11-24):** 3D Animation Blender "Mars vs Every Size Steve! (Tiny to Colossal)" 1,8M; "How Many Earths to Destroy Giant Steve?" 562K; các bản "Tiny vs Colossal… Eating Planets" chỉ 33–50K. Mới 1 kênh → watching.
 - **Bản lề (INFERRED):** thang kích thước tăng dần + va chạm cuối = loop tự nhiên. Làm với mascot gốc, không dùng Steve/Pac-Man.
 
-### S6 — "Can it make it to the end?" — vật mềm vượt chướng ngại (thấy lần đầu 2026-12-01 · lần cuối 2026-12-10 · trạng thái: declining)
+### S6 — "Can it make it to the end?" — vật mềm vượt chướng ngại (thấy lần đầu 2026-12-01 · lần cuối 2026-12-11 · trạng thái: declining)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** Blendverse "Can it make it to the end?" 1.398.307 (+17K/31 giờ). Giữ declining.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Blendverse 1.381.558 (+12K/24 giờ). Giữ declining.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Blendverse "Can it make it to the end?" 1.369.462 (+16K/24 giờ). Không kênh thứ 2. Giữ declining.
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** Blendverse "Can it make it to the end?" 1.353.229 (+25K/ngày TB, nhích lại từ +12,5K). Chưa có kênh khác. Giữ declining.
@@ -90,6 +95,7 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Bản lề (INFERRED):** câu hỏi có/không + đường đi có chướng ngại = người xem cổ vũ đến giây cuối; 17 giây → loop. Ta làm "Can [mascot gốc] make it to the end?" với soft body của mascot — cầu nối với MC-S1 S5 (dự đoán vật lý).
 
 ### S7 — "Upgrading the [vật] Until It Crushes 100 [mob]" — thang nâng cấp (thấy lần đầu 2026-12-02 · lần cuối 2026-12-10 · trạng thái: declining)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** không thấy lại vòng này.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** "Upgrading Slime VS Steve Teardown!" 16K / 1 ngày; biến thể mũi tên "Coal ⟶ Ancient Debris vs Alex Heads", "Cherry ⟶ Golden Apple" 27–39K / 1–2 ngày. Thấy lại nhưng yếu. Giữ declining.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Không thấy lại (vòng 1).
 - **Cập nhật 2026-12-08 (OBSERVED, trang công khai; cách vòng trước 5 ngày → mức tăng là trung bình/ngày, ESTIMATED):** "Wood to Netherite Giant Spring Mousetrap vs 6 Mobs" 19K; "Tiny to COLOSSAL Wrecking Balls" 25K → thang nâng cấp không lặp lại được thành công → hạ **declining**.
@@ -98,7 +104,8 @@ Nhãn: OBSERVED (ngày) / INFERRED.
 - **Vì sao thắng (INFERRED, chỉ tiêu đề + số liệu):** mỗi lần nâng cấp là một "cấp độ" có thể đoán trước, mục tiêu đếm được (100 nhân vật) → người xem chờ cấp cuối. Là họ hàng của S5 (thang tăng dần) nhưng thay hành tinh bằng vật được nâng cấp.
 - **Bản lề (INFERRED):** "Upgrading the [vật gốc] Until It [đẩy/đỡ/cứu] 100 [mascot gốc]" — 5–7 cấp, 30 giây, kết bằng va chạm lớn, loop về cấp 1.
 
-### S8 — Phá huỷ voxel "1 to 10000 [vật] VS Giant [nhân vật]" / "How Many [X] Will Destroy…" / "Which [hành tinh] Will Destroy All [mob]?" (thấy lần đầu 2026-12-09 · lần cuối 2026-12-10 · trạng thái: hot)
+### S8 — Phá huỷ voxel "1 to 10000 [vật] VS Giant [nhân vật]" / "How Many [X] Will Destroy…" / "Which [hành tinh] Will Destroy All [mob]?" (thấy lần đầu 2026-12-09 · lần cuối 2026-12-11 · trạng thái: hot)
+- **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** Voxelizer "1 to 1000 **Earths** VS Giant Steve" **345.550 / 20 giờ = 371× sub** (luật A) — nạn nhân quen (Steve) + vật phẩm khổng lồ; "Golden Apples" dừng ở 702.143 (+4,7K/31 giờ); "Emeralds VS Giant Villager" 66.934. CuBerry "Which Earth…" **dừng đột ngột ở 992.093 (+26K/31 giờ sau +367K/24 giờ)** → mỗi video sống ~2,5 ngày. Robinson (Blender) Short thứ 9 "Giant Snowball" 30.993 / 18 giờ — sàn 30–43K giữ, vẫn chưa nổ. Giữ hot; cửa sổ ngắn, cần ra liên tục.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Voxelizer "Golden Apples" **697.442 / 39 giờ (+206K/24 giờ)**; "Hearts" 907.663 (chỉ +6K → dừng ở ~60 giờ); bản mới đổi nạn nhân "Emeralds VS Giant **Villager**" chỉ 36.174 / 16 giờ (Golden Apples cùng tuổi: ~491K). TeardownTown chép khung: "1 to 6000 Baby Creepers VS Giant Steve" 173.938 / 23 giờ. 3D Animation Blender chạy 4 bản "How Many [thiên thể]" 53–204K. **Bằng chứng mới: làm được bằng Blender** — Robinson Animations (kênh 12 ngày, ~100 sub, tag #VoxelDestruction #Blender): 8/8 Short voxel liên tiếp đạt 30–43K. Giữ hot, nhưng mỗi video chỉ sống ~2–3 ngày.
 - **Evidence (OBSERVED 09/12, watch page + tab Shorts + About):**
   - **Voxelizer** (@Voxelizer-f3c, **932 sub**, Joined 16/07/2026 — 146 ngày, *không đạt luật B*; 7 Short, cả 7 tag #minecraft #teardown): "1 to 10000 Hearts VS Giant Steve" **901.682 / 39 giờ = ~970× sub**; "1 to 10000 Golden Apples VS Giant Steve" **490.977 / 15 giờ**; "1 to 10000 Arrows VS Steve!" 315K.
