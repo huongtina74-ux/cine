@@ -249,3 +249,143 @@ Dữ liệu: `research_notes/lanes_daily/2026-12-15/`:
    - bỏ 3 kênh 2D + Stickvival khỏi watchlist MC-L1;
    - quy ước "hot" khi 1 kênh nhưng ≥3 video thắng;
    - **mới:** ưu tiên MC-L2 "I Designed a Monster… [FULL MOVIE]" (S12) cho tập dài tiếp theo không.
+
+---
+
+# Vòng 2 (tối) — 15/12/2026 ~11:50 UTC (18:50 VN)
+
+Nhãn: **OBSERVED** (RSS công khai + 3 trang tìm kiếm "This week", 15/12 ~11:50–11:56 UTC) · **INFERRED** · **ESTIMATED**.
+Dữ liệu: `research_notes/lanes_daily/2026-12-15/evening_key_videos.csv` (108 video), `evening_channel_summary.csv` (59/59 kênh watchlist + 4 ứng viên), `evening_search_this_week.csv`.
+
+## 0. Nguồn dữ liệu vòng tối
+
+- **API YouTube: vẫn KHÔNG chạy được** (Blender/MCP `localhost:9876` từ chối). Không đọc `.env`, không gọi API.
+- **Algrow: không thử** — 14 vòng liền `401`, repo không có domain/phiên mới.
+- **Dự phòng: 69/80 lượt tải**: 59 RSS watchlist (**59/59, sửa xong lỗi parser của vòng sáng**), 4 RSS ứng viên, 3 trang tìm kiếm, 3 trang kênh (lấy handle).
+- **Khoảng đo:** cách vòng sáng **~8,25 giờ**. "+X/8 giờ" là OBSERVED; không quy ra 24 giờ trừ khi ghi ESTIMATED.
+- Vẫn chưa xem video nào; "vì sao thắng" là INFERRED từ tiêu đề + số liệu.
+
+## Tín hiệu mạnh nhất vòng tối
+
+1. **MC-S1: Mochi & Pals "Which underground house survives?"** — [link](https://www.youtube.com/shorts/Rhtdbg_EzvQ) **475.473 / 14 giờ (+434.747 trong 8 giờ) = 52× sub, 4,4× trung vị.** Mạnh nhất cả 5 ngách vòng này.
+2. **MC-S1: Yam "Pushed Off The Blocks"** tiếp tục: **377.902 / 19 giờ (+136K / 8 giờ), 9,2× trung vị** → S7 hot được xác nhận ở kênh thứ 2.
+3. **X-S1: Mildly "He Moved His Kids Into the Cow Barn During an Ice Storm"** — [link](https://www.youtube.com/shorts/52hjnKufBbk) **238.816 / 14 giờ (+143K / 8 giờ)**. Camels chậm lại (+60K / 8 giờ).
+4. **MC-S2: đỉnh đã qua** — Wood Factory (+66K/8 giờ) và Voxelizer Earths (+37K/8 giờ) **đều giảm tốc**. Thay vào đó "Upgrading Earth vs Minecraft Mobs!" 200K / 25 giờ.
+5. **MC-L2: khung S12 "tôi tự thiết kế quái vật" có gốc bền**: Daniel Krafft có series "I Designed Custom Minecraft Bosses..." 6 bản 0,94M–1,75M từ 05/2026.
+
+## MC-L1 — "100 Days" / FULL MOVIE
+
+| Video | 18:50 VN | +8 giờ | Ghi chú |
+|---|---|---|---|
+| Forge Labs — Appalachian | 2.991.790 | +22,6K | đuôi dài |
+| aCookieGod — 10,000 Days [FULL MOVIE] | 1.019.554 | +18,3K | |
+| Tomatikk — Infinite Corn | 651.393 | +11,1K | 7,0× sub |
+| KnightMC — WATERFALL | 143.836 | +1,5K | 30,8× sub, đã phẳng |
+| Nobody Gets In — Short "He's Hiding From Zombies in Face Paint…" | 47.272 / 18 giờ | +36K | 1,3× trung vị Short |
+
+- **Video vượt trội (A):** không có bản mới. Tìm kiếm "This week": không bản 100 Days nào ≥200K; cao nhất unsorted guy Alaska 171K / 3 ngày, Doublesal 148K, Tootsie 125K.
+- **Đối thủ mới (B): không có.** Đã xác minh 2 ứng viên sáng nay bằng ngày tạo kênh trên RSS: **disruptive builds tạo 2016**, **unsorted guy tạo 2010** → **không phải luật B**. Đã thêm cả hai vào watchlist role `leader` (15/15 tiêu đề là Minecraft Hardcore; chưa xem thumbnail).
+- **Quan sát (INFERRED):** disruptive builds chạy **chuỗi nhiều tập "phục hồi thế giới chết"**: Surviving 2,08M → Restoring 458K → Reclaiming 279K → Purifying 220K. Tập 1 thắng lớn, tập sau giảm dần. Bản lề: **tập 1 phải tự đứng được** (lời hứa trọn vẹn); các tập sau là phần thưởng cho người đã xem, không phải động cơ tăng view.
+- **Trend:** S3, S4 cập nhật lần thấy; không đổi trạng thái.
+- **Ý tưởng gốc:** giữ 3 ý tưởng của vòng sáng. Thêm: **I Survived 100 Days in a Drowned Lighthouse Town That Must Be Restored Block by Block** (thế giới chết → phục hồi, gói trong 1 FULL MOVIE thay vì chia 4 tập).
+
+## MC-L2 — Kinh dị thực thể gốc
+
+| Video | 18:50 VN | +8 giờ | Ghi chú |
+|---|---|---|---|
+| Swayle — Fallen Angel Mod | **1.013.998** | +24,2K | **vượt 1M ở ngày 6,6** |
+| Covey — CRAWLING Through Your Hallways (FULL MOVIE) | 895.256 | +19,0K | 13,9× sub; chậm lại so với ~92K/24 giờ |
+| Swayle — King Ghidorah | 379.014 / 68 giờ | +15,0K | 0,5× trung vị (IP) |
+| Syllo — Something Wants Me Out of The Desert... | 46.933 / 36 giờ | +7,8K | yếu (0,3×) |
+
+- **Đo bù 7 kênh MC-L2 bị lỡ sáng nay:**
+  - eskrr (601 sub): "arachnid made my fear of spiders worse" 26,9K = 44,7× sub;
+  - Novorions (528 sub, tạo 04/11): chuỗi về một mod stalker của bên thứ ba 23–63K = 43–119× sub. **IP người khác → chỉ ghi nhận**, không học thực thể;
+  - Dooy "Horror Minecraft, But Drops Are OP Guns!" 42K / 64 giờ = 2,2× trung vị.
+- **S12 — vì sao bền / bản lề (INFERRED):** Daniel Krafft lặp **cùng một tiêu đề** "I Designed Custom Minecraft Bosses..." 6 lần trong 6 tháng, lần nào cũng ~1M. Tiêu đề hứa hai thứ: **sáng tạo** (xem thiết kế) và **trận đấu** (boss đánh nhau). Ta *thật sự* thiết kế thực thể gốc nên có thể làm series riêng "I Designed a Monster for Every Biome…" với luật chơi của từng thực thể (L4).
+- **Đối thủ mới (B): không có.** Daniel Krafft (kênh tạo 2019) và zerskii (2024) **không phải luật B**. Đã thêm **Daniel Krafft** vào watchlist MC-L2 role `leader`.
+- **Không dùng làm benchmark:** Maizen "ISLAND with Every Giant Horror Mod" 4,42M / 7 ngày (kênh khổng lồ, nhân vật của họ).
+- **Trend:** S12 giữ hot, ghi chú ứng viên nâng dài hạn (cần ≥4 tuần, ≥2 kênh). S11 giữ declining.
+- **Ý tưởng gốc:**
+  1. **I Designed 5 Monsters for My Lighthouse Island… Then Let Them Fight [FULL MOVIE]** (S12 × L4). *Thay ý tưởng 1 của vòng sáng nếu owner muốn phần "thiết kế" rõ hơn.*
+
+## MC-S1 — "Who can…?"
+
+| Video | 18:50 VN | +8 giờ | Ghi chú |
+|---|---|---|---|
+| [Mochi — Which underground house survives?](https://www.youtube.com/shorts/Rhtdbg_EzvQ) | **475.473 / 14 giờ** | **+434.747** | **52× sub, 4,4× trung vị** |
+| [Yam — Pushed Off The Blocks — Who Hits The Box?](https://www.youtube.com/shorts/n-o0VUGL4rs) | **377.902 / 19 giờ** | **+136.455** | 9,2× trung vị |
+| HamsterWorker — BURGER BUILD BATTLE | 1.977.791 | +27,9K | đã chậm lại |
+| Mega Cascade — Only One Giant Strider… 1, 2 or 3? | 17.011 / 19 giờ | +11,5K | yếu (0,5×) |
+| HamsterWorker — DR DOOM BUILD BATTLE | 28.808 / 18 giờ | +9,4K | yếu (0,1×); IP |
+
+- **Vì sao "Which underground house survives?" thắng (INFERRED, chưa xem):**
+  - Câu hỏi 4 chữ, không cần biết nhân vật.
+  - Ghép **so sánh công trình** (S1) với **thử thách sống sót** (S7): người xem chọn nhà trước, rồi ở lại xem kết quả.
+  - "Underground" thêm bí ẩn: không thấy trước nhà nào sẽ sập.
+- **Bản lề:** "Which [công trình] survives [thảm hoạ]?" — 3 nhà của 3 nhân vật gốc, thử bằng 1 thảm hoạ, đáp án ở giây cuối.
+- **Đối thủ mới (B):** không có (không có nguồn tìm kiếm Shorts).
+- **Trend:** S1, S7 giữ hot (thêm bằng chứng); S5 cảnh báo lặp chữ được xác nhận lần 3.
+- **Ý tưởng gốc:**
+  1. **Which Lighthouse Survives the Tsunami? Keeper vs Fisher vs Lantern** (S1 × S7). *Đề xuất ưu tiên mới cho kênh Lab.*
+  2. **Which Underground Bunker Survives the Lava Flood?** (cùng khung, bối cảnh ngầm).
+
+## MC-S2 — Vật lý / satisfying Blender
+
+| Video | 18:50 VN | +8 giờ | Ghi chú |
+|---|---|---|---|
+| Craft Lab3D — Wood Factory | 6.773.912 | +66,2K | ≈+190K/24 giờ ESTIMATED → **giảm tốc** |
+| [3D Animation Blender — Upgrading Earth vs Minecraft Mobs!](https://www.youtube.com/shorts/-pt7bkGIIII) | **200.471 / 25 giờ** | +63,8K | 3,2× trung vị |
+| CuBerry — Which Planet Will Destroy All Minecraft Mobs? | 131.018 / 21 giờ | +46,2K | 0,5× trung vị |
+| TeardownTown — 1 to 10000 Mini Zombies VS Steve | 57.317 / 15 giờ | +40,5K | 0,3× |
+| Voxelizer — 1 to 1000 Earths VS Giant Steve | 2.322.329 | +37,0K | ≈+110K/24 giờ ESTIMATED → **giảm tốc** |
+| Craft Lab3D — JAIL | 4.055.413 | +28,8K | |
+| Voxelizer — How many Mob Heads… | 340.976 / 46 giờ | +14,3K | đang tắt |
+
+- **Đo bù:**
+  - Blendverse "Can it make it to the end?" **1.493.407 ở ngày 16**;
+  - Gargamel Land đã chuyển hẳn sang Short kể chuyện gia đình "Steve… Ending 1 or 2?". Bản tốt nhất 134K / 50 giờ = 9,6× trung vị. **Không phải vật lý** → giữ để theo dõi khung "chọn kết thúc", không học cho MC-S2.
+- **Vì sao "Upgrading Earth" thắng / bản lề (INFERRED):** thang nâng cấp (S7) + vật thể vũ trụ (S5) + đám mob quen mặt. Cùng công thức "biến đổi có đích đến" như factory/voxel.
+- **Đối thủ mới (B):** không có.
+- **Trend:** S2, S5, S8 giữ hot (S2 và S8 có ghi chú giảm tốc); S6 cập nhật lần thấy (vẫn declining); S7 giữ watching.
+- **Ý tưởng gốc:** giữ 3 ý tưởng vòng sáng. Đổi thứ tự: **"Upgrading the Lantern Until It Melts 100 Snowmen"** (S7) lên thứ 2, vì S8 voxel đang giảm tốc và vẫn chờ owner duyệt.
+
+## X-S1 — Giải thích 3D
+
+| Video | 18:50 VN | +8 giờ | Ghi chú |
+|---|---|---|---|
+| [Mildly — He Moved His Kids Into the Cow Barn During an Ice Storm](https://www.youtube.com/shorts/52hjnKufBbk) | **238.816 / 14 giờ** | **+143K** | 3,6× trung vị |
+| Mildly — Camels | 1.680.418 | +60,2K | chậm lại |
+| Mildly — Fire Hose Cows | 587.211 | +61,8K | |
+| Mildly — 8 bản khác <24 giờ | 16–92K | | phần lớn ~1× trung vị |
+| Exploded Works — Crude Oil (dài) | 714.274 | +13,1K | |
+
+- **Đo bù 9 kênh X-S1 bị lỡ sáng nay:**
+  - **Tái dựng sự kiện (S1) gần như chết:** TALEYE 61–616 view/bản mới, Fault Lines 72–630, Keelprint 51–245, Rewynd3D 1,7–17,8K → S1 watching → **declining**.
+  - The Cross Section: 2 Short quân sự 131–142K ở ngày 21–22, các bản mới 1,5–6,4K.
+  - Bureau of Odd Things: "The Navy Sent an Elevator 243 Feet Down" 77K ở ngày 22, bản mới <12K.
+  - Stumblework: Invention Ep #037–#040 chỉ 2,7–6,9K, không đăng 11 ngày.
+  - **The Farm Blueprint đã đổi tên thành "Atlas Blueprint"**, chỉ đăng bản dài, nhiều tiếng Hindi → **lệch ngách**, đề xuất bỏ khỏi watchlist (chờ owner).
+- **Vì sao "Cow Barn" thắng / bản lề (INFERRED):** giống Camels: **người thật + động vật + thời tiết cực đoan**, và hành động nghe vô lý nhưng có lý do (giữ ấm bằng thân nhiệt gia súc). Đây là bản thắng thứ 4/4 của Mildly có động vật/thiên nhiên.
+- **Không dùng làm benchmark:** Zack D. Films (30M sub) — 6 Short mới 1,2–2,8M trong <24 giờ.
+- **Trend:** S6 giữ hot; S1 → declining; S4, S5 giữ declining.
+- **Ý tưởng gốc:**
+  1. **Why Farmers Spray Their Orchards With Water Before a Frost (3D Cross-Section)** — giữ, ưu tiên (S6 × S3, cơ chế có thật).
+  2. **Why Dairy Farmers Move Calves Next to the Cows in a Blizzard** (S6, động vật + thời tiết; *phải xác minh tập quán có thật trước khi viết*).
+
+## Thay đổi watchlist vòng tối
+
+- **Thêm 3 kênh `leader`** (không đạt luật B, đều là kênh cũ):
+  - MC-L1: disruptive builds (tạo 2016), unsorted guy (tạo 2010);
+  - MC-L2: Daniel Krafft (tạo 2019).
+  - Số sub của 3 kênh **chưa đo** (trang kênh trả số không tin được) → ghi `n/a`.
+- **Không có role `new`.**
+- **Cập nhật ghi chú 8 kênh:** Mochi, Yam, Mildly Elsewhere, Atlas Blueprint (đổi tên), 3D Animation Blender, Stumblework, Blendverse, Windie.
+
+## Việc cho vòng sau
+
+1. **Mở Blender 5.2 + bật MCP trên PC** (vòng thứ 15 không có API).
+2. Chụp lại: Mochi underground house, Yam Pushed Off, Mildly Cow Barn, Upgrading Earth, Wood Factory, Earths.
+3. Owner quyết (thêm vào danh sách đang chờ của vòng sáng):
+   - bỏ "Atlas Blueprint" (cũ: The Farm Blueprint) khỏi watchlist X-S1;
+   - ưu tiên "Which Lighthouse Survives the Tsunami?" làm Short đầu tiên của kênh Lab.
