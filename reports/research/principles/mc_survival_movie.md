@@ -24,6 +24,10 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 ### L3 — Chất hơn lượng
 - **Evidence (OBSERVED 2026-11-12):** đăng nhiều không cứu được kênh thua (RAGNOX 171 video → 44 sub). Kênh mới làm chỉn chu: 6/7 đạt ≥1K sub.
 
+### L4 — Nơi cô lập cực đoan làm "đồng hồ đếm ngược" (nâng từ S3 ngày 2026-12-15)
+- Đúng liên tục ≥4 tuần (S3 thấy lần đầu 2026-11-14, vẫn hot 2026-12-15). Bằng chứng (OBSERVED 15/12): Tomatikk "Gas Station in Infinite Corn" 640.315 = 6,9× sub ở ngày 11; KnightMC "WATERFALL" 142.356 = 30,5× sub; Doublesal "DESERTED BEACH" 145K / ~6 ngày.
+- Nguyên tắc: bối cảnh một câu (đảo, thác, bãi biển, cánh đồng vô tận) tự tạo áp lực sinh tồn; tiêu đề = quy mô thời gian + nơi cô lập.
+
 ## Nguyên tắc ngắn hạn / trend
 
 ### S1 — Làn "Zombie Outbreak" (thấy lần đầu 2026-10-25 · lần cuối 2026-11-25 · trạng thái: expired)
@@ -38,7 +42,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Cập nhật 2026-11-17 (OBSERVED):** các kênh "Zombie Outbreak: X Days Trapped…" thắng lớn (Nobody Gets In 4,2M, Beanie Survives 2,9M, Kit vs The End 1,17M) đã được xác minh bằng thumbnail là **hoạt hình 2D, KHÔNG phải Minecraft**. Trong Minecraft, zombie vẫn ra view: Maizen "Zombie Outbreak" 7,67M (3 tuần), ZeeMan "100 Days in a Zombie Apocalypse Texas" 418K sau 7 ngày. Day Zero bỏ khung "I Survived 100 Days" ở video mới ("Surviving Minecraft's HARDEST ZOMBIE APOCALYPSE") → 73K sau 3 ngày = 0,1× trung vị kênh (tín hiệu sớm, INFERRED).
 - **Cập nhật 2026-11-18 (OBSERVED):** Day Zero video mới 73K → 84K (+11K/24 giờ, đang tắt). Maizen "Zombie Outbreak" 7,89M (3 tuần). SpeedSilver "1000 Players Simulate Minecraft's Deadliest Containment Zone" 4,69M (2 tuần) — dạng nhiều người chơi, không hợp pipeline của ta.
 
-### S2 — "100 Days as a [VAI TRÒ]" (thấy lần đầu 2026-11-17 · lần cuối 2026-12-11 · trạng thái: hot)
+### S2 — "100 Days as a [VAI TRÒ]" (thấy lần đầu 2026-11-17 · lần cuối 2026-12-15 · trạng thái: hot)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** "100 Days as [vai]" vẫn ra đều trong tìm kiếm tuần này: MaxCraft "YOU Survive 100 Days as DOCTOR DOOM" 223.831 / ~2 ngày, Woocified "as FUSION MYTHICAL TRAINER" 126.797 / ~2 ngày, ClouzzaMC "as BEERUS" 52K (đều là IP của người khác → chỉ học khung "vai trò"). Giữ hot.
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** EYstreem "100 Days as a ROCK" 1.232.119 (+100K/31 giờ, bền ở ngày 5); Ryguy "as a TNT GOD" 359.854, Phantom "Cursed DEMIGOD" 160.797 / 4 ngày; Gazer NIGHT FURY 989.728 (+61K, IP). Giữ hot.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** EYstreem "ROCK" 1.132.207 (+113K/24 giờ, ngày 4,5); Gazer "ALPHA NIGHT FURY" 928.392 (+79K); Phantom "Cursed DEMIGOD" 133.601 (+26K); Ryguy v2 "TNT GOD" 347.920 (+15K, gần dừng). Vai vô tri vẫn bền nhất. Giữ hot.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** EYstreem "100 Days as a ROCK" **1.019.231 / 83 giờ (+124,7K/24 giờ)** — vượt 1M; Gazer "as the ALPHA NIGHT FURY" 849.085 (+98K); Ryguy v2 "as a TNT GOD" 332K / 4 ngày; Phantom "as a Cursed DEMIGOD" 107K / 2 ngày. ≥4 kênh trong 1 tuần → giữ **hot**, vai vô tri/phi lý vẫn dẫn.
@@ -52,7 +57,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-17, tìm kiếm "tháng này"):** "100 Days as DEATH" 1,54M; "as a Necromancer" 1,47M; "as a TAVERN OWNER" 946K; BlakeCraft "as a GHILLIE Sniper" 350K = 71× sub, 13,5× trung vị kênh; "as SWAT" 31K sau 10 ngày (vai trò quân sự lặp lại thì yếu).
 - **Bản lề (INFERRED):** vai trò cho người xem một bộ luật + đồ nghề + mục tiêu ngay trong tiêu đề. Ta dùng vai trò gốc gắn với thế giới của ta, không dùng nhân vật của người khác.
 
-### S3 — Nơi cô lập cực đoan (biển, rãnh, điểm xa đất liền) (thấy lần đầu 2026-11-14 · lần cuối 2026-12-11 · trạng thái: hot)
+### S3 — Nơi cô lập cực đoan (biển, rãnh, điểm xa đất liền) (thấy lần đầu 2026-11-14 · lần cuối 2026-12-15 · trạng thái: hot)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** Doublesal "DESERTED BEACH" 145.328 / ~6 ngày (+36K/81 giờ); PaulGG "VOLCANO ISLAND" 94K / ~5 ngày; WelcominTV "1000 Days on an Island" 54.511 / ~1 ngày; Eclipse Craft "ENDLESS WINTER" 30.548 / ~2 ngày. Tomatikk "Gas Station in Infinite Corn" **640.315 (+114K/81 giờ) = 6,9× sub ở ngày 11** — đuôi dài. KnightMC "WATERFALL" 142.356 = **30,5× sub, 5,7× trung vị**. Giữ hot.
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** Mozi "DESERTED ISLAND" 333.137 (+42K), Doublesal "DESERTED BEACH" 108.917 / 2 ngày, SubCraft VN "WOODEN BARREL AT THE BOTTOM OF THE OCEAN" 90.940 (37 phút), Cryptozoology "COLDEST WORLD" 268.527; KnightMC Waterfall 123.141 = 26× sub nhưng chậm lại (+7K). Giữ hot.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** **KnightMC (4,67K sub) "Surviving 100 Days On a WATERFALL" 115.873 / 7,7 ngày = 24,8× sub, 4,9× trung vị → luật A**; bản tiếp "In a GIANT CRATER" 8.915 / 16 giờ. Mozi "DESERTED ISLAND" 291.175 (+37K), Cryptozoology "COLDEST WORLD" 244.289 (+32K), SubCraft VN "WOODEN BARREL AT THE BOTTOM OF THE OCEAN" 77K / 3 ngày, Doublesal "WINTER HEATWAVE" 90,6K / 1 ngày. ≥5 kênh trong 1 tuần, có video luật A → watching → **hot**. Chưa có bản ≥1M.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Mozi "100 Days On A DESERTED ISLAND" 253.942 / 3 ngày; KnightMC "On a WATERFALL" 108K / 6 ngày; Cryptozoology "COLDEST WORLD" 212.516 / 2 ngày. Thấy lại, giữ watching.
@@ -68,7 +74,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-17):** KnightMC "500 Days LOST AT SEA" 3h37 → 358K sau 12 ngày = 83× sub, 14,3× trung vị kênh (11-14: 197K → +82% trong 3 ngày). Rauntzent "Stranded in POINT NEMO" 1,06M (2 tuần). Mozi "100 Days In A RAVINE" 2,14M (2 tuần).
 - **Bản lề (INFERRED):** một địa điểm hẹp, ai cũng hình dung được, không có lối thoát = xung đột có sẵn.
 
-### S4 — "ULTRA REALISTIC" Minecraft (thấy lần đầu 2026-11-18 · lần cuối 2026-12-10 · trạng thái: declining)
+### S4 — "ULTRA REALISTIC" Minecraft (thấy lần đầu 2026-11-18 · lần cuối 2026-12-15 · trạng thái: watching)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** **Sống lại:** disruptive builds "I Survived 100 Days of ULTRA REALISTIC Minecraft Hardcore" 56.145 / ~15 giờ (2h05); unsorted guy "Surviving Alaska Wilderness in ULTRA REALISTIC Hardcore Minecraft" **163.337 / ~3 ngày** (3h21). 2 kênh mới (chưa xác minh ngày tạo) → declining → **watching**.
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** không thấy lại vòng này.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Huge Deer "Realistic Winter Mod [FULL MOVIE]" 140.424 (+16K/24 giờ). Giữ declining.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Huge Deer "Surviving Minecraft's Realistic Winter Mod [FULL MOVIE]" 124K / 5 ngày; Nacho "CADA MINUTO MÁS REALISTA" 4.381.041 (+45,8K/24 giờ, phẳng ở ngày 20). Thấy lại yếu → giữ declining.
@@ -82,7 +89,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-18):** SoyCubo "I Survived 100 Days in ULTRA REALISTIC Minecraft Hardcore" 1,92M sau 4 ngày (~480K/ngày); Forge Labs "1 Year in Alaska in ULTRA REALISTIC Minecraft" 9,5M → 9,6M; HusinMS "100 Days Minecraft Hardcore REALISTIC WORLD" 221K sau 3 ngày; Minecraft_Real_Life "Minecraft VS Real Life – Ultra Realistic" 336K sau 4 ngày.
 - **Bản lề (INFERRED):** lời hứa "trông như phim thật" — đúng thế mạnh Blender (ánh sáng, khói, nước). Tiêu đề ghép: quy mô thời gian + "ULTRA REALISTIC" + nơi cô lập.
 
-### S5 — Vùng hoang dã có thật (Appalachian / Alaska) (thấy lần đầu 2026-11-24 · lần cuối 2026-12-11 · trạng thái: watching)
+### S5 — Vùng hoang dã có thật (Appalachian / Alaska) (thấy lần đầu 2026-11-24 · lần cuối 2026-12-15 · trạng thái: watching)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** unsorted guy "Alaska Wilderness … ULTRA REALISTIC" 163K / ~3 ngày (ghép S4 × S5); Forge Labs "Appalachian" 2.969.228 (+126K/81 giờ, đuôi). Giữ watching.
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** Forge Labs Appalachian 2.843.286 (+30K/31 giờ, đuôi dài). Không bản mới. Giữ watching.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Forge Labs "Appalachian" 2.812.928 (+35K/24 giờ, ngày 18). Không bản mới. Giữ watching.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** Forge Labs "Appalachian" 2.777.957 (+39K/24 giờ, giảm từ +61K TB). Giữ watching.
@@ -96,6 +104,7 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Bản lề (INFERRED):** tên một vùng có thật gợi ngay khí hậu, rừng, truyền thuyết. Ta dùng vùng hư cấu có "cảm giác thật" hoặc vùng địa lý chung (rừng lá kim, cao nguyên băng) + thực thể gốc; không mượn creepypasta của vùng đó.
 
 ### S6 — "Can I Die In Minecraft's Safest Room?" (thấy lần đầu 2026-11-24 · lần cuối 2026-12-11 · trạng thái: declining)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** chỉ còn đuôi: LockDownLife "Safest Room? (again)" 970.916 (+45K/81 giờ); không có bản mới (vòng 1 không thấy bản mới).
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** LockDownLife "Safest Room (again)" 926.284 (+18K/31 giờ). Giữ declining.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** LockDownLife bản "(again)" 908.382 (+22K/24 giờ) so với bản gốc 4.084.515 / 26 ngày → làm lại nguyên khung chỉ được ~1/4 bản gốc. Không kênh thứ 2 → watching → **declining**.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** LockDownLife "Safest Room (again)" 886.117 (+24K/24 giờ, giảm). Giữ watching.
@@ -120,7 +129,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-25, tìm kiếm "minecraft 100 days", lọc tháng này, sắp theo view):** Carry Depie "Surviving On One REALISTIC BLOCK in Minecraft.." 2,90M/9 ngày (18 phút); EYstreem "Minecraft But It's Only 1 Realistic Block!" 1,81M/2 tuần (23 phút). 2 kênh lớn, chưa mở tab kênh (luật kiểm 10 tiêu đề chưa làm).
 - **Bản lề (INFERRED):** ghép S4 "REALISTIC" với giới hạn cực hẹp (một khối) → lời hứa hình ảnh thật + thử thách dễ hiểu. Ta có thể làm "100 Days on One Realistic [Iceberg/Raft]" với thế giới gốc.
 
-### S8 — "100 Days of [sinh vật/hiện tượng] Anomaly" (thấy lần đầu 2026-11-24 · lần cuối 2026-12-09 · trạng thái: watching)
+### S8 — "100 Days of [sinh vật/hiện tượng] Anomaly" (thấy lần đầu 2026-11-24 · lần cuối 2026-12-09 · trạng thái: expired)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** không thấy lại vòng thứ 3 liên tiếp (10/12, 11/12, 15/12) → **expired**. Gần nhất: OkRobert "100 Days Surviving Cryptids" 14.808 / 8 giờ (yếu).
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** không thấy lại vòng này.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** Không có anomaly mới ≥1M trong tìm kiếm tuần này; PaYuDan không chụp lại → hot → **watching** (đúng như đề xuất 09/12). Vòng 1 không thấy.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** PaYuDan "THE LOCUST Anomaly" 3.390.956 (+82K/24 giờ, giảm từ +123K TB ở ngày 17). Không có anomaly mới ≥1M. Giữ hot (đề xuất hạ watching nếu vòng sau không có bản mới).
@@ -132,7 +142,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-25):** PaYuDan "THE LOCUST Anomaly" 1,03M → 1,34M trong 24 giờ (+312K, giảm tốc từ ~24K/giờ còn ~13K/giờ nhưng vẫn mạnh); PaYuDan "Anomaly JERRY DOG" 4,42M/3 tuần; "100 Days of Minecraft Godzilla Bloodbath" (Kisuke Kennedy + 2) 1,13M/2 tuần. ≥2 kênh, ≥3 video ≥1M → hot.
 - **Bản lề (INFERRED):** 100 Days + một thực thể/thảm hoạ sinh học có luật rõ (bầy côn trùng, sinh vật khổng lồ) = cầu nối L1 × L2. Không dùng tên "Anomaly"/Jerry/Godzilla; thực thể gốc của ta.
 
-### S9 — "Minecraft, but Every [phút/ngày] Gets MORE [X]" — leo thang theo thời gian (thấy lần đầu 2026-11-26 · lần cuối 2026-12-11 · trạng thái: watching)
+### S9 — "Minecraft, but Every [phút/ngày] Gets MORE [X]" — leo thang theo thời gian (thấy lần đầu 2026-11-26 · lần cuối 2026-12-15 · trạng thái: watching)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** aCookieGod "EXPANDING BIOMES" 1.809.426 (+154K/81 giờ); "10,000 Days … [FULL MOVIE]" **vượt 1M: 1.001.216** (+127K) ở ngày 12; "Every Swing Hits EVERYTHING" 855.297 (+111K). Giữ watching (vẫn 1 kênh lớn).
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** aCookieGod "Minecraft, But Every Swing Hits EVERYTHING" 743.896 / 6 ngày (0,9× trung vị dài) — khung "Minecraft, but…" vẫn ra view nhưng không vượt trội. Giữ watching.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** aCookieGod "EXPANDING BIOMES" 1.617.989 (+41K/24 giờ, 2,1× trung vị). Chỉ còn đuôi dài, không bản leo thang mới ở kênh khác → hot → **watching**.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** aCookieGod "EXPANDING BIOMES" 1.576.581 (+43,8K/24 giờ, giảm); "10,000 Days [FULL MOVIE]" 784.196 (+55K). Giữ hot (đuôi dài), chưa có bản leo thang mới.
@@ -143,7 +154,8 @@ Nhãn: OBSERVED (ngày) / INFERRED. Bằng chứng hiện tại chỉ dựa vào
 - **Evidence (OBSERVED 2026-11-26, tìm kiếm + watch page):** Nacho (kênh tiếng Tây Ban Nha) "Minecraft, but Every MINUTE Gets MORE REALISTIC!" 3,72M/7,6 ngày (25 phút). Cùng khung ở MC-L2: Karl "Every Day I Survive, Minecraft Gets Scarier" 1,04M/3 tuần; eskrr "this minecraft horror mod got worse every minute" (outlier 9,1× ngày 14/11). 3 kênh, 2 ngách.
 - **Bản lề (INFERRED):** một biến số tăng đều theo đồng hồ → người xem ở lại để thấy "mức cuối". Hợp pipeline Blender của ta: "100 Days, but Every Day the World Gets More Realistic" (ngày 1 khối vuông → ngày 100 gần thật). Không dùng tên/kịch bản người khác.
 
-### S10 — "[N] Players Simulate [sự kiện lớn]" — mô phỏng đám đông nhiều giờ (thấy lần đầu 2026-12-02 · lần cuối 2026-12-11 · trạng thái: hot)
+### S10 — "[N] Players Simulate [sự kiện lớn]" — mô phỏng đám đông nhiều giờ (thấy lần đầu 2026-12-02 · lần cuối 2026-12-15 · trạng thái: watching)
+- **Cập nhật 2026-12-15 (OBSERVED, RSS kênh + tìm kiếm công khai 15/12 ~03:35 UTC; cách vòng trước ~81 giờ → "+X/81 giờ", quy về 24 giờ ≈ ×0,30 là ESTIMATED):** Không đo lại JoofyLooby (ngoài watchlist). Bản nhóm mới yếu: CringyGull + 9 "Starvation - Full Movie" 43.729 / ~2 ngày; JFrostie "8 idiots Stranded on a PARASITE ISLAND" 109K / ~6 ngày. Hạ hot → **watching**.
 - **Cập nhật 2026-12-11 (OBSERVED, RSS kênh + trang công khai 11/12 ~19:00 UTC; cách vòng trước ~31 giờ → "+X/31 giờ", không phải 24 giờ):** JoofyLooby "Biggest Civilization: THE MOVIE" 746.278 (+87K/31 giờ, khoẻ nhất ngách sau ROCK); Mac & Ollie "MARVEL CIVILIZATION: The Movie" 153.875 (IP). Giữ hot.
 - **Cập nhật 2026-12-10 (OBSERVED, RSS kênh + trang công khai 10/12 ~11:48–11:56 UTC; "+X/24 giờ" là tăng trưởng thật so với 09/12):** JoofyLooby "Biggest Civilization: THE MOVIE" 659.110 (+89K/24 giờ, ngày 3); **Bulky Star "HOW I BUILD THE WORLD'S BIGGEST CIVILIZATION" 615.466 / 6 ngày**; Mac & Ollie "MARVEL CIVILIZATION: The Movie" 147.146 / 5 ngày (IP, chỉ ghi nhận). 3 kênh cùng từ "CIVILIZATION" trong 1 tuần → watching → **hot**. Bản lề (INFERRED): "nền văn minh" = leo thang nhìn thấy được, dùng được với dàn NPC gốc.
 - **Cập nhật 2026-12-09 (OBSERVED, trang công khai 09/12 ~11:48–11:53 UTC; cách vòng trước đúng ~24 giờ → mức tăng là +24 giờ thật):** JoofyLooby "Biggest Civilization: THE MOVIE" 570.118 / 2 ngày (tìm kiếm, ESTIMATED từ 460.539 / 1 ngày ≈ +110K/24 giờ). Giữ watching.
