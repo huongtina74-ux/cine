@@ -1,0 +1,135 @@
+# OBSERVED 2026-12-16 ~11:49-11:53 UTC (18:49 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) for 62/62 watchlist channels via built-in browser same-origin fetch, regex parser. API path unavailable (Blender MCP localhost:9876 refused), Algrow not tried. x_median = views / median of OTHER same-format uploads in the feed. views_prev = 2026-12-15 evening RSS (~11:50 UTC, delta_hours 24.0) else 2026-12-15 morning RSS/search (~03:35 UTC, delta_hours 32.25). delta_per24h = delta scaled to 24 h (ESTIMATED when delta_hours != 24). x_subs uses watchlist subs (2026-12-09 or older). Rows kept: age <= 15 d, or <= 30 d and x_median >= 3, plus key prior videos. Page loads: ~111 RSS (two overlapping fetch loops by mistake; 62 channels unique).
+lane,channel,fmt,video_id,age_h,views_1216,views_prev,delta,delta_hours,prev_src,delta_per24h,x_median,x_subs,title
+X-S1,Zack D. Films,S,Zf1vjIWGFFw,15,1539798,,,,,,0.5,0.1,His Gumbo Routine That Led To A Rescue
+X-S1,Zack D. Films,S,MCgVP8OKo5c,17,3201740,,,,,,1.1,0.1,How The Hollow Mask Illusion Works
+X-S1,Zack D. Films,S,IrsHFsVhL8o,63,6244479,5612847,631632,32.25,am,470052,2.2,0.2,How Experience Keeps You One Step Ahead
+X-S1,Zack D. Films,S,zi__hgwsAhU,65,5270345,4521951,748394,32.25,am,556944,1.9,0.2,Why Dirty Soap Still Cleans Your Hands
+X-S1,Zack D. Films,S,9AXOjHwur_w,85,31786074,29706235,2079839,24.0,pm,2079839,11.3,1.1,The Chipotle Bowl Ordering Hack
+X-S1,Mildly Elsewhere,S,Dvz2YDXoO34,6,1105,,,,,,0.0,0.0,Why She Raced 300 Pigs Against Her Horses
+X-S1,Mildly Elsewhere,S,QXhM3pn318g,9,15128,,,,,,0.2,0.1,He Dug a Wave That Stood Still
+X-S1,Mildly Elsewhere,S,mL1Fgdc1EQs,14,716692,,,,,,11.6,5.7,They Changed Drivers on the Ocean Floor
+X-S1,Mildly Elsewhere,S,q3YbGjuCiGY,16,11926,,,,,,0.1,0.1,He Flew His Phone Away to Get a Signal
+X-S1,Mildly Elsewhere,S,WTRxtmvW7kE,19,32099,,,,,,0.4,0.3,Why This Parking Spot Floats
+X-S1,Mildly Elsewhere,S,nBPMLE3NC_o,21,206871,,,,,,3.4,1.7,How a Whirlpool Powers This Cabin
+X-S1,Mildly Elsewhere,S,AvnBKfzvmnY,23,138233,,,,,,2.2,1.1,Why This Train Splits in Half
+X-S1,Mildly Elsewhere,S,2Hlm_oKEI5Y,24,15810,,,,,,0.2,0.1,He Told the Wrong Truck to Move
+X-S1,Mildly Elsewhere,S,q6_si7FrBwk,33,204046,56814,147232,24.0,pm,147232,3.3,1.6,Why She Padlocked Her Pond in a Heat Wave
+X-S1,Mildly Elsewhere,S,EjXrAwaWMQs,36,65462,50725,14737,24.0,pm,14737,0.8,0.5,Why They Sink Sailboats Into the Grass
+X-S1,Mildly Elsewhere,S,52hjnKufBbk,38,633904,238816,395088,24.0,pm,395088,10.3,5.1,He Moved His Kids Into the Cow Barn During an Ice Storm
+X-S1,Mildly Elsewhere,S,PRQ0dqj_eVA,39,121273,56651,64622,24.0,pm,64622,2.0,1.0,"Why She Took Food Away From 10,000 Chickens"
+X-S1,Mildly Elsewhere,S,MiDwFhcB2J0,40,116311,69338,46973,24.0,pm,46973,1.9,0.9,Why He Buried His New House Before Winter
+X-S1,Mildly Elsewhere,S,QJKsYji2w9I,41,57718,24017,33701,24.0,pm,33701,0.6,0.5,Why He Ran Down the Yellow Line of a Collapsing Bridge
+X-S1,Tekto Explains,S,l8PZDKQ3f9Q,260,83460,83324,136,24.0,pm,136,4.0,2.3,How to Build a Secret Nuclear Bunker
+X-S1,The Building Box,S,LFWxIGNw0VY,17,4260,,,,,,0.1,0.1,Your Neighbor Runs His Own Car Wash Off Your Water Supply..
+X-S1,The Building Box,S,XxrJ3BAGlGM,65,26309,18352,7957,32.25,am,5921,0.5,0.6,Your Neighbor Wont Stop Watching You So You Come Up With A Plan..
+X-S1,Stumblework Studios,S,kqRyYDk4LNU,362,157059,153873,3186,24.0,pm,3186,4.6,7.1,You Just Invented the Dot Matrix Printer | Invention Series Ep #036
+X-S1,Bureau of Odd Things,S,h04E1VZhl0Q,259,11730,11722,8,24.0,pm,8,6.0,1.6,Why Would Anyone Volunteer to Be Shot Out of a Jet?
+X-S1,The Cross Section,S,vTilLmgqjHw,40,2772,,,,,,0.4,0.5,China Built a Flying Aircraft Carrier
+X-S1,Exploded Works,L,OkzLRwFWHAQ,23,99001,,,,,,0.6,3.2,How AI Actually Works (3D Animation)
+X-S1,Exploded Works,L,fOt5WOMLX-I,119,77751,69449,8302,24.0,pm,8302,0.4,2.5,Where Your Trash Actually Goes (3D Animation)
+X-S1,Exploded Works,L,tt9U3MjpTm0,191,202224,187202,15022,24.0,pm,15022,1.6,6.5,How Phone Signal Actually Works (3D Animation)
+X-S1,Exploded Works,L,u6iVcu-BDBE,287,748603,714274,34329,24.0,pm,34329,6.0,24.2,How Fuel Is Actually Made From Crude Oil (3D Animation)
+X-S1,Exploded Works,L,Lv8aTcYV_MI,359,813503,786232,27271,24.0,pm,27271,6.6,26.3,How WiFi Actually Works (3D Animation)
+X-S1,Rewynd3D,L,XpbWPrZ1af4,46,4541,1916,2625,32.25,am,1953,0.6,0.3,What Went Wrong? JFK Jr. Plane Crash 3D Analysis
+X-S1,TALEYE,L,W5N8zbpz9sc,34,173,,,,,,0.8,0.0,NASCAR's Darkest Day: The 5-Mile Mistake That Flew 10 People Into a Mountain
+X-S1,Keelprint,S,qKJpoCoa29k,66,2181,2135,46,24.0,pm,46,1.7,1.4,Those weights on power lines are NOT there to scare birds
+X-S1,Deconstructed,L,h0QgbdcYlYo,310,64863,,,,,,0.0,0.1,How the First Combat Submarine Actually Worked | H.L. Hunley
+MC-L2,Syllo,L,8mmNITT3azk,60,58965,46933,12032,24.0,pm,12032,0.3,0.5,Something Wants Me Out of The Desert...
+MC-L2,Nefloq,L,jxxuPphrN5Y,140,160960,145459,15501,24.0,pm,15501,2.3,2.5,This Minecraft Mod Gave Me Arachnophobia...
+MC-L2,Nefloq,L,2A9O2vavHFQ,275,49069,,,,,,0.7,0.8,Something Woke Up in Minecraft's Pacific Northwest...
+MC-L2,ENFINITY,L,wlKoEYth89E,114,5281,,,,,,0.3,0.3,DO NOT Play This Minecraft Mod If You Have Arachnophobia
+MC-L2,Jemario,L,3WhqTvcMM_k,46,24270,19142,5128,24.0,pm,5128,0.2,0.5,that's enough gaming for today
+MC-L2,Jemario,L,3ELdjFw-ySs,95,126157,,,,,,1.2,2.4,get this guy OFF the screen bro
+MC-L2,Jemario,L,UpZid-UkKCU,142,161328,131082,30246,32.25,srch,22509,1.6,3.0,I Combined EVERY Slop Horror Mod
+MC-L2,Dooy,L,ZtCYwMsikVo,88,80274,42195,38079,24.0,pm,38079,4.1,6.6,"Horror Minecraft, But Drops Are OP Guns!"
+MC-L2,eskrr,L,s1ZbfVdcCUM,19,222,,,,,,0.0,0.4,I played the bloodbatin mod and failed completely
+MC-L2,Novorions,L,2Z_JS8ymadU,56,30044,22941,7103,24.0,pm,7103,1.5,56.9,Surviving The Parallel Stalker 7.6.6 Was a MISTAKE... | Minecraft Bedrock
+MC-L2,Zachobuilds,L,ZwNCoy2llo8,253,90300,,,,,,0.0,0.1,Reacting To My 2026 ARGs
+MC-L2,al1,L,ccFy14JyFsw,240,517411,506127,11284,24.0,pm,11284,0.4,0.3,"""It's Smarter Than Us"""
+MC-L2,Swayle,L,Ng6qoVYVtKQ,15,262853,,,,,,0.4,0.2,I Can't Believe This Horror Mod Actually Exists...
+MC-L2,Swayle,L,-z5iuKqj6lI,92,415627,379014,36613,24.0,pm,36613,0.6,0.3,King Ghidorah in Minecraft is TERRIFYING..
+MC-L2,Swayle,L,nABINB9lMc0,183,1069455,1013998,55457,24.0,pm,55457,1.9,0.8,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+MC-L2,Swayle,L,WnUHVhWHZhI,321,479105,,,,,,0.7,0.3,It Was Bigger Than the Trees...
+MC-L2,Covey,L,3V-b1l6Oeug,17,40496,,,,,,0.1,0.6,Something Wants You to BABYSIT...
+MC-L2,Covey,L,25TzBSO4-88,257,950906,895256,55650,24.0,pm,55650,3.3,14.7,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+MC-L2,Daniel Krafft,L,vzx4Jr1_qpo,72,435558,336142,99416,32.25,srch,73984,0.4,,I Designed Custom Minecraft Bosses... [FULL MOVIE]
+MC-S2,Gargamel Land,S,g6sSHXFLKU8,2,24740,,,,,,0.9,1.1,Steve Drained His Mom's Battery... Until She Shut Down
+MC-S2,Gargamel Land,S,O9M4aRcYD68,9,259836,,,,,,9.9,11.1,Steve Failed His Test... But Mom's Reaction Changed His Whole Life
+MC-S2,Gargamel Land,S,Z8hKW3RdfDI,12,49667,,,,,,1.9,2.1,Steve Spent a Day With Dad... Then Mom Came Home and Saw His Hair
+MC-S2,Gargamel Land,S,AtDb-ZawInU,22,134152,,,,,,5.1,5.7,Steve Touched the Elf and Broke Its Magic... So He Faked It Every Night
+MC-S2,Gargamel Land,S,-TQyKkIvlpA,33,349600,47902,301698,24.0,pm,301698,13.3,14.9,Steve's Christmas With Mom vs With Grandma... Who Wins?
+MC-S2,VOXCRASH,S,qgMGgixfE6Q,48,17805,16840,965,24.0,pm,965,0.0,0.5,Naming 148 Mobs to Lava Chicken | Minecraft Factory | Satisfying Loop
+MC-S2,VOXCRASH,L,ftYfazw0DHs,73,35220,26046,9174,24.0,pm,9174,0.8,1.1,How Music Discs Are Made | Minecraft Factory
+MC-S2,VOXCRASH,S,OlH4FsjmUps,144,853091,835894,17197,24.0,pm,17197,2.7,25.9,"10,868 Sheep -> Creeper | Minecraft Factory | Satisfying Loop"
+MC-S2,VOXCRASH,S,SdldIZPsHDY,192,1127570,1121228,6342,32.25,am,4720,3.6,34.2,Nitwit vs Every Job Block | Minecraft Factory | Satisfying Loop
+MC-S2,Blendverse 3D,L,QQjgBBP95Pk,122,1419,,,,,,0.0,0.0,The Most Impossible Physics Simulations Ever Made 4K
+MC-S2,Windie 3D,S,E6QlrGUBk18,276,39267,,,,,,0.2,0.2,Steve Vs Satisfying 3D Fluid simulations
+MC-S2,Craft Lab3D,S,_sjQVyoX5lU,27,46537,10902,35635,24.0,pm,35635,0.1,0.2,Minecraft Steve vs Too Much Lava
+MC-S2,Craft Lab3D,S,N1b9UTc7yiI,124,301638,297951,3687,32.25,am,2744,0.9,1.5,Satisfying Minecraft Sword Factory
+MC-S2,Craft Lab3D,S,fho64YZLnEo,412,4122623,4055413,67210,24.0,pm,67210,15.0,20.3,Minecraft Steve Goes to JAIL
+MC-S2,Craft Lab3D,S,vg67O3xa6-Y,484,6852467,6773912,78555,24.0,pm,78555,25.0,33.8,Satisfying Minecraft Wood Factory
+MC-S2,ArtikAnimates,S,_bIrr3UPcTQ,72,42471,34464,8007,24.0,pm,8007,0.6,2.8,Can Fuzzy [mascot] Squeeze Through Every Christmas Hole?
+MC-S2,Ender,S,VXnyHc2XRPQ,162,49326,,,,,,0.7,2.5,Minecraft Vs Real Acacia Sign
+MC-S2,3D Animation Blender,S,iTFNFPTRzK8,1,1638,,,,,,0.0,0.0,Upgrading Black Hole vs Minecraft Mobs!
+MC-S2,3D Animation Blender,S,iupIa8yEceo,19,12027,,,,,,0.2,0.0,Wood to NETHERITE Giant Tunnel Drill vs 6-Layer Steve Bunker!
+MC-S2,3D Animation Blender,S,-pt7bkGIIII,49,303570,200471,103099,24.0,pm,103099,9.5,0.6,Upgrading Earth vs Minecraft Mobs!
+MC-S2,3D Animation Blender,S,WWhgqRhaF5I,67,140493,127516,12977,24.0,pm,12977,4.4,0.3,How Many Mercurys Destroy Giant Steve?
+MC-S2,3D Animation Blender,S,ckAX9DWJ1Ws,91,115972,111003,4969,32.25,am,3698,3.6,0.2,How Many Venuses Destroy Giant Steve?
+MC-S2,Voxelizer,S,5HMuwUB-8ho,0,977,,,,,,0.0,1.0,1 to 10000 Diamonds VS Giant Steve!
+MC-S2,Voxelizer,S,6tbb0_A-Gow,26,1154159,12460,1141699,24.0,pm,1141699,7.9,1238.4,1 to 1000 Planets VS Minecraft Steve!
+MC-S2,Voxelizer,S,46R_s4EJILQ,70,363227,340976,22251,24.0,pm,22251,2.5,389.7,How many Mob Heads will destroy Giant Steve?
+MC-S2,Voxelizer,S,gneAA7klZpQ,88,145426,141476,3950,32.25,am,2940,0.6,156.0,Which Earth will Destroy all Minecraft Mobs?
+MC-S2,Voxelizer,S,k-8cgrESUOo,140,2460478,2322329,138149,24.0,pm,138149,16.9,2640.0,1 to 1000 Earths VS Giant Steve
+MC-S2,Voxelizer,S,F7WN7RcWP-I,207,1038966,1032025,6941,24.0,pm,6941,7.1,1114.8,1 to 10000 Hearts VS Giant Steve
+MC-S2,CuBerry Gaming,S,EBawAbeYdlw,15,57700,,,,,,0.2,2.1,How Many Earths Will Destroy Giant Steve?!
+MC-S2,CuBerry Gaming,S,_pdolh_2Kxk,45,159193,131018,28175,24.0,pm,28175,0.6,5.7,Which Planet Will Destroy All Minecraft Mobs?
+MC-S2,CuBerry Gaming,S,P9-cfimWfO8,73,434186,275917,158269,24.0,pm,158269,2.2,15.7,Tiny to Colossal Blaze VS Earths
+MC-S2,CuBerry Gaming,S,_JvpZ5sraTs,90,380800,375970,4830,24.0,pm,4830,1.9,13.7,How Many Pickaxes Will Destroy Giant Steve?
+MC-S2,CuBerry Gaming,S,gST3YuB0jfk,184,1061120,1052908,8212,32.25,am,6111,5.3,38.3,Which Earth Will Destroy All Zombies?
+MC-S2,TeardownTown,S,qIoRF-JmvR0,15,218720,,,,,,1.1,2.9,1 to 10000 End Rods VS Minecraft Mobs!
+MC-S2,TeardownTown,S,-AT3_yUJa38,39,148177,57317,90860,24.0,pm,90860,0.7,1.9,1 to 10000 Mini Zombies VS Steve
+MC-S2,TeardownTown,S,qXUkY4xTcOA,72,39745,37275,2470,24.0,pm,2470,0.2,0.5,Small to Giant Slime VS Mobs
+MC-S2,TeardownTown,S,BccuU6pQzAA,139,371091,362971,8120,32.25,am,6043,1.9,4.9,Tiny to Colossal Zombies VS Shields
+MC-S2,TeardownTown,S,d2vDDyCCAqE,311,3237657,3235070,2587,32.25,am,1925,16.9,42.5,Tiny to Colossal Creeper VS Planets!
+MC-S2,Robinson Animations,S,cXf735THt6s,13,84771,,,,,,2.6,839.3,Can Steve Survive a Monster Truck Tire - Small to Giant
+MC-S2,Robinson Animations,S,pEi4Y7kUuy0,23,32425,,,,,,1.0,321.0,Steve vs GIANT Drill
+MC-S1,Mochi & Pals,S,8KAj_Lvyjc8,14,452909,,,,,,4.1,49.8,Who builds the best snowman?
+MC-S1,Mochi & Pals,S,Rhtdbg_EzvQ,38,1131502,475473,656029,24.0,pm,656029,10.3,124.3,Which underground house survives?
+MC-S1,Mochi & Pals,S,pYWS1ru-PJE,49,8636,5182,3454,24.0,pm,3454,0.0,0.9,Never hit a Minecraft slime
+MC-S1,Mochi & Pals,S,ZMwS56fykoY,73,267376,249038,18338,32.25,am,13647,2.4,29.4,Who builds the best house?
+MC-S1,Mochi & Pals,S,POmtT4K-6Cs,97,97460,91449,6011,32.25,am,4473,0.5,10.7,Who can build the highest tower?
+MC-S1,Mochi & Pals,S,IKF0VDh_apc,108,311403,298800,12603,24.0,pm,12603,2.8,34.2,Glass House vs Nether Fortress
+MC-S1,HamsterWorker - Minecraft,S,ZiRR2nDu7k8,42,48075,28808,19267,24.0,pm,19267,0.2,0.5,DR DOOM BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,NJLqpVm8jVY,93,68954,62616,6338,32.25,am,4717,0.3,0.7,FRIES BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,2YVNWysM2vM,135,47380,,,,,,0.2,0.5,SHREK BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,9KG0Qva18_0,281,2075564,1977791,97773,24.0,pm,97773,9.0,20.2,BURGER BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,Mega Cascade,S,6mBNzyWmTE0,7,12763,,,,,,0.4,2.0,"Does a Wolf, a Llama or a Fox Walk on Powder Snow?"
+MC-S1,Mega Cascade,S,5GBpdZSQKuA,19,25444,,,,,,0.7,4.0,"Can You Leash It? Hoglin, Warden or Wandering Trader"
+MC-S1,Mega Cascade,S,2npvmXkesSY,31,74298,22188,52110,24.0,pm,52110,2.1,11.7,"Who Is Down First, Giant Alex or Her Own Water Bucket?"
+MC-S1,Mega Cascade,S,ZTiD7gnC8KM,43,31263,17011,14252,24.0,pm,14252,0.9,4.9,"Only One Giant Strider Stays Up. Is It 1, 2 or 3?"
+MC-S1,Mega Cascade,S,I7SQ9lpzupw,91,86658,84999,1659,32.25,am,1235,2.4,13.7,Floor Test: Which of These Catches a Falling Giant Creeper?
+MC-S1,Mega Cascade,S,LH4l7ox55KU,163,163348,162556,792,32.25,am,589,4.6,25.8,"Who Wins a Race to the Ground, an Enderman or Its Melon?"
+MC-S1,Yam Technology,S,cLceVSG38A8,5,66871,,,,,,1.5,0.5,Only One Steve Makes It Into The Box!
+MC-S1,Yam Technology,S,M9fndms-PmI,19,105052,,,,,,2.4,0.8,3 Steves vs 1 Tiny Box: Who Fits?
+MC-S1,Yam Technology,S,BiUC8UHkbfQ,29,43920,37102,6818,24.0,pm,6818,1.0,0.3,Can 3 Steves Hide From a Creeper?
+MC-S1,Yam Technology,S,n-o0VUGL4rs,43,1126309,377902,748407,24.0,pm,748407,25.7,8.6,Pushed Off The Blocks - Who Hits The Box?
+MC-S1,Yam Technology,S,oSTwG9hdBTY,53,43868,43257,611,24.0,pm,611,1.0,0.3,Who Fits In The Box?
+MC-S1,Yam Technology,S,apsWwGEVQuc,188,382795,371846,10949,32.25,am,8148,8.7,2.9,Which Steve Fits In The Yellow Box?
+MC-L1,BlakeCraft,L,IjD0KpS1sm8,168,20833,18528,2305,32.25,am,1715,0.7,4.0,I Survived 100 Days on a Train in a Zombie Apocalypse in Minecraft Hardcore
+MC-L1,KnightMC,L,F769BcC40q4,160,22874,21949,925,32.25,am,688,0.9,4.9,I Survived 100 Days In a GIANT CRATER In Hardcore Minecraft
+MC-L1,KnightMC,L,68M_oR_rP7Y,328,147007,142356,4651,32.25,am,3461,5.8,31.5,Surviving 100 Days On a WATERFALL In Hardcore Minecraft
+MC-L1,Kit vs The End,L,39fXmNtP7JE,45,4806,3420,1386,24.0,pm,1386,0.1,0.3,Zombie Outbreak: Our Bunker Is Running Out Of Air. The Fix Is On A Hill
+MC-L1,Marrow,L,heQHcQTwWdY,321,1703,,,,,,0.4,0.4,I Turned My Family's Pharmacy Into a Shelter to Survive a Zombie Apocalypse
+MC-L1,Zombie Days Diaries,L,DioVKGp7QOs,139,5975,,,,,,0.1,1.7,The Night the Dead Learned to Climb (Tiny House Part 5)
+MC-L1,Tomatikk,L,2rno8ldaUAY,11,27273,,,,,,0.1,0.3,WE GOT TRAPPED IN A HORROR FOREST IN MINECRAFT... AND THIS IS WHAT HAPPENED
+MC-L1,Tomatikk,L,FPwJJ3wSxVk,299,683425,651393,32032,24.0,pm,32032,2.2,7.4,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN IN MINECRAFT
+MC-L1,Nobody Gets In,S,0hrOHNvMjuE,42,108996,47272,61724,24.0,pm,61724,3.0,1.6,He's Hiding From Zombies in Face Paint. Then It Rains.
+MC-L1,Nobody Gets In,L,npoztx4qw-g,69,4528,3812,716,24.0,pm,716,0.2,0.1,"If You Stop Walking, They Smell You: Zombie Furniture Store"
+MC-L1,Beanie Survives,L,RAfxCmn5EZ4,91,30265,26076,4189,32.25,am,3117,0.4,0.3,Zombie Outbreak: He Walked Out on Ice Too Thin to Hold Him | S2E7
+MC-L1,LockDownLife,L,pdvJPGHWcIs,71,68680,59934,8746,24.0,pm,8746,0.1,0.0,I Made 10 YouTubers 1 Pixel Tall!
+MC-L1,aCookieGod,L,qgj-CgDu1Pk,264,878685,861683,17002,24.0,pm,17002,0.8,0.1,"Minecraft, But Every Swing Hits EVERYTHING"
+MC-L1,aCookieGod,L,Q2yOBzD7QqY,329,1059638,1019554,40084,24.0,pm,40084,1.2,0.1,"I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L1,aCookieGod,L,c5Ij6Dl5n84,408,1854706,1821177,33529,24.0,pm,33529,2.1,0.2,I Survived 100 Days in EXPANDING BIOMES in Minecraft Hardcore
+MC-L1,disruptive builds,L,oB3TbIkL3tg,48,119965,56145,63820,32.25,srch,47494,0.4,,I Survived 100 Days in a PRIMITIVE WORLD in Minecraft Hardcore
+MC-L1,disruptive builds,L,huGp5jglXCk,217,164490,,,,,,0.5,,Building a MASSIVE BOAT in Minecraft's HARDEST Ocean Only Mod
+MC-L1,unsorted guy,L,9dHOt0YicFo,113,189783,163337,26446,32.25,srch,19681,0.7,,Surviving Alaska Wilderness in ULTRA REALISTIC Hardcore Minecraft
