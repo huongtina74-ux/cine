@@ -1,0 +1,84 @@
+# OBSERVED 2026-12-17 ~11:48-11:50 UTC (18:48 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) for 62/62 watchlist channels via built-in browser same-origin fetch (ONE loop, guarded). API path unavailable (Blender MCP localhost:9876 refused), Algrow not tried. x_median = views / median of OTHER same-format uploads in the feed. views_prev = 2026-12-16 RSS (~11:50 UTC) => delta is true 24 h. Curated key rows (age<=15 d movers + yesterday key videos); full per-channel medians in channel_summary.csv. Page loads today: 1 + 62 RSS + 10 search + 5 About = 78.
+lane,channel,fmt,video_id,age_h,views_1217,views_1216,delta_24h,x_median,title
+X-S1,Zack D. Films,S,xZ2PG7PIi-U,22,2337208,,,0.9,Could You Create An Infinite Pee Stream?
+X-S1,Zack D. Films,S,4TXBRQ-3oZw,13,1620092,,,0.6,How Seal Guts Became Waterproof Parkas
+X-S1,Zack D. Films,S,MCgVP8OKo5c,41,5436918,3201740,2235178,2.3,How The Hollow Mask Illusion Works
+X-S1,Zack D. Films,S,IrsHFsVhL8o,87,6627482,6244479,383003,2.8,How Experience Keeps You One Step Ahead
+X-S1,Mildly Elsewhere,S,mL1Fgdc1EQs,38,1776146,716692,1059454,26.4,They Changed Drivers on the Ocean Floor
+X-S1,Mildly Elsewhere,S,nBPMLE3NC_o,45,410894,206871,204023,6.1,How a Whirlpool Powers This Cabin
+X-S1,Mildly Elsewhere,S,AvnBKfzvmnY,47,269386,138233,131153,4.0,Why This Train Splits in Half
+X-S1,Mildly Elsewhere,S,q6_si7FrBwk,57,233526,204046,29480,3.5,Why She Padlocked Her Pond in a Heat Wave
+X-S1,Mildly Elsewhere,S,52hjnKufBbk,62,680857,633904,46953,10.1,He Moved His Kids Into the Cow Barn During an Ice Storm
+X-S1,Mildly Elsewhere,S,CgNt6OdArsU,19,118962,,,1.8,I Bet You Can't Steal My Car
+X-S1,Mildly Elsewhere,S,wvmpcPUIvJ0,21,107339,,,1.6,Why He Sawed His House in Half
+X-S1,Mildly Elsewhere,S,k9JnV729GcQ,13,33423,,,0.4,He Blew Snow Through Her Front Window
+X-S1,Exploded Works,L,OkzLRwFWHAQ,47,336494,99001,237493,1.8,How AI Actually Works (3D Animation)
+X-S1,Exploded Works,L,Lv8aTcYV_MI,383,840985,813503,27482,4.6,How WiFi Actually Works (3D Animation)
+X-S1,Exploded Works,L,u6iVcu-BDBE,311,780595,748603,31992,4.2,How Fuel Is Actually Made From Crude Oil (3D Animation)
+X-S1,Exploded Works,L,tt9U3MjpTm0,215,216851,202224,14627,1.2,How Phone Signal Actually Works (3D Animation)
+X-S1,TALEYE,L,er35Sd7d_dw,12,1658,,,7.5,Florida Learjet 60 Crash - NTSB Preliminary Report
+X-S1,Rewynd3D,L,WaME46N-i3c,22,1660,,,0.2,How Air Transat 236 Lost All Its Fuel Mid-Air
+X-S1,Keelprint,S,3nJVTTXFOkM,21,2457,,,1.8,Those orange balls on power lines are NOT weights
+MC-L2,Swayle,L,Ng6qoVYVtKQ,39,556624,262853,293771,0.8,I Can't Believe This Horror Mod Actually Exists...
+MC-L2,Swayle,L,nABINB9lMc0,207,1122480,1069455,53025,1.9,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+MC-L2,Swayle,L,-z5iuKqj6lI,116,446225,415627,30598,0.7,King Ghidorah in Minecraft is TERRIFYING..
+MC-L2,Covey,L,25TzBSO4-88,281,1001202,950906,50296,5.2,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+MC-L2,Covey,L,3V-b1l6Oeug,41,85448,40496,44952,0.2,Something Wants You to BABYSIT...
+MC-L2,Covey,S,4AgP719pNXs,19,153421,,,1.4,Full video (Short teaser)
+MC-L2,Daniel Krafft,L,vzx4Jr1_qpo,96,492778,435558,57220,0.5,I Designed Custom Minecraft Bosses... [FULL MOVIE]
+MC-L2,Dooy,L,ZtCYwMsikVo,112,96221,80274,15947,4.8,"Horror Minecraft, But Drops Are OP Guns!"
+MC-L2,Nefloq,L,jxxuPphrN5Y,164,172768,160960,11808,2.4,This Minecraft Mod Gave Me Arachnophobia...
+MC-L2,Syllo,L,8mmNITT3azk,84,63778,58965,4813,0.3,Something Wants Me Out of The Desert...
+MC-L2,Jemario,L,N_znL54ofuY,22,48520,,,0.5,no way they made this a horror mod bro
+MC-L2,Jemario,L,UpZid-UkKCU,166,180404,161328,19076,1.8,I Combined EVERY Slop Horror Mod
+MC-L2,Jemario,L,3ELdjFw-ySs,119,141786,126157,15629,1.4,get this guy OFF the screen bro
+MC-L2,Novorions,L,2Z_JS8ymadU,80,33734,30044,3690,1.7,Surviving The Parallel Stalker 7.6.6 Was a MISTAKE...
+MC-L2,eskrr,L,s1ZbfVdcCUM,43,457,222,235,0.1,I played the bloodbatin mod and failed completely
+MC-S1,Mochi & Pals,S,Rhtdbg_EzvQ,62,1147782,1131502,16280,10.4,Which underground house survives?
+MC-S1,Mochi & Pals,S,8KAj_Lvyjc8,38,538955,452909,86046,4.9,Who builds the best snowman?
+MC-S1,Mochi & Pals,S,jGc6kur1pKo,14,98616,,,0.5,Who can survive the night?
+MC-S1,Yam Technology,S,n-o0VUGL4rs,67,1491524,1126309,365215,34.3,Pushed Off The Blocks - Who Hits The Box?
+MC-S1,Yam Technology,S,cLceVSG38A8,29,225631,66871,158760,5.2,Only One Steve Makes It Into The Box!
+MC-S1,Yam Technology,S,M9fndms-PmI,43,123079,105052,18027,2.8,3 Steves vs 1 Tiny Box: Who Fits?
+MC-S1,Yam Technology,S,_TADQIFszCA,23,54800,,,1.3,3 Steves on The Edge: Who Falls Into Water?
+MC-S1,Yam Technology,S,FSFiOBdVLx4,5,42608,,,1.0,"3 Steves, 1 Water Target - Who Misses?"
+MC-S1,Mega Cascade,S,2npvmXkesSY,55,74851,74298,553,2.1,"Who Is Down First, Giant Alex or Her Own Water Bucket?"
+MC-S1,Mega Cascade,S,hLyn8mXjcfA,7,2220,,,0.1,A Lava Pool Under Every Mob. Which One Is Fireproof?
+MC-S1,HamsterWorker - Minecraft,S,9KG0Qva18_0,305,2135899,2075564,60335,11.3,BURGER BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,xP2jCyIl2oI,16,52508,,,0.2,KFC BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S2,Gargamel Land,S,O9M4aRcYD68,33,1558633,259836,1298797,19.9,Steve Failed His Test... But Mom's Reaction Changed His Whole Life
+MC-S2,Gargamel Land,S,g6sSHXFLKU8,26,759109,24740,734369,9.7,Steve Drained His Mom's Battery... Until She Shut Down
+MC-S2,Gargamel Land,S,TrLpHnCyuM4,16,313654,,,4.0,Steve's Real Mom vs His Robot Mom... One of Them Never Lets Go
+MC-S2,Gargamel Land,S,-TQyKkIvlpA,57,398895,349600,49295,5.1,Steve's Christmas With Mom vs With Grandma... Who Wins?
+MC-S2,Voxelizer,S,6tbb0_A-Gow,50,1172200,1154159,18041,7.6,1 to 1000 Planets VS Minecraft Steve!
+MC-S2,Voxelizer,S,k-8cgrESUOo,164,2599941,2460478,139463,16.9,1 to 1000 Earths VS Giant Steve
+MC-S2,Voxelizer,S,5HMuwUB-8ho,24,159435,977,158458,0.8,1 to 10000 Diamonds VS Giant Steve!
+MC-S2,Voxelizer,S,qND-qAtcKmY,2,20390,,,0.1,How many Mini Steves will destroy Giant Zombie?
+MC-S2,CuBerry Gaming,S,P9-cfimWfO8,97,524631,434186,90445,3.0,Tiny to Colossal Blaze VS Earths
+MC-S2,CuBerry Gaming,S,FuV1SQaEp-M,21,139185,,,0.7,Which Meme Planet Will Destroy All Zombies?
+MC-S2,CuBerry Gaming,S,EBawAbeYdlw,39,92826,57700,35126,0.5,How Many Earths Will Destroy Giant Steve?!
+MC-S2,3D Animation Blender,S,-pt7bkGIIII,73,374622,303570,71052,14.8,Upgrading Earth vs Minecraft Mobs!
+MC-S2,3D Animation Blender,S,2p0ub3pvjCg,20,40315,,,1.6,Building LEGO Steve at Every Viscosity (0% to 100%)
+MC-S2,3D Animation Blender,S,iTFNFPTRzK8,25,27714,1638,26076,0.9,Upgrading Black Hole vs Minecraft Mobs!
+MC-S2,TeardownTown,S,qIoRF-JmvR0,39,333338,218720,114618,1.7,1 to 10000 End Rods VS Minecraft Mobs!
+MC-S2,TeardownTown,S,tEt6ynB0wUA,21,59110,,,0.3,Which Planet Will Destroy all Zombies?
+MC-S2,Robinson Animations,S,cXf735THt6s,37,153539,84771,68768,4.6,Can Steve Survive a Monster Truck Tire - Small to Giant
+MC-S2,Craft Lab3D,S,vg67O3xa6-Y,508,6883446,6852467,30979,25.0,Satisfying Minecraft Wood Factory
+MC-S2,Craft Lab3D,S,fho64YZLnEo,436,4159965,4122623,37342,15.1,Minecraft Steve Goes to JAIL
+MC-S2,Craft Lab3D,S,_sjQVyoX5lU,51,47313,46537,776,0.1,Minecraft Steve vs Too Much Lava
+MC-S2,VOXCRASH,S,RCRTCstfwh4,24,10957,,,0.0,Wrong Heads at MAX Speed | Minecraft Factory | Satisfying Loop
+MC-S2,VOXCRASH,S,OlH4FsjmUps,168,870482,853091,17391,3.2,"10,868 Sheep -> Creeper | Minecraft Factory"
+MC-S2,VOXCRASH,S,SdldIZPsHDY,216,1129768,1127570,2198,4.2,Nitwit vs Every Job Block | Minecraft Factory
+MC-S2,ArtikAnimates,S,o-xXclkLb_U,24,2725,,,0.0,Fuzzy Verity vs Christmas Holes Soft Body Simulation
+MC-L1,Tomatikk,L,FPwJJ3wSxVk,323,711900,683425,28475,2.3,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN
+MC-L1,Tomatikk,L,2rno8ldaUAY,35,60497,27273,33224,0.2,WE GOT TRAPPED IN A HORROR FOREST IN MINECRAFT... / 100 DAYS
+MC-L1,disruptive builds,L,oB3TbIkL3tg,72,140791,119965,20826,0.4,I Survived 100 Days in a PRIMITIVE WORLD in Minecraft Hardcore
+MC-L1,unsorted guy,L,9dHOt0YicFo,137,203775,189783,13992,0.7,Surviving Alaska Wilderness in ULTRA REALISTIC Hardcore Minecraft
+MC-L1,KnightMC,L,68M_oR_rP7Y,352,150248,147007,3241,6.2,Surviving 100 Days On a WATERFALL In Hardcore Minecraft
+MC-L1,KnightMC,L,rc3V4TJlsKM,16,8133,,,0.3,I Survived 100 Days In a CAVE ONLY World In Hardcore Minecraft
+MC-L1,KnightMC,L,F769BcC40q4,184,23418,22874,544,0.9,I Survived 100 Days In a GIANT CRATER In Hardcore Minecraft
+MC-L1,aCookieGod,L,Q2yOBzD7QqY,353,1095878,1059638,36240,1.2,"I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L1,BlakeCraft,L,IjD0KpS1sm8,192,22125,20833,1292,0.8,I Survived 100 Days on a Train in a Zombie Apocalypse
+MC-L1,Nobody Gets In,S,0hrOHNvMjuE,66,130813,108996,21817,2.8,He's Hiding From Zombies in Face Paint. Then It Rains.
+MC-L1,Beanie Survives,L,RAfxCmn5EZ4,115,32732,30265,2467,0.4,Zombie Outbreak: He Walked Out on Ice Too Thin to Hold Him | S2E7
+MC-L1,LockDownLife,L,pdvJPGHWcIs,95,74525,68680,5845,0.1,I Made 10 YouTubers 1 Pixel Tall!
