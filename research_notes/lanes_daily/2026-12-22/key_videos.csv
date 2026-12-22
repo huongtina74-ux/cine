@@ -1,0 +1,168 @@
+# OBSERVED 2026-12-22 ~05:13-05:15 UTC (12:13 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) via built-in browser same-origin fetch (one guarded loop + one retry of empty feeds). 50/62 watchlist channels returned data; 12 kept returning HTTP 503 (marked NA). API path unavailable (Blender MCP localhost:9876 refused), Algrow not tried, no search/About pages (page budget spent: 1 + 62 + 23 retries = 86 loads, over the <=80 cap by 6 because of the 503 retry). | x_median = views / median of OTHER same-format uploads in the feed; x_subs uses watchlist subs (latest OBSERVED, may be stale). views_1217 = 2026-12-17 RSS (~11:50 UTC) => delta covers ~113 h (4.7 d), NOT 24 h. Rows: age<=15 d with >=40K views or >=2x median, plus 2026-12-17 key videos still in the feed.
+lane,channel,fmt,video_id,age_h,views_1222,views_1217,delta_113h,x_median,x_subs,title
+MC-L1,Forge Labs,L,vjpC417t0Xo,62,1603276,,,0.5,0.3,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,aCookieGod,L,Q2yOBzD7QqY,466,1213128,1095878,117250,1.3,0.1,"I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]"
+MC-L1,Tomatikk,L,FPwJJ3wSxVk,437,838101,711900,126201,2.7,9.0,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN IN MINECRAFT
+MC-L1,aCookieGod,L,hLofeuhaO2s,89,488100,,,0.4,0.1,Minecraft But Health = Mob Size
+MC-L1,aCookieGod,S,4CZKAyfRJ_s,253,359716,,,1.6,0.0,grass vs mycelium
+MC-L1,aCookieGod,S,j1Kv1ZZn8zQ,246,310466,,,1.4,0.0,i added ragdolling to minecraft
+MC-L1,aCookieGod,S,tBSH97ADbLc,205,279414,,,1.2,0.0,stole his kidneys lol
+MC-L1,unsorted guy,L,9dHOt0YicFo,251,247510,203775,43735,0.9,,Surviving Alaska Wilderness in ULTRA REALISTIC Hardcore Minecraft
+MC-L1,disruptive builds,L,oB3TbIkL3tg,185,240802,140791,100011,0.7,,I Survived 100 Days in a PRIMITIVE WORLD in Minecraft Hardcore
+MC-L1,Nobody Gets In,S,0hrOHNvMjuE,179,234066,130813,103253,6.7,3.4,He's Hiding From Zombies in Face Paint. Then It Rains.
+MC-L1,disruptive builds,L,huGp5jglXCk,354,181228,,,0.6,,Building a MASSIVE BOAT in Minecraft's HARDEST Ocean Only Mod
+MC-L1,KnightMC,L,68M_oR_rP7Y,465,173815,150248,23567,6.7,37.2,Surviving 100 Days On a WATERFALL In Hardcore Minecraft
+MC-L1,McDoubleAA,L,Hy4FJlMQFbY,83,132874,,,0.3,1.6,I Collected EVERY Item in Minecraft Hardcore
+MC-L1,Tomatikk,L,2rno8ldaUAY,148,105763,60497,45266,0.3,1.1,I Survived 100 Days in a Cursed Forest... (Minecraft Hardcore)
+MC-L1,Nobody Gets In,S,OmZJOaFzvTQ,134,99359,,,2.8,1.4,Zombies Chase Flashlights Like Cats Chase Lasers
+MC-L1,LockDownLife,L,pdvJPGHWcIs,208,94418,74525,19893,0.1,0.0,I Made 10 YouTubers 1 Pixel Tall!
+MC-L1,aCookieGod,S,DqnRIoH5JmM,85,66829,,,0.2,0.0,how to eat the right way in minecraft
+MC-L1,disruptive builds,L,SANhjWzFcGY,17,64385,,,0.2,,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,aCookieGod,S,0F8FXQdjXSs,37,46624,,,0.2,0.0,i lose hearts every second in minecraft
+MC-L1,Beanie Survives,L,RAfxCmn5EZ4,228,42274,32732,9542,0.5,0.4,Zombie Outbreak: He Walked Out on Ice Too Thin to Hold Him | S2E7
+MC-L1,KnightMC,L,F769BcC40q4,297,27372,23418,3954,1.1,5.9,I Survived 100 Days In a GIANT CRATER In Hardcore Minecraft
+MC-L1,KnightMC,L,rc3V4TJlsKM,129,22816,8133,14683,0.8,4.9,I Survived 100 Days In a CAVE ONLY World In Hardcore Minecraft
+MC-L2,Swayle,L,nABINB9lMc0,320,1341873,1122480,219393,2.2,1.0,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+MC-L2,Covey,L,25TzBSO4-88,394,1156864,1001202,155662,4.7,17.9,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+MC-L2,Swayle,L,Ng6qoVYVtKQ,152,1040176,556624,483552,1.7,0.7,I Can't Believe This Horror Mod Actually Exists...
+MC-L2,Daniel Krafft,L,vzx4Jr1_qpo,210,750531,492778,257753,0.7,,I Designed Custom Minecraft Bosses... [FULL MOVIE]
+MC-L2,Covey,S,4AgP719pNXs,133,721198,153421,567777,5.8,11.2,Full video 😅👇
+MC-L2,Swayle,L,-z5iuKqj6lI,229,549613,446225,103388,0.8,0.4,King Ghidorah in Minecraft is TERRIFYING..
+MC-L2,Swayle,L,IrtWLBzXgEA,79,364617,,,0.5,0.3,This Horror Mod Has a TERRIFYING Final Form...
+MC-L2,Nefloq,L,jxxuPphrN5Y,278,238982,172768,66214,3.0,3.8,This Minecraft Mod Gave Me Arachnophobia…
+MC-L2,Jemario,L,UpZid-UkKCU,280,217748,180404,37344,2.3,4.1,I Combined EVERY Slop Horror Mod
+MC-L2,Covey,L,3V-b1l6Oeug,154,194988,85448,109540,0.4,3.0,Something Wants You to BABYSIT...
+MC-L2,Jemario,L,3ELdjFw-ySs,232,161972,141786,20186,1.7,3.1,get this guy OFF the screen bro💔
+MC-L2,Nefloq,L,qKw8EPwc0FU,88,97701,,,1.2,1.5,I Thought the Giant Spiders Were Bad Enough…
+MC-L2,Jemario,L,N_znL54ofuY,135,91594,48520,43074,0.9,1.7,no way they made this a horror mod bro💔
+MC-L2,Jemario,L,VrWf6sLbPcM,40,75959,,,0.7,1.4,this is NOT the mrbeast I remember
+MC-L2,Syllo,L,8mmNITT3azk,197,72912,63778,9134,0.4,0.7,Something Wants Me Out of The Desert...
+MC-L2,Jemario,L,md4aVLVKFJI,89,47166,,,0.5,0.9,horror mod so bad i couldn't even finish it
+MC-L2,Novorions,L,2Z_JS8ymadU,194,44783,33734,11049,2.2,84.8,Surviving The Parallel Stalker 7.6.6 Was a MISTAKE... | Minecraft Bedrock
+MC-L2,eskrr,L,s1ZbfVdcCUM,156,593,457,136,0.1,1.0,I played the bloodbatin mod and failed completely
+MC-S1,HamsterWorker - Minecraft,S,9KG0Qva18_0,418,2402264,2135899,266365,12.2,23.3,BURGER BUILD BATTLE 🍔 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Mochi & Pals,S,Rhtdbg_EzvQ,175,1194918,1147782,47136,8.0,131.3,Which underground house survives?
+MC-S1,Mochi & Pals,S,8KAj_Lvyjc8,151,560300,538955,21345,3.7,61.6,Who builds the best snowman?
+MC-S1,HamsterWorker - Minecraft,S,Xu2HKTPojug,345,377566,,,1.9,3.7,SPONGEBOB BUILD BATTLE 🧽 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Mochi & Pals,S,IKF0VDh_apc,245,354196,,,2.4,38.9,Glass House vs Nether Fortress
+MC-S1,Mochi & Pals,S,vqRZyfmPN-Y,18,330203,,,2.2,36.3,Who can build the best house in 10 seconds?
+MC-S1,Mochi & Pals,S,ZMwS56fykoY,210,294215,,,2.0,32.3,Who builds the best house?
+MC-S1,Mochi & Pals,S,4ZxWESlZQs4,77,261145,,,1.7,28.7,Who can build the best SECRET BASE?
+MC-S1,HamsterWorker - Minecraft,S,xP2jCyIl2oI,130,219561,52508,167053,1.1,2.1,KFC BUILD BATTLE 🍗 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Mochi & Pals,S,jGc6kur1pKo,128,149683,98616,51067,0.6,16.4,Who can survive the night?
+MC-S1,Mochi & Pals,S,POmtT4K-6Cs,234,104903,,,0.4,11.5,Who can build the highest tower?
+MC-S1,HamsterWorker - Minecraft,S,NJLqpVm8jVY,230,93354,,,0.4,0.9,FRIES BUILD BATTLE 🍟 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,S,ZiRR2nDu7k8,179,77986,,,0.4,0.8,DR DOOM BUILD BATTLE 🎭 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,HamsterWorker - Minecraft,S,2YVNWysM2vM,272,52963,,,0.2,0.5,SHREK BUILD BATTLE 🪱 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Mochi & Pals,S,LKHZMMjdPZM,103,46974,,,0.2,5.2,Who can survive the flood?
+MC-S1,Mochi & Pals,S,YLwEIwWNDwQ,55,46654,,,0.2,5.1,Never Open the Last Chest 😳
+MC-S1,Mochi & Pals,S,98c-gf13ddo,40,40381,,,0.2,4.4,Who can pillar up the highest?
+MC-S1,HamsterWorker - Minecraft,S,tf2OAWcyZKI,39,40039,,,0.2,0.4,WOLF BUILD BATTLE 🐺 - Noob vs Pro vs Hacker vs God #shorts #minecraft
+MC-S1,Cube Clash,S,R05Qwtkc_YM,55,24673,,,3.3,0.8,NOOB vs PRO: Who Survives THE FLOOR IS LAVA?! 🌋😱
+MC-S1,Mochi & Pals,L,BgNVfwlXJzM,242,5422,,,2.5,0.6,Saving a Lost Wolf Puppy… Can We Keep Him?  (Minecraft Animation)
+MC-S2,Craft Lab3D,S,vg67O3xa6-Y,621,7452530,6883446,569084,39.8,36.7,Satisfying Minecraft Wood Factory 🪓🪵
+MC-S2,Craft Lab3D,S,fho64YZLnEo,549,4354129,4159965,194164,23.3,21.4,Minecraft Steve Goes to JAIL 🚔🔒
+MC-S2,Voxelizer,S,k-8cgrESUOo,277,3220109,2599941,620168,6.1,3455.1,1 to 1000 Earths VS Giant Steve #minecraft #teardown
+MC-S2,CuBerry Gaming,S,_rPPKmzbV2U,58,3122136,,,15.9,112.7,Tiny to Colossal Technoblade VS Meme Planets #minecraft #teardown
+MC-S2,Gargamel Land,S,44HSKkVYKT8,113,2798603,,,24.8,119.6,Which Mom Is Real? Look for the Antenna Under the Wig
+MC-S2,Gargamel Land,S,DotN5x3f_NE,102,1846245,,,16.3,78.9,One Angry Bedtime and a Mom Made of Stone
+MC-S2,ArtikAnimates,S,3VASzqDizkU,40,1775125,,,24.6,116.0,Can Any Wheel Climb Stairs Without Spilling Verity? 🎡🎄 #shorts
+MC-S2,Gargamel Land,S,GLeZNPshyGA,105,1740883,,,15.4,74.4,The Teddy Bear on the Shelf Has a Blinking Red Eye 🧸
+MC-S2,Voxelizer,S,qND-qAtcKmY,116,1477617,20390,1457227,2.8,1585.4,How many Mini Steves will destroy Giant Zombie? #minecraft #teardown
+MC-S2,Voxelizer,S,6tbb0_A-Gow,163,1267560,1172200,95360,2.4,1360.0,1 to 1000 Planets VS Minecraft Steve! #minecraft #teardown
+MC-S2,CuBerry Gaming,S,FuV1SQaEp-M,134,1209518,139185,1070333,6.1,43.7,Which Meme Planet Will Destroy All Zombies? #minecraft #teardown
+MC-S2,CuBerry Gaming,S,gST3YuB0jfk,321,1080889,,,5.5,39.0,Which Earth Will Destroy All Zombies? #minecraft #teardown
+MC-S2,Voxelizer,S,F7WN7RcWP-I,344,1067375,,,2.0,1145.3,1 to 10000 Hearts VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,S,8PcvTfvNrYw,67,832092,,,1.6,892.8,1 to 5000 Earths VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,S,q2AqfnPdMB0,320,757066,,,1.4,812.3,1 to 10000 Golden Apples VS Giant Steve #minecraft #teardown
+MC-S2,Gargamel Land,S,TrLpHnCyuM4,129,736055,313654,422401,6.5,31.5,Robot Mom Serves Breakfast With a Broccoli Cannon 🤖
+MC-S2,Gargamel Land,S,XBmi3doantA,136,686589,,,6.1,29.3,"Chocolate Mustache on Alex, Chocolate Teeth on Steve"
+MC-S2,Voxelizer,S,tTJMweAKflE,87,617165,,,1.2,662.2,1 to 10000 Throwing Discs VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,S,D933M-WfOGo,20,583676,,,1.1,626.3,Tiny to Colossal Zombie VS Planets #minecraft #teardown
+MC-S2,CuBerry Gaming,S,P9-cfimWfO8,210,556841,524631,32210,2.8,20.1,Tiny to Colossal Blaze VS Earths #minecraft #teardown
+MC-S2,Voxelizer,S,46R_s4EJILQ,208,474620,,,0.8,509.2,How many Mob Heads will destroy Giant Steve? #minecraft #teardown
+MC-S2,ArtikAnimates,S,FXG49CEOoAk,90,432860,,,6.0,28.3,"Verity 0% vs 100% Soft Body Simulation  😱🎄 Glass Ornament, Snowman & Gingerbread Noob!"
+MC-S2,Gargamel Land,S,mim-gtWJ8Po,98,427040,,,3.8,18.2,Grown-Up Steve Climbed Out of the Washing Machine in Mom's Sweater
+MC-S2,CuBerry Gaming,S,_JvpZ5sraTs,228,401624,,,2.0,14.5,How Many Pickaxes Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,TeardownTown,S,qIoRF-JmvR0,152,390080,333338,56742,3.8,5.1,1 to 10000 End Rods VS Minecraft Mobs! #minecraft #teardown
+MC-S2,TeardownTown,S,BccuU6pQzAA,276,387243,,,3.8,5.1,Tiny to Colossal Zombies VS Shields #minecraft #teardown
+MC-S2,CuBerry Gaming,S,dS1uqIMsqM0,297,316860,,,1.6,11.4,Tiny to Colossal Steve VS Mob Heads #minecraft #teardown
+MC-S2,Craft Lab3D,S,N1b9UTc7yiI,261,308514,,,1.6,1.5,Satisfying Minecraft Sword Factory ⚔️🔥
+MC-S2,Craft Lab3D,S,z4vQ9iuOzlQ,93,286534,,,1.5,1.4,Minecraft Steve vs Armor Destroyer Factory💥
+MC-S2,TeardownTown,S,-HRd3j_Fy4Y,106,282147,,,2.8,3.7,Tiny to Colossal Snow Golem VS Planets #minecraft #teardown
+MC-S2,CuBerry Gaming,S,hMNxuw75tYw,85,263436,,,1.3,9.5,How Many Swords Will Destroy Technoblade? #minecraft #teardown
+MC-S2,TeardownTown,S,_NPz9-slLzI,304,234233,,,2.3,3.1,1 to 6000 Baby Creepers VS Giant Steve #minecraft #teardown
+MC-S2,Voxelizer,S,5HMuwUB-8ho,138,222614,159435,63179,0.4,238.9,1 to 10000 Diamonds VS Giant Steve! #minecraft #teardown
+MC-S2,TeardownTown,S,N8cEDIi_pzE,258,204173,,,2.0,2.7,20000 Swords VS Giant Steve #minecraft #teardown
+MC-S2,CuBerry Gaming,S,0UYCON7_y6g,34,202779,,,0.9,7.3,Tiny to Colossal Technoblade VS Dream #minecraft #teardown
+MC-S2,Gargamel Land,S,A9i3nt9A4kM,112,201820,,,1.8,8.6,"Homework Time, With a Gamepad Inside the Math Book"
+MC-S2,TeardownTown,S,VKSBXFtHruk,345,196991,,,1.9,2.6,Small to Giant Sun VS Zombies! #minecraft #teardown
+MC-S2,CuBerry Gaming,S,_pdolh_2Kxk,182,190958,,,0.8,6.9,Which Planet Will Destroy All Minecraft Mobs? #minecraft #teardown
+MC-S2,ArtikAnimates,S,Fok76mnEAvk,63,177533,,,2.5,11.6,When Does Verity Become a Saw? 🔺➡️🪚
+MC-S2,TeardownTown,S,-AT3_yUJa38,177,170921,,,1.7,2.2,1 to 10000 Mini Zombies VS Steve #minecraft #teardown
+MC-S2,CuBerry Gaming,S,0YwpVGQhuCI,278,162311,,,0.7,5.9,How Many Maces Will Destroy Giant Steve? #minecraft #teardown
+MC-S2,Voxelizer,S,gneAA7klZpQ,225,162025,,,0.3,173.8,Which Earth will Destroy all Minecraft Mobs? #minecraft #teardown
+MC-S2,Robinson Animations,S,cXf735THt6s,151,154569,153539,1030,4.4,1530.4,Can Steve Survive a Monster Truck Tire 🛞 Small to Giant #Minecraft #Steve #VoxelDestruct #Satisfying
+MC-S2,Voxelizer,S,6iQfPhgBQhY,39,151051,,,0.3,162.1,1 to 5000 Baby Chickens VS Steve #minecraft #teardown
+MC-S2,Blendverse 3D,S,Y5fYDPd_uWU,309,135916,,,0.6,4.1,Cone x Torus Soft Body Simulation🍩
+MC-S2,Blendverse 3D,S,jLtFUwsPtBE,21,134154,,,0.6,4.1,Building Minecraft Steve at Every Viscosity (0% to 100%) 💧
+MC-S2,CuBerry Gaming,S,EBawAbeYdlw,152,125873,92826,33047,0.5,4.5,How Many Earths Will Destroy Giant Steve?! #minecraft #teardown
+MC-S2,3D Animation Blender,S,2p0ub3pvjCg,133,122876,40315,82561,4.7,0.2,Building LEGO Steve at Every Viscosity (0% to 100%) 😱 #minecraft #lego #physics
+MC-S2,CuBerry Gaming,S,FkUGx5uyVEU,253,120895,,,0.5,4.4,Tiny to Colossal Zombie VS Minecraft Mobs #minecraft #teardown
+MC-S2,Gargamel Land,S,hc1PvCfhgQU,43,117049,,,0.8,5.0,Steve Tried to Catch Santa With a Net 🎅
+MC-S2,Gargamel Land,S,hQcVRzKnMAk,64,108839,,,0.7,4.7,"Burnt Gingerbread Men, Twenty Years Apart 🍪"
+MC-S2,Voxelizer,S,WFCZKwDUBn8,297,105225,,,0.2,112.9,1 to 5000 Emeralds VS Giant Villager #minecraft #teardown
+MC-S2,TeardownTown,S,07vRGjUmZPQ,86,103658,,,0.8,1.4,Which Arrows Will Destroy all Earths? #minecraft #teardown
+MC-S2,CuBerry Gaming,S,KTPf-dX4af8,115,101000,,,0.4,3.6,How Many Throwing Discs Will Destroy Giant Zombie? #minecraft #teardown
+MC-S2,TeardownTown,S,f95MkeNlMRY,57,100691,,,0.7,1.3,Upgrading Steve's Armor VS Tower #minecraft #teardown
+MC-S2,TeardownTown,S,bcSG1aGskls,328,99592,,,0.7,1.3,Which Creeper Will Eat all Earths? #minecraft #teardown
+MC-S2,Gargamel Land,S,m9x7PoPFMUg,132,99150,,,0.6,4.2,Dad Never Plays With Steve. Then the Toy Shelf Starts to Lean
+MC-S2,Gargamel Land,S,a5Za6OjN9Lk,60,98005,,,0.6,4.2,"Ten-Second Room Cleaning, With Everything Behind the Closet Door"
+MC-S2,3D Animation Blender,S,zc08qqGrSt8,42,91091,,,3.5,0.2,Tiny to Colossal Steve vs 7 Pac-Mans! (Cookie to Royal King) — Teardown Physics 4K
+MC-S2,Gargamel Land,S,QOB3jSaeg5g,111,82550,,,0.5,3.5,Steve Won the Dance Contest. Alex's Remote Has a Chicken Setting
+MC-S2,TeardownTown,S,tEt6ynB0wUA,135,74514,59110,15404,0.5,1.0,Which Planet Will Destroy all Zombies? #minecraft #teardown
+MC-S2,3D Animation Blender,S,3DwhZCZs_mM,56,63504,,,2.5,0.1,Pac-Man Went From Tiny to Colossal vs 7 Minecraft Mobs! — Teardown Physics 4K
+MC-S2,CuBerry Gaming,S,5hdF0gJlB40,9,60840,,,0.3,2.2,Which Meme Planet Will Destroy All Minecraft Mobs? #minecraft #teardown
+MC-S2,Gargamel Land,S,WZgaFn5IzGM,54,59378,,,0.4,2.5,Mom Couldn't Do Christmas This Year… What Steve Did Next 🎄
+MC-S2,ArtikAnimates,S,_bIrr3UPcTQ,210,52886,,,0.7,3.5,Can Fuzzy Verity Squeeze Through Every Christmas Hole? 🎄 (Wait for the Tree!) #shorts
+MC-S2,CuBerry Gaming,S,JXzfMs1wFvE,347,51980,,,0.2,1.9,Which Sulfur Cube Will Destroy All Planets? #minecraft #teardown
+MC-S2,Craft Lab3D,S,_sjQVyoX5lU,164,50696,47313,3383,0.2,0.2,Minecraft Steve vs Too Much Lava 🌋
+MC-S2,Ender,S,VXnyHc2XRPQ,299,49423,,,0.7,2.5,Minecraft Vs Real Acacia Sign 🪧🪧#blender3d #3dart #3danimation #minecraft
+MC-S2,TeardownTown,S,qXUkY4xTcOA,209,46357,,,0.3,0.6,Small to Giant Slime VS Mobs #minecraft #teardown
+MC-S2,Gargamel Land,S,yXgB9U3yh_U,62,45218,,,0.3,1.9,Steve Fast-Forwarded Mom Through Homework Time
+MC-S2,3D Animation Blender,S,iTFNFPTRzK8,138,33668,27714,5954,1.3,0.1,Upgrading Black Hole vs Minecraft Mobs! 🕳️💥 #minecraft #shorts
+MC-S2,ArtikAnimates,S,o-xXclkLb_U,137,11946,2725,9221,0.2,0.8,Fuzzy Verity vs Christmas Holes Soft Body Simulation 😱🎄 But She Turns Into Her Friends!
+X-S1,Zack D. Films,S,5KrWsnpZfvo,40,5822288,,,2.2,0.2,The White Death Of The Winter War 😮
+X-S1,Zack D. Films,S,mCQOfy300tw,33,4753257,,,1.8,0.2,What Happens When You Push A Long Pencil? 🤯
+X-S1,Zack D. Films,S,n_1yhYnd8bE,62,3578316,,,1.3,0.1,The Dead Readers Society 🧟 (fiction)
+X-S1,Zack D. Films,S,ZjOqDgnsyI4,57,3556463,,,1.3,0.1,How Tarantula Hairs Can Blind You 😵
+X-S1,Zack D. Films,S,-SG9FVQ9vYg,38,3414475,,,1.3,0.1,How Ants Build Nests With Baby Silk 😮
+X-S1,Zack D. Films,S,p9B7NlQM_Rs,59,2977921,,,1.1,0.1,Stranded Man Builds His Own Motorcycle 😮
+X-S1,Zack D. Films,S,aMG9oMNiRXg,32,2923671,,,1.1,0.1,The Swordfish That Attacked A Submarine 😨
+X-S1,Zack D. Films,S,UFv5EzQ3wro,64,2820002,,,1.0,0.1,What If You Had A Star-Nosed Mole’s Nose? 🤨
+X-S1,Zack D. Films,S,ku7gilLtrM8,11,2519316,,,0.9,0.1,Why Santa Stopped Eating Cookies 🤔
+X-S1,Zack D. Films,S,ZH_HnraQwbs,35,1811062,,,0.6,0.1,Smugglers Hid Gold Under Luggage Carts 😏
+X-S1,Zack D. Films,S,aqI-PuWGJi0,16,1318501,,,0.5,0.0,Why The Empire State Building Has A Mast 🤔
+X-S1,Zack D. Films,S,Wan3zZ2efH0,14,1251245,,,0.4,0.0,The Wrong Wallet 😨 (fiction)
+X-S1,Zack D. Films,S,TPELSqoda_U,55,1235987,,,0.4,0.0,Soccer Player’s Final Goal Celebration 😨
+X-S1,Exploded Works,L,OkzLRwFWHAQ,160,1147729,336494,811235,5.8,37.1,How AI Actually Works (3D Animation)
+X-S1,Zack D. Films,S,ubVMxzXaCcY,9,1090051,,,0.4,0.0,They Claimed They Cut Off Everest’s Peak 🤨
+X-S1,Exploded Works,L,Lv8aTcYV_MI,496,955199,840985,114214,4.8,30.9,How WiFi Actually Works (3D Animation)
+X-S1,Exploded Works,L,u6iVcu-BDBE,424,900373,780595,119778,4.6,29.1,How Fuel Is Actually Made From Crude Oil (3D Animation)
+X-S1,Mildly Elsewhere,S,sDJ_EYiRIP8,12,631795,,,16.8,5.1,She Rode a Spitfire's Tail Without the Pilot Knowing
+X-S1,Mildly Elsewhere,S,eNH7LKsuieA,69,483183,,,12.9,3.9,He Pinned a Stranger Down in Front of a Train
+X-S1,Zack D. Films,S,nPMfBDL6FN8,7,444685,,,0.2,0.0,The Lioness Who Adopted Six Antelopes 😮
+X-S1,Mildly Elsewhere,S,KZ6_wvHRTV4,31,264994,,,7.1,2.1,Can You Stop a Sinkhole by Digging a Hole?
+X-S1,Exploded Works,L,tt9U3MjpTm0,328,261908,216851,45057,1.3,8.5,How Phone Signal Actually Works (3D Animation)
+X-S1,Mildly Elsewhere,S,duPBB-Ppa-o,62,146356,,,3.9,1.2,His Plane Took Off Without Him
+X-S1,Mildly Elsewhere,S,nJYokDQhNHQ,57,133065,,,3.5,1.1,He Jumped Off a Train Bridge With a Boy in His Arms
+X-S1,Exploded Works,L,fOt5WOMLX-I,256,103901,,,0.4,3.4,Where Your Trash Actually Goes (3D Animation)
+X-S1,Mildly Elsewhere,S,zbRQRXUEC2g,40,92053,,,2.5,0.7,The Great White They Rescued Twice
+X-S1,The Farm Blueprint,L,CFvS_Y-OgZU,112,86333,,,44.2,24.4,धरती की सबसे ठंडी जगह पर इंसान कैसे ज़िंदा रहता है? 🥶 | Vostok Station Antarctica Documentary
+X-S1,Exploded Works,L,g-i_ueanDFU,88,74962,,,0.3,2.4,How GPS Actually Works (3D Animation)
+X-S1,Mildly Elsewhere,S,BaTkKKdkv9M,6,53197,,,1.4,0.4,Seattle Washed Away the Hill Around His House
+X-S1,Rewynd3D,L,wD13wVgvuCs,352,25664,,,6.5,1.8,The Fuel Handle That Killed John Denver
+X-S1,TALEYE,L,er35Sd7d_dw,126,5928,1658,4270,28.1,1.5,Florida Learjet 60 Crash – NTSB Preliminary Report Reveals the 29 Seconds Before the Mayday Real ATC
+X-S1,Keelprint,S,3nJVTTXFOkM,135,2860,2457,403,2.3,1.8,Those orange balls on power lines are NOT weights
+X-S1,Rewynd3D,L,WaME46N-i3c,135,2023,1660,363,0.3,0.1,How Air Transat 236 Lost All Its Fuel Mid-Air
+X-S1,TALEYE,L,FH6lheQ6uZI,147,459,,,2.2,0.1,They Tried to Land Again | Alaska’s Cape Newenham Plane Crash
