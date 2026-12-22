@@ -192,3 +192,77 @@ Ghi chú: các video Mildly theo dõi từ 17/12 (Ocean Floor, Cow Barn…) đã
 - **Bật Blender 5.2 + MCP trên PC** để vòng sau chạy được API (luật B/C cần `search.list` + `channels.list`). Đã 18 vòng chạy bằng đường dự phòng.
 - Lịch 18–21/12 bị lỡ. Vòng này so với 17/12 (4,7 ngày).
 - RSS bị 503 cho 12 kênh. Vòng sau nên thử lại các kênh đó trước, chậm hơn.
+
+---
+
+# Cập nhật tối 22/12 (vòng 2, ~18:48 VN)
+
+Nhãn: **OBSERVED** = RSS công khai 22/12 ~11:48–11:50 UTC + 12 trang tìm kiếm "this week" sắp theo view ~11:52 UTC. Dữ liệu: `research_notes/lanes_daily/2026-12-22/key_videos_evening.csv`, `search_evening.csv`.
+
+- **API: vẫn KHÔNG chạy được** (Blender MCP `localhost:9876` từ chối). Không đọc `.env`, không gọi API.
+- **RSS: 62/62 kênh có dữ liệu, không còn 503.** 12 kênh bị 503 sáng nay (Building Box, Yam, Dooy, VOXCRASH…) nay đã đo được.
+- **Khoảng đo: ~6,6 giờ** từ vòng sáng → các số "+X" là **+X/6,6 giờ**, không phải 24 giờ.
+- **Tải trang: 76** (1 mở + 62 RSS + 1 thử + 12 tìm kiếm) ≤ 80.
+- **Giới hạn:** bộ lọc "type=video" chỉ trả video dài, nên **luật C cho Shorts bằng từ khoá chưa làm được**. **Luật B: không xác minh được ngày tạo kênh** (không mở About). Không thêm kênh `new`.
+
+## Tín hiệu mạnh nhất tối nay
+
+1. **X-S1 — khung S5 "Becomes … In Your Backyard" SỐNG LẠI (expired sáng nay → hot).** The Building Box (40,7K sub) có 3 Short ≥1M trong ≤63 giờ:
+   - [How A Shark Reef Becomes A Lazy River](https://www.youtube.com/shorts/QVEctDyeNF0): **1.574.004 / 42 giờ = 21,5× trung vị, ~39× sub**.
+   - [How A Hole In Your Backyard Becomes A Volcano](https://www.youtube.com/shorts/em9bqaPM3TU): **1.358.340 / 63 giờ = 18,5×**.
+   - [How Your Lazy Friend Creates A Lazy River In Your Backyard](https://www.youtube.com/shorts/DjnuxfggJP0): **1.077.391 / 32 giờ = 14,7×**.
+2. **X-S1 — Mildly Elsewhere "Spitfire" vượt 1M:** [She Rode a Spitfire's Tail…](https://www.youtube.com/shorts/sDJ_EYiRIP8) **1.042.553 (+411K/6,6 giờ, 18 giờ tuổi) = 18,5× trung vị**. S6 vẫn hot.
+3. **MC-S1 — Yam Technology đổi sang câu hỏi "Which Steve Fits On/Through [X]?"** và có 3 bản luật A ≤5 ngày:
+   - [Which Steve Fits On The Bed?](https://www.youtube.com/shorts/kIR0X1bFewI): **736.440 / 77 giờ = 10,5× trung vị**.
+   - [Which Steve Fits On The Chair?](https://www.youtube.com/shorts/K0Qcbh1gz-c): **414.153 / 44 giờ = 5,9×**.
+   - [Which Steve Fits Through The Gap?](https://www.youtube.com/shorts/M9LTAVaI5YY): **353.411 / 53 giờ = 5,1×**.
+   - Các bản "3 Steves… Who Sinks/Hide?" chỉ 41–43K (0,4×).
+4. **MC-L2 — S6 "Testing Myths" sống lại (expired → watching):** ProBoiz 95 [Testing Secret Minecraft Abandoned Myths That Are Actually Real…](https://www.youtube.com/watch?v=UYgml7DjE1g) **5.786.032 / 5 ngày**.
+5. **MC-L1 — S8 "100 Days … Anomaly" sống lại (expired → watching):** PaYuDan [100 Days in Minecraft: … Anomaly](https://www.youtube.com/watch?v=fXNFxJ_Bg0E) **1.999.475 / 4 ngày**. Thêm SoyCubo [100 Days in the New ICE CAVES](https://www.youtube.com/watch?v=U3dCXQ-3vY0) **1.062.073 / 3 ngày**.
+
+## Theo ngách
+
+**MC-L1:**
+- Forge Labs Alaska **1.713.837** (+111K/6,6 giờ) vẫn tăng đều.
+- disruptive builds DAM 85.426 (+21K) và SirCloaked "Something On My Farm Wants Revenge…" 287K / 4,9 ngày đều yếu so với trung vị kênh (0,2–0,3×).
+- Tìm kiếm: "100 Days as a [vai]" vẫn sống (S2 hot). Ryguy v2 "…as a MANTIS SHRIMP" 557K / 3 ngày. "100 Days of … Christmas Horror" 151K.
+- **Ý tưởng gốc thêm:**
+  - **"I Survived 100 Days in a Frozen Ice Cave That Is Slowly Closing"** (S3 + lạnh + đồng hồ đếm ngược).
+  - **"100 Days of the [thực thể gốc] Anomaly"** (S8, dùng thực thể gốc của MC-L2 làm cầu nối L1×L2).
+
+**MC-L2:**
+- Covey teaser 749.902 (+29K).
+- Dooy "Horror Minecraft But Drops Are OP Guns!" 139K = 5,8× trung vị (S13 watching).
+- Tìm kiếm: 8-BitRyan "Probably the scariest Minecraft mod I have played.." 393K / 4 ngày; "NEW Alien Mod is HORRIFYING" 342K. Lời hứa "đáng sợ nhất" vẫn ăn, đúng với S10.
+- **Ý tưởng gốc thêm:** **"We Tested Every Rumor About the [thực thể gốc] — Some Are Real"** (S6, tập phụ cho thực thể của ta).
+
+**MC-S1:**
+- Mochi "best house in 10 seconds" **414.332 / 25 giờ (+84K)**.
+- Mega Cascade không có bản mới vượt trội (trung vị 25K).
+- **Bản lề (INFERRED):** câu hỏi **"ai vừa"** (so kích thước với đồ vật quen) đang thắng câu hỏi "ai sống".
+- **Ý tưởng gốc thêm:** **"Which [mascot] Fits In The Mailbox?"**: 3 nhân vật gốc khác hình khối, 7 giây, đồ vật đời thường.
+
+**MC-S2:**
+- Không có bùng nổ mới trong 6,6 giờ.
+- Meme Planets đã chững: CuBerry "Technoblade VS Meme Planets" +2,4K, "Which Meme Planet…" +35K.
+- VOXCRASH factory loop: 2 bản cũ 902K / 1,14M; các bản mới vẫn yếu (S2 giữ declining).
+- Tìm kiếm Shorts không lấy được (giới hạn bộ lọc).
+
+**X-S1:**
+- Zack D. Films "Why Santa Stopped Eating Cookies" **3.812.805 (+1,29M/6,6 giờ)**. Đây là kênh lớn, mùa Giáng sinh.
+- Kênh khác cũng dùng tiêu đề phẳng "How X Actually Works (3D Animation)": Ayuvam explain có 119K / 6 ngày (S3 hot).
+- **Vì sao Building Box thắng (INFERRED, chỉ từ tiêu đề/số):**
+  - điểm xuất phát tầm thường hoặc hài ("Lazy Friend", "Hole");
+  - "Your Backyard" đặt người xem làm chủ;
+  - đích đến là **công trình nước vui chơi** (lazy river, wave pool, phòng dưới nước), tức mơ ước mùa hè đăng giữa mùa đông.
+- **Bản lề:** công trình nước có kỹ thuật thật, cắt lớp bơm/lọc/dòng chảy.
+- **Ý tưởng gốc thêm:**
+  1. **"How a Ditch in Your Backyard Becomes a Lazy River (and How the Pump Works)"**: S5 + S3, cắt lớp bơm tuần hoàn.
+  2. **"How a Garden Hose Becomes a Wave Pool"**: cơ chế tạo sóng bằng buồng khí.
+
+**Trend thay đổi tối nay:**
+- **Sống lại:** X-S1 S5 → **hot** · MC-L2 S6 → watching · MC-L1 S8 → watching.
+- **Cập nhật lần cuối 22/12:** MC-S1 S7 (hot), MC-L2 S13 (watching), MC-L1 S2 (hot).
+- **Không có trend nào hết hạn thêm.**
+
+**Việc cần owner (không đổi):** bật Blender 5.2 + MCP trên PC để vòng sau dùng API. Nếu có API, ta làm được luật B (xác minh ngày tạo kênh) và luật C cho Shorts.

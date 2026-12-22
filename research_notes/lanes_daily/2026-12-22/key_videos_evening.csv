@@ -1,0 +1,43 @@
+# OBSERVED 2026-12-22 ~11:48-11:50 UTC (18:48 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) via built-in browser same-origin fetch, one guarded loop, 62/62 watchlist channels OK (no 503). views_am = same-day morning round (~05:13 UTC) => delta covers ~6.6 h, NOT 24 h. x_median = views / median of OTHER same-format uploads in the feed. Curated rows: rule-A outliers, biggest 6.6 h movers, and channels that were 503 in the morning. API path unavailable (Blender MCP localhost:9876 refused).
+lane,channel,fmt,video_id,age_h,views_pm,views_am,delta_6_6h,x_median,title
+X-S1,Mildly Elsewhere,S,sDJ_EYiRIP8,18,1042553,631795,410758,18.5,She Rode a Spitfire's Tail Without the Pilot Knowing
+X-S1,Mildly Elsewhere,S,eNH7LKsuieA,76,554521,483183,71338,9.9,He Pinned a Stranger Down in Front of a Train
+X-S1,Mildly Elsewhere,S,KZ6_wvHRTV4,38,303034,264994,38040,5.4,Can You Stop a Sinkhole by Digging a Hole?
+X-S1,Mildly Elsewhere,S,BaTkKKdkv9M,13,103128,53197,49931,1.8,Seattle Washed Away the Hill Around His House
+X-S1,Mildly Elsewhere,S,_de9pMb_Hgc,11,72793,,,1.1,He Drove a Tractor Straight Into Molten Iron
+X-S1,The Building Box,S,QVEctDyeNF0,42,1574004,,,21.5,How A Shark Reef Becomes A Lazy River..
+X-S1,The Building Box,S,em9bqaPM3TU,63,1358340,,,18.5,How A Hole In Your Backyard Becomes A Volcano..
+X-S1,The Building Box,S,DjnuxfggJP0,32,1077391,,,14.7,How Your Lazy Friend Creates A Lazy River In Your Backyard..
+X-S1,The Building Box,S,7ILp09qms14,86,220055,,,3.0,How A Glass Bottom Bridge Turns to A Glass Bottom River..
+X-S1,The Building Box,S,1uCfD-oiGnk,11,193358,,,2.6,How A Taxi In Your Pool Becomes An Underwater City In Your Backyard..
+X-S1,Zack D. Films,S,ku7gilLtrM8,17,3812805,2519316,1293489,1.3,Why Santa Stopped Eating Cookies
+X-S1,Zack D. Films,S,nPMfBDL6FN8,13,1045770,444685,601085,0.3,The Lioness Who Adopted Six Antelopes
+X-S1,Zack D. Films,S,ubVMxzXaCcY,15,1648364,1090051,558313,0.5,They Claimed They Cut Off Everest's Peak
+X-S1,Exploded Works,L,OkzLRwFWHAQ,167,1174770,1147729,27041,5.9,How AI Actually Works (3D Animation)
+X-S1,Tekto Explains,S,l8PZDKQ3f9Q,410,84292,,,3.9,How to Build a Secret Nuclear Bunker
+MC-S1,Yam Technology,S,kIR0X1bFewI,77,736440,,,10.5,Which Steve Fits On The Bed?
+MC-S1,Yam Technology,S,K0Qcbh1gz-c,44,414153,,,5.9,Which Steve Fits On The Chair?
+MC-S1,Yam Technology,S,M9LTAVaI5YY,53,353411,,,5.1,Which Steve Fits Through The Gap?
+MC-S1,Yam Technology,S,cLceVSG38A8,149,235970,,,3.4,Only One Steve Makes It Into The Box!
+MC-S1,Yam Technology,S,xCmdz4eswHg,20,82187,,,0.9,Can 3 Steves Hide Behind Pillar?
+MC-S1,Mochi & Pals,S,vqRZyfmPN-Y,25,414332,330203,84129,3.9,Who can build the best house in 10 seconds?
+MC-S1,Mega Cascade,S,,,,,,,newest 15 Shorts median 25030; no upload >=2x median in feed
+MC-S1,Gargamel Land (cross),S,GLeZNPshyGA,112,1841044,1740883,100161,16.0,The Teddy Bear on the Shelf Has a Blinking Red Eye
+MC-S1,Gargamel Land (cross),S,44HSKkVYKT8,119,2843372,2798603,44769,24.7,Which Mom Is Real? Look for the Antenna Under the Wig
+MC-S2,CuBerry Gaming,S,FuV1SQaEp-M,141,1244314,1209518,34796,6.3,Which Meme Planet Will Destroy All Zombies?
+MC-S2,CuBerry Gaming,S,_rPPKmzbV2U,65,3124574,3122136,2438,15.7,Tiny to Colossal Technoblade VS Meme Planets
+MC-S2,Voxelizer,S,D933M-WfOGo,26,624707,583676,41031,1.1,Tiny to Colossal Zombie VS Planets
+MC-S2,ArtikAnimates,S,3VASzqDizkU,47,1789624,1775125,14499,24.7,Can Any Wheel Climb Stairs Without Spilling [their character]?
+MC-S2,ArtikAnimates,S,Fok76mnEAvk,70,202714,177533,25181,2.8,When Does [their character] Become a Saw?
+MC-S2,Blendverse 3D,S,jLtFUwsPtBE,27,151847,134154,17693,0.6,Building Minecraft Steve at Every Viscosity (0% to 100%)
+MC-S2,VOXCRASH,S,SdldIZPsHDY,336,1139489,,,19.0,Nitwit vs Every Job Block | Minecraft Factory | Satisfying Loop
+MC-S2,VOXCRASH,S,OlH4FsjmUps,288,901970,,,15.1,10 868 Sheep -> Creeper | Minecraft Factory | Satisfying Loop
+MC-L2,Covey,S,4AgP719pNXs,139,749902,721198,28704,6.0,Full video (teaser Short)
+MC-L2,Swayle,L,Ng6qoVYVtKQ,159,1052622,1040176,12446,1.7,I Can't Believe This Horror Mod Actually Exists...
+MC-L2,Dooy,L,ZtCYwMsikVo,232,139289,,,5.8,Horror Minecraft But Drops Are OP Guns!
+MC-L2,Syllo,L,RuNd_DjC9_E,58,40544,,,0.2,OPIUM.jar [FULL MOVIE]
+MC-L1,Forge Labs,L,vjpC417t0Xo,69,1713837,1603276,110561,0.5,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,disruptive builds,L,SANhjWzFcGY,24,85426,64385,21041,0.3,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,McDoubleAA,L,Hy4FJlMQFbY,90,145895,132874,13021,0.3,I Collected EVERY Item in Minecraft Hardcore
+MC-L1,aCookieGod,L,hLofeuhaO2s,96,501413,488100,13313,0.4,Minecraft But Health = Mob Size
+MC-L1,SirCloaked,L,x7HB3K39Xko,118,287317,,,0.2,Something On My Farm Wants Revenge...

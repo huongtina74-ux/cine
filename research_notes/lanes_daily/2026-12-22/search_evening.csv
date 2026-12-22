@@ -1,0 +1,16 @@
+# OBSERVED 2026-12-22 ~11:52 UTC: public YouTube search pages (sp=CAMSBAgDEAE = sort by views, upload date this week, type video) parsed from ytInitialData, 12 queries. The type filter returned long videos only (Shorts not captured). Rows = >=100K views and relevant to a lane. Channel creation dates NOT verified (no About pages - page budget). views as shown on search page.
+lane,query,video_id,channel,channel_id,views,published,length,title
+MC-L1,minecraft 100 days,fXNFxJ_Bg0E,PaYuDan,UCUJ0K_e0ac1vBBqss99wudQ,1999475,4d ago,28:55,100 Days in Minecraft: [named horror entity] Anomaly
+MC-L1,minecraft 100 days,U3dCXQ-3vY0,SoyCubo,UC-qFzUXaby3SAWifLgLEvNA,1062073,3d ago,1:25:38,I Survived 100 Days in the New ICE CAVES in Minecraft Hardcore
+MC-L1,minecraft 100 days,pndiMImMBy8,Ryguy v2,UCrnJBS7Lb3rGUVWLvv-_czA,557280,3d ago,1:18:09,I Survived 100 Days as a MANTIS SHRIMP in Minecraft!
+MC-L1,minecraft hardcore survival movie,uSAJkIEKvwg,DUNBO CRAFT,UCw1FbmmidU2xA-APyLKHn4A,151254,4d ago,1:10:12,100 Days of Minecraft Christmas Horror
+MC-L1,minecraft hardcore survival movie,N-SVYMiXjFU,Doobly,UCllMxlFpq79BMogTUclMSaQ,142266,5h ago,37:21,I Survived 100 Days as [IP character] in Hardcore Minecraft! [MOVIE]
+MC-L1,minecraft who can,vjpC417t0Xo,Forge Labs,UCiSVf-UpLC9rRjAT1qRTW0g,1714573,2d ago,3:46:21,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L2,minecraft horror mod,UYgml7DjE1g,ProBoiz 95,UCSncGB_s0tuWN-4l-58mmvQ,5786032,5d ago,43:05,Testing Secret Minecraft Abandoned Myths That Are Actually Real...
+MC-L2,minecraft horror mod,-1pZw1o1h2g,8-BitRyan,UCx8vbgWs666cAS7wsKos5sA,393005,4d ago,41:28,Probably the scariest Minecraft mod I have played..
+MC-L2,minecraft horror mod,oa2WENW_YqQ,LookOut1D (+3),,341896,4d ago,38:24,Minecraft's NEW Alien Mod is HORRIFYING...
+MC-L2,minecraft horror mod,x7HB3K39Xko,SirCloaked,UC6KHf_WmgxTGKBAGckDUHHw,287317,4d ago,25:03,Something On My Farm Wants Revenge...
+MC-L2,minecraft horror full movie,ypyCVz1Evrg,Хуся,UCJZnWoZ8fRPGjlaM0K90hIw,579966,6d ago,24:16,Finally a GOOD Minecraft horror (and dark fantasy too)
+MC-L2,minecraft horror full movie,HrqqYb9CbOg,PrestonPlayz Top Videos,UCmkZ1Ff3bk_rZK3LX8izE4A,68501,2d ago,1:56:51,Finding The Scariest Mobs in Minecraft | Full Movie
+X-S1,how it actually works 3d animation,Li4Cmp-kt1k,Ayuvam explain,UCEJAfmTHfuZIGHgfgJsSwCQ,119406,6d ago,13:09,How Hearing Aids Actually Work (3D Animation)
+X-S1,how it actually works 3d animation,hmI5h7csxoo,Black & White Facts,UCRiHKbnxpjlk6o3F2IKpQ9A,107158,6d ago,2:18,[mining incident] Explained in 3D
