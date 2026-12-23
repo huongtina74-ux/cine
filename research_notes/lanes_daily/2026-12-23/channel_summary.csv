@@ -1,0 +1,64 @@
+# OBSERVED 2026-12-23 ~11:49-11:51 UTC (18:50 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) via built-in browser same-origin fetch, 62/62 watchlist channels OK. API path unavailable (Blender MCP localhost:9876 refused). Feed fetches: 124 (62 discarded because of a parser bug in the first loop + 62 good) + 1 page open; no search/About pages. | median = median of same-format uploads in the feed; newest_d = age of newest upload in days; S/L from the RSS link (/shorts/ = Short).
+lane,channel,n_shorts,median_shorts,n_long,median_long,newest_d
+X-S1,Zack D. Films,15,2129151,0,0,0.6
+X-S1,Tekto Explains,15,21800,0,0,17.8
+X-S1,Robots Taught Me,12,1075,3,45,22.9
+X-S1,Stumblework Studios,15,35106,0,0,19
+X-S1,Bureau of Odd Things,14,2055,1,365,12.8
+X-S1,Fault Lines Official,3,625,12,160.5,0.6
+X-S1,Rewynd3D,0,0,15,3975,0.9
+X-S1,TALEYE,1,450,14,218,1.8
+X-S1,The Cross Section,13,5668,2,111.5,0.9
+X-S1,Exploded Works,0,0,15,157367,1
+X-S1,Keelprint,10,1271.5,5,76,0.8
+X-S1,Atlas Blueprint,0,0,15,2120,2
+X-S1,Deconstructed,0,0,15,1329634,19.9
+X-S1,Mildly Elsewhere,15,75923,0,0,0.2
+X-S1,The Building Box,15,140389,0,0,0.4
+MC-L2,Syllo,5,45096,10,184478.5,3.4
+MC-L2,Nefloq,0,0,15,82862,4.9
+MC-L2,ENFINITY,0,0,15,16709,2.8
+MC-L2,Jemario,0,0,15,97067,0.9
+MC-L2,Dooy,0,0,15,25426,5.6
+MC-L2,eskrr,6,1251,9,6905,7.8
+MC-L2,Novorions,0,0,14,25935.5,1.5
+MC-L2,Zachobuilds,2,110383,13,3552953,17.5
+MC-L2,al1,3,77630,12,1303514,17
+MC-L2,Swayle,0,0,15,654082,0.5
+MC-L2,Covey,6,140506.5,9,299771,6.8
+MC-L2,Daniel Krafft,0,0,15,1061290,10
+MC-S2,Gargamel Land,15,86685,0,0,0.1
+MC-S2,VOXCRASH,11,53699,4,50854,1
+MC-S2,Blendverse 3D,12,211194,3,64547,2.1
+MC-S2,Windie 3D,14,169117.5,1,173822,18.5
+MC-S2,Craft Lab3D,14,187443,1,22834,0.1
+MC-S2,ArtikAnimates,15,75685,0,0,0.1
+MC-S2,Squishy 3D,15,4506,0,0,30.8
+MC-S2,Ender,15,59518,0,0,13.7
+MC-S2,3D Animation Blender,14,23214.5,1,376,0
+MC-S2,Voxelizer,15,475820,0,0,0.1
+MC-S2,CuBerry Gaming,15,212699,0,0,0.6
+MC-S2,TeardownTown,15,108208,0,0,1.1
+MC-S2,Robinson Animations,15,34816,0,0,6.5
+MC-S1,Mochi & Pals,13,105551,2,2437,0.6
+MC-S1,Cube Clash,14,7638,1,290,0.5
+MC-S1,HamsterWorker - Minecraft,14,163577,1,4293,0.8
+MC-S1,Mega Cascade,15,25615,0,0,0.1
+MC-S1,Yam Technology,15,57636,0,0,0.2
+MC-L1,Day Zero,2,10810,3,771097,39
+MC-L1,McDoubleAA,5,44515,10,384498.5,4.7
+MC-L1,BlakeCraft,0,0,15,29559,5.1
+MC-L1,KnightMC,0,0,15,27322,6.7
+MC-L1,Kit vs The End,1,1943,14,36574.5,8.9
+MC-L1,Marrow,0,0,15,3644,20.4
+MC-L1,Zombie Days Diaries,0,0,11,15422,4.2
+MC-L1,Tomatikk,0,0,15,352407,7.5
+MC-L1,Nobody Gets In,6,35497.5,9,11252,0.9
+MC-L1,Beanie Survives,1,9929,14,74359.5,10.8
+MC-L1,Stickvival,1,1303,8,78781,2.1
+MC-L1,SirCloaked,10,103963,5,1143986,4.6
+MC-L1,Forge Labs,1,160091,14,3353990.5,3.9
+MC-L1,LockDownLife,5,67589,10,847364,9.9
+MC-L1,aCookieGod,11,283697,4,1108446,2.8
+MC-L1,disruptive builds,0,0,15,284591,2
+MC-L1,unsorted guy,0,0,15,278816,11.7
