@@ -1,0 +1,29 @@
+# OBSERVED 2026-12-24 ~11:52-11:56 UTC: 10 public YouTube search pages (filter 'this week', same-origin fetch in built-in browser; Shorts results carry no view count in the page data, only long/regular videos listed) + 5 About pages + 1 RSS. No API, no Algrow. views/age as shown by YouTube (vi-VN locale). Third-party characters/IP in titles -> [placeholder].
+kind,query_or_channel,video_or_channel_id,channel,views,age,length,title_or_fact
+search,minecraft 100 days full movie,N-SVYMiXjFU,Doobly,964484,2 d,37:21,I Survived 100 Days as [third-party character] in Hardcore Minecraft
+search,minecraft 100 days full movie,GYRyjjoB_TM,Bionic,794069,3 d,1:04:42,I Survived 100 Days on a [third-party IP] SMP
+search,minecraft 100 days full movie,pndiMImMBy8,Ryguy v2,716676,5 d,1:18:09,I Survived 100 Days as a MANTIS SHRIMP in Minecraft
+search,minecraft 100 days full movie,8jfHINVkkUQ,Protagnst,292645,3 d,2:57:32,Surviving Minecraft's Best ARG Horror Mod...
+search,minecraft 100 days full movie,8Bii299qBsY,ShadowMech,278817,3 d,3:59:31,100 Days Stranded in a HAUNTED HOLIDAY in Minecraft Hardcore
+search,minecraft 100 days full movie,Uq2QRS515Mc,Speshel,177589,6 d,3:21:20,I Survived 100 Days as a ROGUE in a Hardcore Minecraft RPG
+search,minecraft zombie apocalypse full movie,TeKBoE_m5dk,LegitExplainer,333283,4 d,22:03,60 Days Living on a Train That Can Never Stop in a Zombie Ap[ocalypse]
+search,minecraft zombie apocalypse full movie,3uUN3hr9Tb8,Andjobe,235766,4 d,6:31,Zombie Outbreak: Trapped on the Highway
+search,minecraft zombie apocalypse full movie,eq1GG60Q16k,Undead Borders,147530,6 d,2:23:42,Who Survives the Zombie Outbreak? (countryballs)
+search,minecraft horror mod,Q89F7RK0JEk,Vivilly,426914,4 d,28:58,Minecraft's MANNEQUIN Horror Mod is TERRIFYING...
+search,minecraft horror mod,-1pZw1o1h2g,8-BitRyan,429089,6 d,41:28,Probably the scariest Minecraft mod I have played..
+search,minecraft horror mod,f2-C_Opev6k,Daiazone,403021,3 d,41:01,Is This Still The Best Horror Mod?
+search,minecraft horror mod,1Sza2j28EJE,Tom,40320,20 h,1:23:59,Minecraft But Horror Mods Drop CHRISTMAS Items
+search,minecraft horror mod,blPOsBzRa_4,Burps,30721,23 h,28:22,I Hunt Every CHRISTMAS Horror Mod..
+search,minecraft horror full movie,LCb8_IxsBwA,Swaylemc,25715,1 d,1:21:58,This NEW UFO Horror Mod is DISTURBING... (FULL MOVIE)
+search,how to build 3d animation shorts,saWpNrzqsDE,Its Built Different,1793670,5 d,S,Why You Should Turn 3D Printer Supports Off (And Use Tiny Teeth Instead)
+search,how to build 3d animation shorts,Py7cAnq-pe8,Its Built Different,1233614,2 d,S,What Robots Found Behind the Great Pyramid's Secret Door
+search,how to build 3d animation shorts,qh9rIVboKts,Its Built Different,637084,4 d,2:09,The Woodworking Trick That Erases 3D Printing's Ugliest Flaw
+search,how to build 3d animation shorts,PQmgUiAXyng,TOONIX 3D,331667,4 d,0:57,How to Build a Bridge Over a River
+search,how to build 3d animation shorts,J34iHW1SNiQ,Rajaa 3D,224686,4 d,1:09,What If You Hid Inside a Haystack?
+search,how to build 3d animation shorts,D2GHOE4mqh4,Meanwhile Chettri,171437,2 d,0:42,What If You Built an Ex-Proof House?
+search,how to build 3d animation shorts,LyoDY_8r0aU,Tenda,58389,1 d,1:21,How a Trench Becomes a Castle Moat
+about,Its Built Different,UCWmLxJGKqO-PS4McEBT7S2A,,,,,joined 2023-03-10; 6.82K subs; 23 videos; 4.30M channel views (2 Shorts >=1M in 5 d = ~181x-263x subs; old channel -> not rule B)
+about,TOONIX 3D,UCpGwaKp8zgBegZKQvhgGFww,,,,,joined 2026-12-17 (7 d); 182 subs; 12 videos; 351K channel views; best 332K = ~1800x subs; 0/2 Shorts >=1M -> not rule B
+about,Tenda,UCoa5VeZr8Lj2p3oINTLgV_g,,,,,joined 2025-12-16; 552K subs; 36 videos; 27.4M views -> old channel
+about,Swaylemc,UC7DcP-a-17buIuTAHQ-RgIg,,,,,joined 2024-03-04; 218K subs; 48 videos -> old channel (second channel name of a watchlist creator INFERRED)
+about,Vivilly,UC6Wl77tvLJCAZDlzq2CWJhg,,,,,joined 2021-03-15; 1.93M subs -> old big channel

@@ -1,0 +1,81 @@
+# OBSERVED 2026-12-24 ~11:49 UTC (18:49 VN): public YouTube channel RSS (newest 15 uploads, exact views), 62/62 watchlist channels. views_1223 = 2026-12-23 RSS (~11:49 UTC) => delta_24h is a true ~24 h delta. x_median = views / median of OTHER same-format uploads in the feed; x_subs uses watchlist subs (latest OBSERVED, may be stale). Reduced set: age<=15 d rows with delta_24h>=10K, or new rows >=2x median or >=100K, plus top tracked items. Named third-party characters/brands in titles replaced by [placeholders]. Full 212-row set was computed in-browser; only this subset was staged.
+lane,channel,fmt,video_id,age_h,views_1224,views_1223,delta_24h,x_median,x_subs,title
+X-S1,Zack D. Films,S,l6wc3_g3phc,13,6882719,,,2.7,0.2,Why Airplane Bathrooms Have Ashtrays
+X-S1,Zack D. Films,S,8H_kI3jisUc,20,6827542,,,2.7,0.2,The Student With The Answers (fable)
+X-S1,Zack D. Films,S,f4maj812xzQ,22,4889950,,,2.0,0.2,How The Fake Bounce Trick Works
+X-S1,Zack D. Films,S,zHEC3ojOCA0,46,7247903,6428450,819453,2.9,0.2,How [game] Was Invented
+X-S1,Zack D. Films,S,ku7gilLtrM8,65,8781688,7054676,1727012,3.5,0.3,Why Santa Stopped Eating Cookies
+X-S1,Zack D. Films,S,HPz6XuudIVo,39,1158838,749635,409203,0.4,0.0,Scientists Rebuilt A Mummy's Vocal Tract
+X-S1,Fault Lines Official,S,culBfkGYeJs,15,33086,,,95.8,3.0,He Reclined His Seat
+X-S1,The Cross Section,S,FGfxxFvHloU,46,21934,14240,7694,3.7,4.3,The Soviet Machine That Seemed to Start Earthquakes
+X-S1,Exploded Works,L,jqhpxR24w98,47,108432,54793,53639,0.5,3.5,How Quantum Computers Actually Work (3D Animation)
+X-S1,Exploded Works,L,OkzLRwFWHAQ,215,1398299,1293897,104402,10.5,45.3,How AI Actually Works (3D Animation)
+X-S1,Exploded Works,L,Lv8aTcYV_MI,551,1003567,981005,22562,7.5,32.5,How WiFi Actually Works (3D Animation)
+X-S1,The Farm Blueprint,L,CFvS_Y-OgZU,167,164802,117889,46913,82.0,46.6,Vostok Station Antarctica (Hindi documentary)
+X-S1,Mildly Elsewhere,S,TNg3ZsJPTAA,21,665098,,,4.8,5.3,He Buried His Brand-New Truck to Save It From a Wildfire
+X-S1,Mildly Elsewhere,S,_x5paGaWwGU,29,128145,,,0.6,1.0,The Captain Who Stayed on His Sinking Ship
+X-S1,Mildly Elsewhere,S,Ck65_scHRGY,17,78660,,,0.4,0.6,The Cargo Ship That Hit a Shopping Mall
+X-S1,Mildly Elsewhere,S,tUldp_qkusM,32,2715925,419119,2296806,19.5,21.7,He Fell 70 Feet Into a Glacier Getting Water for Coffee
+X-S1,Mildly Elsewhere,S,sDJ_EYiRIP8,66,5372461,3561885,1810576,38.5,43.0,She Rode a Spitfire's Tail Without the Pilot Knowing
+X-S1,Mildly Elsewhere,S,wt_nLMhF-vY,37,282701,67064,215637,2.0,2.3,A Water Slide for Trees
+X-S1,Mildly Elsewhere,S,3fk5SQKfxFA,34,124283,41945,82338,0.6,1.0,Why Two Billion Mice Fled a Lake
+X-S1,Mildly Elsewhere,S,wC61VTc8dbM,51,322901,241350,81551,2.3,2.6,Why They Dug Under the Sea to Blow Up a Mountain
+X-S1,Mildly Elsewhere,S,FJwfxZWYCcY,39,150815,75923,74892,0.7,1.2,He Blew Up a Dam From His Desk
+X-S1,Mildly Elsewhere,S,BaTkKKdkv9M,61,361143,290038,71105,2.6,2.9,Seattle Washed Away the Hill Around His House
+X-S1,Mildly Elsewhere,S,_de9pMb_Hgc,59,386814,364647,22167,2.8,3.1,He Drove a Tractor Straight Into Molten Iron
+X-S1,The Building Box,S,hVFO8i8eWDM,15,2118923,,,12.9,52.1,How A Hole In Your Backyard Becomes A Shark Lagoon You Can Sit Inside
+X-S1,The Building Box,S,F4jg_ZnW92o,34,158330,49652,108678,0.8,3.9,How An Empty Beach Becomes A Giant Sand Castle You Sleep In
+X-S1,The Building Box,S,1uCfD-oiGnk,59,637426,557139,80287,3.9,15.7,How A Taxi In Your Pool Becomes An Underwater City In Your Backyard
+X-S1,The Building Box,S,DjnuxfggJP0,80,1674164,1326988,347176,10.2,41.1,How Your Lazy Friend Creates A Lazy River In Your Backyard
+X-S1,The Building Box,S,QVEctDyeNF0,90,2952706,2154413,798293,18.0,72.5,How A Shark Reef Becomes A Lazy River
+X-S1,The Building Box,S,em9bqaPM3TU,111,1528979,1461092,67887,9.3,37.6,How A Hole In Your Backyard Becomes A Volcano
+X-S1,The Building Box,S,sE7JX_dT7bE,62,205195,194535,10660,1.3,5.0,How A Matress On A Cliff Becomes A Glass Room Over A 400 ft Drop
+X-S1,The Building Box,S,jfObWR-qR3w,83,151409,140389,11020,0.8,3.7,How A Bed At the Beach Becomes An Underwater Bedroom
+MC-L2,Syllo,L,RuNd_DjC9_E,106,65879,57189,8690,0.4,0.6,OPIUM.jar [FULL MOVIE]
+MC-L2,Jemario,L,VrWf6sLbPcM,95,107131,97067,10064,1.1,2.0,this is NOT the [creator] I remember
+MC-L2,Swayle,L,UpzAMxKijhA,36,484465,211946,272519,0.7,0.3,Minecraft's Sea Eater Mod Is TERRIFYING...
+MC-L2,Swayle,L,IrtWLBzXgEA,134,413212,397128,16084,0.6,0.3,This Horror Mod Has a TERRIFYING Final Form...
+MC-L2,Swayle,L,Ng6qoVYVtKQ,207,1121097,1094392,26705,1.8,0.8,I Can't Believe This Horror Mod Actually Exists...
+MC-L2,Swayle,L,nABINB9lMc0,375,1424138,1391093,33045,2.2,1.0,Minecraft's NEW Fallen Angel Mod Is DISTURBING...
+MC-L2,Covey,S,4AgP719pNXs,187,914206,841805,72401,7.2,14.2,Full video (teaser Short)
+MC-L2,Covey,L,25TzBSO4-88,449,1203759,1186727,17032,4.6,18.6,Something is CRAWLING Through Your Hallways... (FULL MOVIE)
+MC-L2,Daniel Krafft,L,vzx4Jr1_qpo,264,814800,788809,25991,0.8,,I Designed Custom Minecraft Bosses... [FULL MOVIE]
+MC-S2,Gargamel Land,S,GLeZNPshyGA,160,2324374,2128286,196088,38.7,99.3,The Teddy Bear on the Shelf Has a Blinking Red Eye
+MC-S2,Gargamel Land,S,DotN5x3f_NE,156,2163109,2062654,100455,36.0,92.4,One Angry Bedtime and a Mom Made of Stone
+MC-S2,Gargamel Land,S,mim-gtWJ8Po,153,474203,452930,21273,7.9,20.3,Grown-Up Steve Climbed Out of the Washing Machine in Mom's Sweater
+MC-S2,Gargamel Land,S,IxOJE4I_tFA,36,57297,41296,16001,0.9,2.4,A Snowman Knocked on the Window and Asked to Come In
+MC-S2,Gargamel Land,S,ie_qOYq4YfU,40,62816,48540,14276,1.0,2.7,Every Chore Gave Mom One More Arm
+MC-S2,Blendverse 3D,S,jLtFUwsPtBE,75,206624,179076,27548,1.1,6.2,Building Minecraft Steve at Every Viscosity (0% to 100%)
+MC-S2,ArtikAnimates,S,t1S0xWe4Msw,48,168647,126146,42501,2.3,11.0,Can a Square Wheel Roll Without Spilling [their character]?
+MC-S2,ArtikAnimates,S,3VASzqDizkU,95,1887498,1837948,49550,25.4,123.4,Can Any Wheel Climb Stairs Without Spilling [their character]?
+MC-S2,ArtikAnimates,S,Fok76mnEAvk,118,276268,244507,31761,3.7,18.1,When Does [their character] Become a Saw?
+MC-S2,ArtikAnimates,S,FXG49CEOoAk,145,522776,491455,31321,7.0,34.2,[their character] 0% vs 100% Soft Body Simulation (Christmas)
+MC-S2,3D Animation Blender,S,Od24yZkbaDI,49,164925,110032,54893,7.8,0.3,Neutron Star vs Every Size Steve! (Tiny to Colossal)
+MC-S2,Voxelizer,S,z3tiwkq1ZAI,27,62774,,,0.2,67.4,1 to 30000 Swords VS Giant Zombie
+MC-S2,CuBerry Gaming,S,27MAy5o-0JI,15,134143,,,0.7,4.8,Which Meme Planet Will Destroy Giant [creator]?
+MC-S2,CuBerry Gaming,S,XGqThy3Rw9U,38,176596,83990,92606,0.9,6.4,How Many Shovels Will Destroy Giant Steve?
+MC-S2,CuBerry Gaming,S,5hdF0gJlB40,64,140667,98320,42347,0.7,5.1,Which Meme Planet Will Destroy All Minecraft Mobs?
+MC-S2,CuBerry Gaming,S,FuV1SQaEp-M,189,1551239,1410500,140739,8.4,56.0,Which Meme Planet Will Destroy All Zombies?
+MC-S2,CuBerry Gaming,S,_rPPKmzbV2U,113,3160040,3143206,16834,17.0,114.1,Tiny to Colossal [creator] VS Meme Planets
+MC-S2,TeardownTown,S,qtdPx3pKWns,16,90959,,,0.7,1.2,How many Meme Planets will Destroy Giant Steve???
+MC-S1,Mochi & Pals,S,vqRZyfmPN-Y,73,478494,470186,8308,9.8,52.6,Who can build the best house in 10 seconds?
+MC-S1,Mochi & Pals,S,4ZxWESlZQs4,132,293939,279096,14843,6.0,32.3,Who can build the best SECRET BASE?
+MC-S1,HamsterWorker - Minecraft,S,E1vjMEuSvzE,44,90215,46466,43749,0.5,0.9,[film IP] BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,xP2jCyIl2oI,184,272107,235145,36962,2.1,2.6,[fast-food brand] BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,HamsterWorker - Minecraft,S,9KG0Qva18_0,473,2491999,2457291,34708,19.0,24.2,BURGER BUILD BATTLE - Noob vs Pro vs Hacker vs God
+MC-S1,Mega Cascade,S,MNxc0cslWDo,20,61033,,,2.0,9.6,Which Hole Is REAL? Can You Get 5/5? Minecraft Christmas Dropper
+MC-S1,Mega Cascade,S,NsLMKGNkq18,36,59994,,,2.0,9.5,The Floor Is a Giant CREEPER! Who Reaches the Eyes? Minecraft Color Clutch
+MC-S1,Mega Cascade,S,z06SHGFnxR0,47,115664,69074,46590,3.8,18.3,Left or Right? Which Mob Crosses the Lava? Minecraft Glass Bridge
+MC-S1,Mega Cascade,S,pu7MloXttG8,55,232797,199772,33025,7.7,36.8,10 Mobs 1 Safe Color... Who Survives? Minecraft Color Clutch
+MC-S1,Yam Technology,S,9KjIgDtLf6Q,21,367684,,,8.2,2.8,Only One Steve Fits In The Chest!
+MC-S1,Yam Technology,S,jaG902i7vHY,29,45688,,,0.7,0.3,Which Steve Makes It Into The Box?
+MC-S1,Yam Technology,S,K0Qcbh1gz-c,92,478190,461669,16521,10.6,3.7,Which Steve Fits On The Chair?
+MC-S1,Yam Technology,S,M9LTAVaI5YY,101,394255,373406,20849,8.8,3.0,Which Steve Fits Through The Gap?
+MC-S1,Yam Technology,S,kIR0X1bFewI,125,751320,746879,4441,16.7,5.7,Which Steve Fits On The Bed?
+MC-L1,McDoubleAA,L,Hy4FJlMQFbY,138,222785,191043,31742,0.5,2.6,I Collected EVERY Item in Minecraft Hardcore
+MC-L1,Tomatikk,L,FPwJJ3wSxVk,491,897039,874204,22835,3.4,9.7,100 DAYS AT AN ABANDONED GAS STATION IN INFINITE CORN IN MINECRAFT
+MC-L1,Forge Labs,L,vjpC417t0Xo,117,2217931,2005499,212432,0.6,0.4,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,aCookieGod,L,hLofeuhaO2s,144,574988,543759,31229,0.5,0.1,Minecraft But Health = Mob Size
+MC-L1,aCookieGod,L,Q2yOBzD7QqY,521,1269310,1246737,22573,1.3,0.2,I Survived 10 000 Days in Minecraft Hardcore [FULL MOVIE]
+MC-L1,disruptive builds,L,SANhjWzFcGY,72,225427,157131,68296,0.7,,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,unsorted guy,L,9dHOt0YicFo,305,262113,256447,5666,0.9,,Surviving Alaska Wilderness in ULTRA REALISTIC Hardcore Minecraft
