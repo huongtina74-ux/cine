@@ -1,0 +1,27 @@
+# OBSERVED 2026-12-25 ~11:50-11:53 UTC: 10 public YouTube search pages (filter 'this week', same-origin fetch in built-in browser; Shorts carry no view count in page data -> only regular videos with >=150K listed here) + 3 RSS + 2 About pages for candidates. No API, no Algrow. views/age as shown by YouTube (vi-VN). Third-party characters/IP in titles -> [placeholder].
+kind,query_or_channel,video_or_channel_id,channel,views,age,length,title_or_fact
+search,minecraft 100 days full movie,23hWF-AlHEQ,Carvs,646652,1 d,1:04:36,I Survived 100 Days But Walking Generates My World
+search,minecraft 100 days full movie,N-SVYMiXjFU,Doobly,1186355,3 d,37:21,I Survived 100 Days as [third-party character] in Hardcore Minecraft
+search,minecraft 100 days full movie,pndiMImMBy8,Ryguy v2,770625,6 d,1:18:09,I Survived 100 Days as a MANTIS SHRIMP in Minecraft!
+search,minecraft 100 days full movie,PKeIQbFH0Ko,Salt,729798,3 d,1:51:16,Minecraft Mob Cards: THE MOVIE
+search,minecraft 100 days full movie,8jfHINVkkUQ,Protagnst,328339,4 d,2:57:32,Is Minecraft's Best ARG Horror Mod Survivable?
+search,minecraft 100 days full movie,8Bii299qBsY,ShadowMech,309435,4 d,3:59:31,100 Days Stranded in a HAUNTED HOLIDAY in Minecraft Hardcore
+search,minecraft survival movie,0LKR3PuO3NQ,Evbo,3148711,4 d,32:01,Minecraft but I survive in MONEY CIVILIZATION
+search,minecraft survival movie,4Cy0VldkKxw,GupMC,539332,5 d,1:22:59,Minecraft Infinity Skyblock: THE MOVIE
+search,minecraft zombie apocalypse full movie,TeKBoE_m5dk,LegitExplainer,393540,5 d,22:03,60 Days Living on a Train That Can Never Stop in a Zombie Apocalypse
+search,minecraft zombie apocalypse full movie,3uUN3hr9Tb8,Andjobe,255919,5 d,6:31,Zombie Outbreak: Trapped on the Highway
+search,minecraft horror mod,Q89F7RK0JEk,Vivilly,460622,5 d,28:58,Minecraft's MANNEQUIN Horror Mod is TERRIFYING...
+search,minecraft horror mod,f2-C_Opev6k,Daiazone,434443,4 d,41:01,Revisiting Minecraft's Best Horror Mod
+search,minecraft horror mod,NtazhYPxOtw,CaylusCraft,264169,6 d,17:17,This Mod Only Had 100 Downloads.. (WTF)
+search,minecraft horror mod,bukg3UK7m88,Chiefxd,210172,5 d,46:20,Minecraft's NEW Jurassic Horror Mod is TERRIFYING...
+search,minecraft physics simulation,rtC1eam5PKY,Kawaken 3DCG,949331,6 d,8:22,Oddly Satisfying 3D Physics Simulations & ASMR (long compilation)
+search,minecraft satisfying,RcZRo30PFjU,Dash,246481,4 d,15:09,Squishy Butter Chunk Battle in Minecraft!
+search,how to build 3d animation shorts,FSk3KLO10a0,SOME TIP,457523,4 d,0:10,Why Are Cover Blocks Used in Footings? | 3D Animation
+search-short-titles,who can minecraft,,(one LEGO Minecraft channel),,this week,,"5 Shorts 'LEGO Minecraft: Who Can Hide in the [Gift Box/Safe/Dumpster/Locker/Closet]?!' (no view counts in page)"
+search-short-titles,minecraft horror,,,,this week,,"'THE STATUE MOVES WHEN YOU BLINK!' / 'In This Village, Sleeping Is Illegal' / '(Full Video Now On YT)' teasers (no view counts)"
+search-short-titles,minecraft satisfying,,,,this week,,"'Building Alex at Every Viscosity', 'Villager At Every Viscosity', 'Building Minecraft Steve With Different Physics' (no view counts)"
+rss,Its Built Different,UCWmLxJGKqO-PS4McEBT7S2A,,,,,"Supports Off 2,202,056 (+408K/24h); Pyramid Door 1,476,424 (+246K); Woodworking scarf seams 703,123; newest 3 Shorts 3.2K/3.2K/79K"
+about,Its Built Different,UCWmLxJGKqO-PS4McEBT7S2A,@ItsBuiltDifferent12,,,,"joined 2023-03-10; 7.88K subs; 25 videos; 5.21M channel views -> old channel, not rule B; 13/15 latest titles = #3danimation engineering/3D-printing Shorts (thumbnails not viewed)"
+rss,SOME TIP,UCgLZM2b0MSSAMNT1QbpnTuw,,,,,"'How Does a Motorcycle Engine Work? | 3D Animation' 780,255 at 6.2 d; 'Why Are Cover Blocks Used in Footings?' 457,636 at 4.2 d; 'Staircase Wiring Two Way Switch' 347,651; Shorts median ~20K"
+about,SOME TIP,UCgLZM2b0MSSAMNT1QbpnTuw,@Sometip,,,,"joined 2019-07-12; 21.5K subs; 275 videos; 34.2M views -> old channel, not rule B; 15/15 latest titles 'How Does X Work / Why Are X Used | 3D Animation' (thumbnails not viewed)"
+rss,TOONIX 3D,UCpGwaKp8zgBegZKQvhgGFww,,,,,"created 2026-12-17; 'How to Build a Bridge Over a River' 370,247 (+38K/24h); all other 11 uploads 47-10,770 -> 0/2 Shorts >=1M, not rule B"
