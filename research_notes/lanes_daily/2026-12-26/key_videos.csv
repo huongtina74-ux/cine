@@ -1,0 +1,48 @@
+# OBSERVED 2026-12-26 ~11:50 UTC (18:50 VN): public YouTube channel RSS (newest 15 uploads, exact views) via built-in browser same-origin fetch, 12/64 watchlist channels only (page budget: first 64 RSS requests went to about.youtube after a redirect and returned 404 - counted against the 80-load budget). views_1225 = 2026-12-25 RSS (~11:49 UTC) => delta_24h is a true ~24 h delta. x_median = views / median of same-format uploads in the feed (incl. itself). API path unavailable (Blender MCP localhost:9876 refused). Third-party characters in titles -> [placeholder].
+lane,channel,fmt,video_id,age_h,views_1226,views_1225,delta_24h,x_median,title
+X-S1,The Building Box,S,hVFO8i8eWDM,63,5031417,4591640,439777,28.4,How A Hole In Your Backyard Becomes A Shark Lagoon You Can Sit Inside..
+X-S1,The Building Box,S,QVEctDyeNF0,138,3467389,3289067,178322,19.6,How A Shark Reef Becomes A Lazy River..
+X-S1,The Building Box,S,DjnuxfggJP0,128,2048138,1822805,225333,11.6,How Your Lazy Friend Creates A Lazy River In Your Backyard..
+X-S1,The Building Box,S,em9bqaPM3TU,159,1858792,1693617,165175,10.5,How A Hole In Your Backyard Becomes A Volcano..
+X-S1,The Building Box,S,EG77cygy2iA,42,385348,287572,97776,2.2,How A Lazy Morning Becomes A Waterslide From Your Bedroom Through Your House..
+X-S1,The Building Box,S,j6dHzC6XLVw,34,135478,,,0.8,How A Patch Of Snow In Your Backyard Becomes A Ski Track Into An Oasis..
+X-S1,The Building Box,S,50ZF2Toa8ZY,39,66516,,,0.4,How A Bad Pass Becomes A Waterpark Beneath A Football Field In Your Backyard..
+X-S1,Mildly Elsewhere,S,WyHxdKOqH_k,33,1302047,279381,1022666,12.2,"You Can Swim in Sand, Until Someone Makes Toast"
+X-S1,Mildly Elsewhere,S,TNg3ZsJPTAA,69,1468433,1133093,335340,13.7,He Buried His Brand-New Truck to Save It From a Wildfire
+X-S1,Mildly Elsewhere,S,q52l-dW1U8w,39,252549,,,2.4,He Put His Whole House on an Elevator to Hide It From a Tornado
+X-S1,Mildly Elsewhere,S,N6FUqbCpE0c,43,251206,,,2.3,He Drained a Whole Lake to Catch One Fish
+X-S1,Mildly Elsewhere,S,AucUceNDVso,21,163803,,,1.5,"He Ran Off a Mountain on a Hang Glider, and Nobody Clipped Him On"
+X-S1,Mildly Elsewhere,S,Ck65_scHRGY,65,181805,150287,31518,1.7,The Cargo Ship That Hit a Shopping Mall
+X-S1,Its Built Different,S,saWpNrzqsDE,179,2402434,2202056,200378,43.6,Why You Should Turn 3D Printer Supports Off (And Use Tiny Teeth Instead)
+X-S1,Its Built Different,S,Py7cAnq-pe8,106,1809042,1476424,332618,32.8,What Robots Found Behind the Great Pyramid's Secret Door
+X-S1,Its Built Different,S,qh9rIVboKts,136,803997,,,14.6,The Woodworking Trick That Erases 3D Printing's Ugliest Flaw (Scarf Seams)
+X-S1,Its Built Different,S,m-qyIiuuemU,42,50320,,,0.9,The Tiny White Specks That Help Roman Concrete Heal
+X-S1,SOME TIP,S,QpG58EpzVsg,24,887404,,,25.8,Concrete Vibration Explained | No vs Proper vs Over Vibration | 3D Animation
+X-S1,SOME TIP,S,FSk3KLO10a0,124,488989,457636,31353,14.2,Why Are Cover Blocks Used in Footings? | 3D Animation
+X-S1,SOME TIP,S,0THHFSRiJzM,33,69783,,,2.0,Why Are Cover Blocks Important in RCC Beams? | 3D Animation
+X-S1,SOME TIP,S,TXOHUtVb-gE,28,58983,,,1.7,How Does a Handbrake Work? | 3D Animation
+MC-S1,Yam Technology,S,9KjIgDtLf6Q,69,626324,596316,30008,12.7,Only One Steve Fits In The Chest!
+MC-S1,Yam Technology,S,M9LTAVaI5YY,149,513561,429122,84439,10.4,Which Steve Fits Through The Gap?
+MC-S1,Yam Technology,S,VMhJb6jRkec,41,73789,,,1.5,Which Steve Will Jump Across?
+MC-S1,Yam Technology,S,n4RjxhF5vxQ,19,47535,,,1.0,Which Steve Can Stop the Treadmill?
+MC-S1,Yam Technology,S,XxyA075Ro20,29,29767,,,0.6,Who Fits On The Bed?
+MC-S1,Mega Cascade,S,pu7MloXttG8,103,257985,255848,2137,10.2,"10 Mobs, 1 Safe Color... Who Survives?"
+MC-S1,Mega Cascade,S,z06SHGFnxR0,95,136817,132987,3830,5.4,Left or Right? Which Mob Crosses the Lava? Glass Bridge
+MC-S1,Mega Cascade,S,MNxc0cslWDo,68,112109,109205,2904,4.5,Which Hole Is REAL? Can You Get 5/5? Christmas Dropper
+MC-S1,Mega Cascade,S,ojrocfbrdS4,35,33269,,,1.3,Who Can Stop the CHEATING Snowman?! Color Clutch
+MC-S1,Mega Cascade,S,DuavXvsE33U,11,21580,,,0.9,Every Color I Say FALLS... What If I Say BLUE?
+MC-S2,ArtikAnimates,S,3VASzqDizkU,143,2003358,1939781,63577,27.5,Can Any Wheel Climb Stairs Without Spilling [mascot]?
+MC-S2,ArtikAnimates,S,FXG49CEOoAk,193,598678,577183,21495,8.2,[mascot] 0% vs 100% Soft Body Simulation (Glass Ornament / Snowman / Gingerbread)
+MC-S2,ArtikAnimates,S,t1S0xWe4Msw,96,196303,191715,4588,2.7,Can a Square Wheel Roll Without Spilling [mascot]?
+MC-S2,Voxelizer,S,B-5qr1WePyg,19,54156,,,0.2,10000 Villagers VS Giant Steve!
+MC-S2,Voxelizer,S,qND-qAtcKmY,218,1519729,1516962,2767,6.2,How many Mini Steves will destroy Giant Zombie?
+MC-S2,Voxelizer,S,D933M-WfOGo,122,665100,662289,2811,2.7,Tiny to Colossal Zombie VS Planets
+MC-S2,3D Animation Blender,S,Od24yZkbaDI,97,213166,192864,20302,13.0,Neutron Star vs Every Size Steve! (Tiny to Colossal)
+MC-S2,3D Animation Blender,S,gH6ENQobLVw,22,12634,,,0.8,Small to Big Saturn vs 100 Steves!
+MC-L2,Swayle,L,e2pXm6kVTzs,36,272524,144629,127895,0.4,I Found Something WORSE Than the Sea Eater...
+MC-L2,Swayle,L,UpzAMxKijhA,84,710542,623748,86794,1.1,Minecraft's Sea Eater Mod Is TERRIFYING...
+MC-L2,Swayle,L,bxPfuyDnyfI,27,46301,,,0.1,I Should've Kept My Eyes Closed on Christmas Eve..
+MC-L2,Swayle,L,Ng6qoVYVtKQ,255,1162720,1141672,21048,1.9,I Can't Believe This Horror Mod Actually Exists...
+MC-L1,Forge Labs,L,vjpC417t0Xo,165,2520989,2375443,145546,0.7,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,Nobody Gets In,S,0hrOHNvMjuE,282,240907,240635,272,7.4,He's Hiding From Zombies in Face Paint. Then It Rains.
+MC-L1,Nobody Gets In,S,fUO-RKHzk-8,44,5002,,,0.2,Which Kid Gets Out of the Zombie School?

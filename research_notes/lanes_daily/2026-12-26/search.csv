@@ -1,0 +1,27 @@
+# OBSERVED 2026-12-26 ~11:49-11:51 UTC: 2 public YouTube search pages (filter 'this week'; built-in browser). Views/age as shown by YouTube vi-VN. No API, no Algrow. Third-party IP in titles -> [placeholder]. Channel ages NOT verified this round (no About loads left).
+kind,query,video_id,channel,views,age,length,title
+search,minecraft 100 days,23hWF-AlHEQ,Carvs,933145,2 d,1:04:36,I Survived 100 Days But Walking Generates My World
+search,minecraft 100 days,vjpC417t0Xo,Forge Labs,2521475,6 d,3:46:21,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+search,minecraft 100 days,GYRyjjoB_TM,Bionic,888091,5 d,1:04:42,I Survived 100 Days on a [third-party IP] SMP!
+search,minecraft 100 days,OJ6gJBoKT2s,Luke TheNotable,513996,1 d,1:15:01,100 Days - [Just Tors]
+search,minecraft 100 days,8Bii299qBsY,ShadowMech,326193,5 d,3:59:31,100 Days Stranded in a HAUNTED HOLIDAY in Minecraft Hardcore
+search,minecraft 100 days,SANhjWzFcGY,disruptive builds,317780,4 d,1:05:43,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+search,minecraft 100 days,9fyhSkYJDE8,Mozi,185266,5 d,48:55,I Built The BEST Farms In Minecraft Hardcore!
+search,minecraft 100 days,w5t1lBbzUzU,Tomatikk,139322,2 d,57:18,100 DAYS IN AN ABANDONED BARREL AT THE BOTTOM OF THE OCEAN IN MINECRAFT
+search,minecraft 100 days,REXZCMr-Vj8,Eclipse Craft,111245,6 d,3:18:29,Surviving 100 Days In The FOREST In Minecraft Hardcore
+search,minecraft 100 days,l8AGKtQzrJ0,Chiefxd,108932,2 d,3:59:14,I Spent 100 Days Conquering Every Minecraft Horror Mod AGAIN
+search,minecraft 100 days,3JL9WQHP9tc,IsKevin,91280,6 d,3:59:59,We Survived 100 Days of DUO Frozen Zombie Apocalypse in Minecraft
+search,minecraft 100 days,SxlTtvD9Yq8,Phantom,85836,6 d,2:43:38,I Survived 100 Days in [modpack] as a MALEVOLENT Titan..
+search,minecraft 100 days,ykmfaabMSG8,KnightMC,53455,2 d,2:55:43,I Survived 100 Days Building a WINTER WONDERLAND In Hardcore Minecraft
+search,minecraft horror mod,Q89F7RK0JEk,Vivilly,494513,6 d,28:58,Minecraft's MANNEQUIN Horror Mod is TERRIFYING...
+search,minecraft horror mod,hDKJwf3sjBY,Vivilly,148213,16 h,39:59,Minecraft's Far Lands Horror Mod is TERRIFYING...
+search,minecraft horror mod,UpzAMxKijhA,Swayle,710542,3 d,35:02,Minecraft's Sea Eater Mod Is TERRIFYING...
+search,minecraft horror mod,f2-C_Opev6k,Daiazone,462119,5 d,41:01,Revisiting Minecraft's Best Horror Mod
+search,minecraft horror mod,8jfHINVkkUQ,Protagnst,359885,5 d,2:57:32,Can I Survive Minecraft's Scariest Mod?
+search,minecraft horror mod,bukg3UK7m88,Chiefxd,221485,6 d,46:20,Minecraft's NEW Jurassic Horror Mod is TERRIFYING...
+search,minecraft horror mod,2fp3nWqzprY,TrainerDario,135044,3 d,32:19,They Added Giant Insects To Minecraft And Its Terrifying...
+search,minecraft horror mod,1Sza2j28EJE,Tom,88240,2 d,1:23:59,"Minecraft, But Horror Mods Drop MODDED Christmas Items"
+search,minecraft horror mod,blPOsBzRa_4,Burps,45409,2 d,28:22,I Hunt Every CHRISTMAS Horror Mod..
+search,minecraft horror mod,oNZu2OzFGYM,Evident,37729,12 h,31:55,The Most TERRIFYING Horror Mod on Minecraft Bedrock...
+search,minecraft horror mod,LCb8_IxsBwA,Swaylemc,36136,3 d,1:21:58,This NEW UFO Horror Mod is DISTURBING... (FULL MOVIE)
+search,minecraft horror mod,yoB8nlpvPIQ,Jemario,32844,1 d,8:37,this horror mod wishes you a merry christmas
