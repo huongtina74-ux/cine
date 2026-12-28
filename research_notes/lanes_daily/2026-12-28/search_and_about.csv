@@ -1,0 +1,28 @@
+# OBSERVED 2026-12-28 ~15:30-15:45 UTC: YouTube search pages filter 'this week' (sp=EgIIAw%3D%3D) parsed from ytInitialData; Shorts results show no view count. About pages via /channel/<id>/about (joinedDateText). No 403/429/CAPTCHA.
+kind,query_or_channel,video_or_channel_id,channel,views,age,length,title_or_info
+search,minecraft 100 days,23hWF-AlHEQ,Carvs,1345310,5 d,1:04:36,I Survived 100 Days But Walking Generates My World
+search,minecraft 100 days,OJ6gJBoKT2s,Luke TheNotable,654762,3 d,1:15:01,100 Days - [Just Tors]
+search,minecraft 100 days,SANhjWzFcGY,disruptive builds,398641,7 d,1:05:43,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+search,minecraft 100 days,8Bii299qBsY,ShadowMech,351014,7 d,3:59:31,100 Days Stranded in a HAUNTED HOLIDAY in Minecraft Hardcore
+search,minecraft 100 days,w5t1lBbzUzU,Tomatikk,215477,4 d,57:18,100 Days in an Abandoned Barrel at the Bottom of the Ocean
+search,minecraft 100 days,J85SlC_csrI,SunnySev,126863,5 d,1:08:39,I survived 200 Days in a DRAGON World
+search,minecraft 100 days,gx8DzDzCrqo,Desesko,99141,2 d,1:38:59,I Survived 100 Days UNDERGROUND in Hardcore Minecraft
+search,minecraft horror mod,DLvEgCaiKcw,Mob +,829983,3 d,28:50,You Shouldn't Have Repaired Him...
+search,minecraft horror mod,UpzAMxKijhA,Swayle,858423,5 d,35:02,Minecraft's Sea Eater Mod Is TERRIFYING...
+search,minecraft horror mod,hDKJwf3sjBY,Vivilly,336742,2 d,39:59,Minecraft's Far Lands Horror Mod is TERRIFYING...
+search,minecraft horror mod,2fp3nWqzprY,TrainerDario,166332,6 d,32:19,They Added Giant Insects To Minecraft And Its Terrifying...
+search,minecraft horror mod,DrdB4xPAFS0,MadMello,112990,6 d,38:07,This Minecraft Horror Mod Kills ALL Slop Mods
+search,minecraft zombie apocalypse full movie,GkyPoIJCmfQ,Cubus Maximus,179030,7 d,1:05:31,[mod] INVASION FULL MOVIE - Zombie Army Vs Pillager Army
+search,how it works 3d animation,Q8xsSCoYxaU,Kungi,186890,2 d,3:14,How a Steam Train works - 3D Animation
+search,minecraft physics simulation,xgTlstfFU68,KINETROVA,272006,4 d,8:23,Insanely Satisfying Minecraft 3D Physics Simulations 4K 60FPS
+search,minecraft satisfying blender,mlCE5-sAVNw,,,,S,Building Minecraft Steve at Every Viscosity (0% to 100%)
+search,minecraft satisfying blender,U6XTShm5wJY,,,,S,Liquid Steve vs Falling Cube: 0.1% to 100% Viscosity
+search,minecraft satisfying blender,-X0thiJRGPs,,,,S,Minecraft Glass Blanket Cloth Simulation (1 vs 4096 Faces)
+search,minecraft physics simulation,LDI5P4_Ymkg,,,,S,Minecraft Crafting Table Physics: 1 vs 4096 Faces
+search,minecraft physics simulation,hL-pCodsczg,,,,S,Minecraft Sand Physics - 1 vs 262144 Pieces
+search,no vs proper vs over 3d animation,,,,,,no matching copycat in this-week results (1 unrelated hit)
+search,who can minecraft shorts,,,,,,20 Shorts meme results; no view counts; no clear 'Who can' winner
+about,Carvs,UCOVTTjN8BndrmcamYQ8MWxg,Carvs,,joined 2021-04-07,,3.99M subs; 411 videos - NOT rule B
+about,Luke TheNotable,UC9FkeEFIGd9FXRfxpTltXYA,Luke TheNotable,,joined 2008-11-02,,4.86M subs; 627 videos - NOT rule B
+about,Vivilly,UC6Wl77tvLJCAZDlzq2CWJhg,Vivilly,,joined 2021-03-15,,1.93M subs; 1501 videos - NOT rule B
+about,Mob +,UCcp5LD_0FxJhTJvhZR9n_zQ,Mob +,,joined 2022-08-19,,885K subs; 117 videos; Canada - NOT rule B; lane not verified

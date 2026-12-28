@@ -1,0 +1,66 @@
+# OBSERVED 2026-12-28 ~15:40 UTC (22:40 VN): public YouTube channel RSS (feeds/videos.xml, newest 15 uploads, exact views) via built-in browser same-origin fetch, 64/64 watchlist channels HTTP 200 (no 403/429/CAPTCHA). Note: first parse attempt failed in-browser (TrustedHTML), the 64 responses were then re-read from the browser cache (cache:'only-if-cached', no extra network requests). API path unavailable (Blender MCP localhost:9876 refused). Page loads this run: 77/80 (1 search page + 1 RSS test + 64 RSS + 7 search + 4 About). median = median of same-format uploads in the feed (incl. itself); newest_d = age of newest upload in days.
+lane,channel,n_shorts,median_shorts,n_long,median_long,newest_d
+explainer3d_shorts,Zack D. Films,15,2372106,0,0,0.1
+explainer3d_shorts,Tekto Explains,15,19352,0,0,0.9
+explainer3d_shorts,Robots Taught Me,12,1076,3,45,28.1
+explainer3d_shorts,Stumblework Studios,15,35173,0,0,24.2
+explainer3d_shorts,Bureau of Odd Things,14,2095,1,371,17.9
+explainer3d_shorts,Fault Lines Official,10,60.5,5,83,0.0
+explainer3d_shorts,Rewynd3D,3,824,12,886,0.1
+explainer3d_shorts,TALEYE,1,454,14,237.5,7.0
+explainer3d_shorts,The Cross Section,13,6009,2,120,0.1
+explainer3d_shorts,Exploded Works,0,0,15,205166,3.1
+explainer3d_shorts,Keelprint,13,1208,2,100,1.7
+explainer3d_shorts,The Farm Blueprint,0,0,15,1943,0.1
+explainer3d_shorts,Deconstructed,0,0,15,1347134,25.1
+explainer3d_shorts,Mildly Elsewhere,15,375993,0,0,0.1
+explainer3d_shorts,The Building Box,15,131938,0,0,0.4
+explainer3d_shorts,Its Built Different,15,121312,0,0,0.7
+explainer3d_shorts,SOME TIP,15,36246,0,0,0.1
+mc_original_horror,Syllo,4,46831.5,11,182779,0.6
+mc_original_horror,Nefloq,0,0,15,88447,3.9
+mc_original_horror,ENFINITY,0,0,15,16996,8.0
+mc_original_horror,Jemario,0,0,15,102753,0.1
+mc_original_horror,Dooy,0,0,15,28822,1.8
+mc_original_horror,eskrr,6,1251,9,7086,13.0
+mc_original_horror,Novorions,0,0,15,20985,2.9
+mc_original_horror,Zachobuilds,2,111145,13,3563243,22.7
+mc_original_horror,al1,3,80419,12,1332437,22.2
+mc_original_horror,Swayle,0,0,15,639404,1.4
+mc_original_horror,Covey,6,143990,9,305336,12.0
+mc_original_horror,Daniel Krafft,0,0,15,1064358,15.2
+mc_shorts_physics,Gargamel Land,15,80275,0,0,0.1
+mc_shorts_physics,VOXCRASH,11,32811,4,47859,0.2
+mc_shorts_physics,Blendverse 3D,12,182261.5,3,64797,1.3
+mc_shorts_physics,Windie 3D,14,115207,1,176680,2.7
+mc_shorts_physics,Craft Lab3D,14,137600,1,28317,0.3
+mc_shorts_physics,ArtikAnimates,15,59964,0,0,1.1
+mc_shorts_physics,Squishy 3D,15,4506,0,0,36.0
+mc_shorts_physics,Ender,15,59534,0,0,18.9
+mc_shorts_physics,3D Animation Blender,15,14764,0,0,0.2
+mc_shorts_physics,Voxelizer,15,250377,0,0,0.3
+mc_shorts_physics,CuBerry Gaming,15,200235,0,0,1.0
+mc_shorts_physics,TeardownTown,15,179413,0,0,0.2
+mc_shorts_physics,Robinson Animations,15,34836,0,0,11.7
+mc_shorts_whocan,Mochi & Pals,12,41743,3,1142,0.2
+mc_shorts_whocan,Cube Clash,14,5747,1,308,2.7
+mc_shorts_whocan,HamsterWorker - Minecraft,14,232598.5,1,5384,2.9
+mc_shorts_whocan,Mega Cascade,15,23738,0,0,0.3
+mc_shorts_whocan,Yam Technology,15,74880,0,0,2.4
+mc_survival_movie,Day Zero,2,10956.5,3,792306,44.2
+mc_survival_movie,McDoubleAA,5,44726,10,391402.5,9.9
+mc_survival_movie,BlakeCraft,0,0,15,30511,10.2
+mc_survival_movie,KnightMC,0,0,15,33183,4.8
+mc_survival_movie,Kit vs The End,1,1977,14,37384.5,14.0
+mc_survival_movie,Marrow,0,0,15,3673,25.5
+mc_survival_movie,Zombie Days Diaries,0,0,11,15517,9.4
+mc_survival_movie,Tomatikk,0,0,15,285845,4.6
+mc_survival_movie,Nobody Gets In,8,33369.5,7,8041,2.0
+mc_survival_movie,Beanie Survives,1,10154,14,65952,1.9
+mc_survival_movie,Stickvival,1,1321,11,56308,1.6
+mc_survival_movie,SirCloaked,10,104262,5,1153386,9.8
+mc_survival_movie,Forge Labs,1,161132,14,3435560,9.0
+mc_survival_movie,LockDownLife,4,65430,11,652181,2.2
+mc_survival_movie,aCookieGod,12,236034.5,3,1015806,1.0
+mc_survival_movie,disruptive builds,0,0,15,289341,0.2
+mc_survival_movie,unsorted guy,0,0,15,282980,5.0
