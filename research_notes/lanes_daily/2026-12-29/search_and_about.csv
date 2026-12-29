@@ -1,0 +1,25 @@
+# OBSERVED 2026-12-29 ~11:40-11:55 UTC: YouTube search pages filter 'this week' (sp=EgIIAw%3D%3D) parsed from ytInitialData; Shorts results show no view count. 6 queries. About via /channel/<id>/about (joinedDateText). Mob+ lane check via its public RSS (15 newest titles). No 403/429/CAPTCHA.
+kind,query_or_channel,video_or_channel_id,channel,views,age,length,title_or_info
+search,minecraft 100 days,23hWF-AlHEQ,Carvs,1434661,5 d,1:04:36,I Survived 100 Days But Walking Generates My World
+search,minecraft 100 days,G69IbTAQc6E,MinuteTech,2037223,5 d,2:14:52,"I Hunted All 1,242 Minecraft Advancements"
+search,minecraft 100 days,N-SVYMiXjFU,Doobly,1664697,7 d,37:21,I Survived 100 Days as [third-party character] in Hardcore Minecraft! [MOVIE]
+search,minecraft 100 days,gx8DzDzCrqo,Desesko,136562,3 d,1:38:57,I Survived 100 Days UNDERGROUND in Hardcore Minecraft
+search,minecraft 100 days,l8AGKtQzrJ0,Chiefxd,166802,5 d,3:59:14,I Spent 100 Days Conquering Every Minecraft Horror Mod AGAIN
+search,minecraft 100 days,0na6tvqCic0,Quangg Replay,87638,3 d,36:19,I Survived 100 Days in Minecraft's Creepy Tall Grass Biome on Hardcore!!
+search,minecraft 100 days,w5t1lBbzUzU,Tomatikk,235951,5 d,57:18,100 DAYS IN AN ABANDONED BARREL AT THE BOTTOM OF THE OCEAN IN MINECRAFT
+search,minecraft full movie,zQ0Gb7ItUio,Mac & Ollie,190059,5 d,52:39,Minecraft DINOSAUR WARS: The Movie
+search,minecraft full movie,HIO-fMbR9kU,Buodq,149047,5 d,1:42:54,I Survived Every Dinosaur Mod in Minecraft [FULL MOVIE]
+search,minecraft full movie,aXqvZ_nDp0o,MAXIM,112782,2 d,44:40,Villagers vs EVERYTHING! (Minecraft Movie)
+search,minecraft full movie,YGbiNAA_Qbk,Dummy MC,95729,2 d,57:57,Tell Me Your Name | FULL MOVIE
+search,minecraft full movie,FowULksbrlo,Freshlol,233732,6 d,4:04:01,I Got Minecraft's God Items [FULL MOVIE]
+search,minecraft horror mod,VDFDTns-RaE,Vivilly,150297,16 h,29:24,Minecraft's MANNEQUIN Horror Mod UPDATE is DISTURBING...
+search,minecraft horror mod,hDKJwf3sjBY,Vivilly,371222,3 d,39:59,Minecraft's Far Lands Horror Mod is TERRIFYING...
+search,minecraft horror mod,UpzAMxKijhA,Swayle,902074,6 d,35:02,Minecraft's Sea Eater Mod Is TERRIFYING...
+search,minecraft horror mod,2fp3nWqzprY,TrainerDario,172062,6 d,32:19,They Added Giant Insects To Minecraft And Its Terrifying...
+search,minecraft horror mod,1Sza2j28EJE,Tom,131191,5 d,1:23:59,"Minecraft, But Horror Mods Drop MODDED Items"
+search,minecraft horror mod,R2aO8np8wKg,Puff,20285,15 h,34:57,Minecraft's Updated Tripod Horror Mod is INSANE...
+search,who can minecraft shorts,(25 Shorts),various,,,S,"no view counts on page; titles: '1 MILLION Players Copy EVERYTHING I Do', 'Who Do You Save? The Last One Hurts...', 'One of These 1,000,000 Players Should Be Dead', 'Which Block Saves Him?', 'He Got COPIED 5 Times... Which One Is REAL?'"
+search,minecraft 1 to 5000 vs giant,(25 Shorts),various,,,S,"no view counts; '1 to 5000 Fireballs VS Giant Zombie', '1 to 5000 Suns VS Giant Steve', '1 to 10,000 TNT vs GIANT STEVE! What's Inside Him?', 'How Many Ender Dragons Can LIFT Giant Steve?', '1 Giant vs 5,000 Tiny, but the giant keeps GROWING'"
+search,3d animation how it works shorts,(25 Shorts),various,,,S,"no view counts; 'Why Does ONE Gear Stop Everything?', 'How Does a Giant Machine Cross a Gap With No Bridge?', 'How Do You Join Cloth and Still Open It?', 'This Machine Prints a Working Engine'"
+about,Kungi,UCRK-YkGqX5J20Cc4Ueq1RfA,Kungi,,joined 2026-12-04,,"787 subs; 6 videos (all ~3 min, not Shorts); Excavator 203,745 / Steam Train 215,284 (~270x subs) -> NOT rule B (no 1M, not Shorts); added to X-S1 watchlist as 'new' (chưa đạt chuẩn B)"
+lanecheck,Mob +,UCcp5LD_0FxJhTJvhZR9n_zQ,Mob +,,,,"RSS 15 newest: streams (🔴PLAYING...), 'ThatMob PLAYS BitLife/Akinator', 'ThatMob VS ThatMob' -> variety/character channel, NOT MC-L2 horror lane; not added"
