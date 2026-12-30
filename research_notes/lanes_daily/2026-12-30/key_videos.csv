@@ -1,0 +1,86 @@
+# OBSERVED 2026-12-30 ~11:55 UTC (18:55 VN): RSS 65/65 watchlist channels + this-week search pages. views_1229 = 2026-12-29 round (~11:50 UTC) => delta is ~24 h (real 24 h growth). x_median = views / median of same-format uploads in the feed (incl. itself). Reduced set: age <=15 d and (x_median >=2 or views >=300K) plus followed videos. Third-party characters / real people in titles -> [placeholder]. Search rows: age from "N days ago" (coarse), x_median blank.
+lane,channel,fmt,video_id,age_h,views_1230,views_1229,delta_24h,x_median,title
+X-S1,Zack D. Films,S,nP2vdlUkT1g,44,7780330,4671260,3109070,3.8,Why He Cheered For Every Graduate
+X-S1,Zack D. Films,S,5TW1YfQyewM,85,4099016,,,2.0,He Pushed Ice Until It Melted
+X-S1,Zack D. Films,S,onXn6Eak0J0,68,3324339,3097520,226819,1.6,What If Every Dead Person Came Back?
+X-S1,Fault Lines Official,S,m_5BxmybzJw,135,136951,123131,13820,1620.7,When She Leaves Home: Dog vs Cat (lane drift)
+X-S1,Rewynd3D,L,tXjkAXmoJnw,94,25289,,,25.1,The TRAGIC Last Seconds of [real person] Rebuilt in 3D
+X-S1,The Cross Section,S,IT31yQc1d8I,12,73136,,,4.7,What If You Carpet-Bombed a Desert With Trees?
+X-S1,The Cross Section,S,jDyAM9pMEQI,42,86279,61342,24937,5.5,What If an Aircraft Carrier Was a Mile Long?
+X-S1,The Cross Section,S,G49o6uQRfT8,69,68995,64616,4379,4.4,What If a Mountain Was a Battery?
+X-S1,The Cross Section,S,pxGH4eQb-SE,94,446154,356244,89910,28.6,What If a Power Plant Ran on Hydrogen Bombs?
+X-S1,Exploded Works,L,OkzLRwFWHAQ,359,1961854,1888694,73160,8.8,How AI Actually Works (3D Animation)
+X-S1,Exploded Works,L,VYS7lEbBwZY,23,18042,,,0.1,How Bluetooth Actually Works (3D Animation)
+X-S1,Mildly Elsewhere,S,hEZZRJ9aPKg,16,669898,,,1.8,"You Can Jet-Ski Through Every Back Yard on This Street, Except Gary's"
+X-S1,Mildly Elsewhere,S,Ko4xY7NNEeY,20,577647,,,1.5,He Dug a Ditch Through His Living Room and Sent the Flood Out the Back Door
+X-S1,Mildly Elsewhere,S,VWtfi86zmdQ,33,373591,,,1.0,"He's Stuck Halfway Down the Zip Line, and the Next Guy Just Let Go"
+X-S1,Mildly Elsewhere,S,_cSFf_CC0Eo,51,444134,313961,130173,1.2,"Two Couples Are in a Hot Tub, and It's Sliding Down a Ski Slope"
+X-S1,Mildly Elsewhere,S,IQYcnfz4ky8,53,1244508,1152976,91532,3.3,"He Was Burning Weeds Off a Cliff, and He Just Lit His Own Rope"
+X-S1,Mildly Elsewhere,S,KmgmI8TUhJw,55,450703,432744,17959,1.2,"He's Water-Skiing, and There's Nobody Driving the Boat"
+X-S1,Mildly Elsewhere,S,H6u375Xpmpk,56,4219046,3423221,795825,11.3,"He Fell Off a Ship in the Middle of the Pacific, and Nobody Saw Him Go"
+X-S1,Mildly Elsewhere,S,vLBJS-XEKG4,62,1405476,1254086,151390,3.8,"If You Lose This Tug of War, Your Tractor Goes in the Ravine"
+X-S1,Mildly Elsewhere,S,1zK6ZBysNP8,31,16101,,,0.0,"He's Stuck in Wet Cement, and They're Lowering a House on Him"
+X-S1,The Building Box,S,usGLUrzZXjo,53,1862808,1572607,290201,24.0,How A Sheet of Plastic In Your Backyard Becomes A Never Ending Wave Pool Around Your House
+X-S1,The Building Box,S,bJL0nN5vqTk,65,624605,609477,15128,8.0,How A Hole In Your Backyard Becomes A Waterslide Through A Shark Tank
+X-S1,The Building Box,S,dCCaxOk_XUg,62,222325,,,2.9,How A Hole In Your Backyard Becomes A Waterslide That Connects All Your Neighbor's Pools
+X-S1,The Building Box,S,xQumP2jYg0c,34,30205,,,0.4,How A Beach In Your Backyard Becomes Your Own Private Island
+X-S1,Its Built Different,S,oZUbabIfyB4,13,168591,,,2.5,They Demolished the Wrong House
+X-S1,Its Built Different,S,VYvq3dnVf5g,86,1479697,1221876,257821,22.4,Why Road Reflectors Clean Themselves Every Time You Run Them Over
+X-S1,Its Built Different,S,m-qyIiuuemU,138,306783,,,4.6,The Tiny White Specks That Help Roman Concrete Heal
+X-S1,Its Built Different,S,Py7cAnq-pe8,202,2754442,2644807,109635,41.7,What Robots Found Behind the Great Pyramid's Secret Door
+X-S1,Its Built Different,S,qh9rIVboKts,232,904606,,,13.7,The Woodworking Trick That Erases 3D Printing's Ugliest Flaw (Scarf Seams)
+X-S1,SOME TIP,S,zNMVPGqsrBA,33,85404,,,2.3,Chainsaw Working Principle | How Does a Chainsaw Work? | 3D Animation
+X-S1,SOME TIP,S,GFMnQbQMyw8,72,1424717,1412601,12116,38.9,Water Cement Ratio in Concrete | Less vs Proper vs Excess Water | 3D Animation
+X-S1,SOME TIP,S,ku1DyDUzFSg,100,386634,362681,23953,10.5,"Goodbye 2026, Welcome 2027 | Emotional 3D Animation"
+X-S1,SOME TIP,S,QpG58EpzVsg,120,1484051,1431575,52476,40.5,Concrete Vibration Explained | No vs Proper vs Over Vibration | 3D Animation
+X-S1,Kungi,L,6jxHj5EDGCU,81,243189,203745,39444,3.9,How an Excavator Works | 3D Animation
+X-S1,Kungi,L,Q8xsSCoYxaU,105,244644,215284,29360,3.9,How a Steam Train works 3D Animation
+X-S1,Kungi,L,_VHcgDXl9QE,28,62691,,,1.0,How a Bus Works
+X-S1,Kungi,L,GlocxtJKUew,11,16155,,,0.3,How a Submarine Works
+MC-L2,Syllo,L,EAHOgYogZiw,59,244797,,,1.3,Something is Knocking at Night...
+MC-L2,Dooy,L,Hfv02cKWrx8,88,175302,119809,55493,5.9,"Minecraft, But Everything I Touch Turns To [toy brand]"
+MC-L2,Swayle,L,UpzAMxKijhA,180,939327,901904,37423,1.4,Minecraft's Sea Eater Mod Is TERRIFYING...
+MC-L2,Swayle,L,e2pXm6kVTzs,132,441337,411010,30327,0.7,I Found Something WORSE Than the Sea Eater...
+MC-L2,Swayle,L,49da7EybMsQ,77,73283,,,0.1,I STILL Can't Believe This Horror Mod Exists...
+MC-L2,Covey,S,4AgP719pNXs,331,1155203,1122064,33139,8.0,Full video
+MC-S2,Gargamel Land,S,OiVuga-8c18,91,535546,519266,16280,6.4,He Got an F… Then Grandma Opened Mom's Old School Box
+MC-S2,Gargamel Land,S,MUI2PkqoD1M,121,389063,383057,6006,4.7,Mom Thought It Was Trash… She Never Saw the Other Side
+MC-S2,TeardownTown,S,M93rSRrCajM,23,1055199,,,4.7,1 to 5000 Dripstones VS Giant Steve!
+MC-S2,TeardownTown,S,kadA_pr1Csc,64,2033117,1833654,199463,9.0,1 to 5000 [film weapon] VS Giant Steve!
+MC-S2,TeardownTown,S,0By2MJ__td8,89,2280679,1718751,561928,10.1,1 to 5000 Saws VS Giant Steve
+MC-S2,TeardownTown,S,n7QzKPBYuss,137,741536,590083,151453,3.3,Which Helmet Will Survive a Giant [film weapon]?
+MC-S2,CuBerry Gaming,S,CafWKl0luzA,12,744001,,,3.4,Which Sun Will Destroy All Zombie?
+MC-S2,Voxelizer,S,Fo9pYrDs2PE,52,600523,576797,23726,1.9,Which Planet Will Destroy ALL Zombies?
+MC-S2,Voxelizer,S,iW4nfRfK_18,24,341167,,,1.1,Which Steve Will Eat ALL Earths?
+MC-S2,Voxelizer,S,qND-qAtcKmY,314,1526755,1525853,902,4.7,How many Mini Steves will destroy Giant Zombie?
+MC-S2,ArtikAnimates,S,3VASzqDizkU,239,2108626,2093377,15249,36.5,Can Any Wheel Climb Stairs Without Spilling [3rd-party char]?
+MC-S2,ArtikAnimates,S,FXG49CEOoAk,289,624840,617161,7679,10.8,[3rd-party char] 0% vs 100% Soft Body Simulation
+MC-S2,Craft Lab3D,S,MPtNV_hnlUY,148,456119,434714,21405,3.2,Minecraft's Most Dangerous Factory
+MC-S2,VOXCRASH,S,lLQ3ZyULa-8,144,132426,131506,920,4.0,1 Bee -> 27 Bees | Minecraft Factory | Satisfying Loop
+MC-S2,3D Animation Blender,S,Od24yZkbaDI,193,230924,228947,1977,32.4,Neutron Star vs Every Size Steve!
+MC-S1,Mochi & Pals,S,vqRZyfmPN-Y,217,491237,489957,1280,12.2,Who can build the best house in 10 seconds?
+MC-S1,Mega Cascade,S,Ufk2nK12b4I,91,300478,297447,3031,13.5,They Can't See Him... Can YOU? Minecraft Color Floor
+MC-S1,Mega Cascade,S,_rhG3jM9YFE,67,203720,197433,6287,9.1,Why Does NOBODY Pick Purple?! Minecraft Color Floor
+MC-S1,Yam Technology,S,9KjIgDtLf6Q,165,658134,656123,2011,8.7,Only One Steve Fits In The Chest!
+MC-S1,Yam Technology,S,M9LTAVaI5YY,245,644570,613555,31015,8.5,Which Steve Fits Through The Gap?
+MC-S1,Yam Technology,S,n4RjxhF5vxQ,115,159629,,,2.1,Which Steve Can Stop the Treadmill?
+MC-S1,Cube Clash,S,R05Qwtkc_YM,254,25127,,,4.4,NOOB vs PRO: Who Survives THE FLOOR IS LAVA?!
+MC-L1,Forge Labs,L,vjpC417t0Xo,261,3023589,2923660,99929,0.9,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,disruptive builds,L,SANhjWzFcGY,216,455278,429721,25557,1.6,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,disruptive builds,L,bqusZJshuLM,48,115938,,,0.4,Restoring an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,Tomatikk,L,w5t1lBbzUzU,155,256199,235951,20248,0.9,100 DAYS IN AN ABANDONED BARREL AT THE BOTTOM OF THE OCEAN IN MINECRAFT
+MC-L1,KnightMC,L,ykmfaabMSG8,160,87996,83964,4032,2.5,I Survived 100 Days Building a WINTER WONDERLAND In Hardcore Minecraft
+MC-L1,LockDownLife,L,CmQLlJ_zZ8g,96,172274,,,0.3,1 Achievement = 1 Ability Unlocked
+MC-L1,aCookieGod,L,hLofeuhaO2s,288,685472,,,0.7,Minecraft But Health = Mob Size
+MC-L1,(search) Carvs,L,23hWF-AlHEQ,144,1509134,1434661,74473,,I Survived 100 Days But Walking Generates My World
+MC-L1,(search) MinuteTech,L,G69IbTAQc6E,144,2167336,2037223,130113,,"I Hunted All 1,242 Minecraft Advancements"
+MC-L1,(search) Desesko,L,gx8DzDzCrqo,96,176889,136562,40327,,I Survived 100 Days UNDERGROUND in Hardcore Minecraft
+MC-L1,(search) Luke TheNotable,L,OJ6gJBoKT2s,120,725942,,,,100 Days - [Just Tors]
+MC-L1,(search) Protagnst,L,TqMmD5iqkxM,96,331996,,,,Surviving Alaska In Ultra Realistic Hardcore Minecraft
+MC-L2,(search) Vivilly,L,VDFDTns-RaE,24,216275,150297,65978,,Minecraft's MANNEQUIN Horror Mod UPDATE is DISTURBING...
+MC-L2,(search) Vivilly,L,hDKJwf3sjBY,96,403611,371222,32389,,Minecraft's Far Lands Horror Mod is TERRIFYING...
+MC-L2,(search) mickwire,L,Z_L-YEQT-Ys,48,109748,,,,generational horror mod
+MC-L2,(search) kihec,L,RYNrAd-AHu4,48,66909,,,,We Added TOO MANY Horror Mods To Minecraft ONEBLOCK... [FULL MOVIE]
+MC-L2,(search) Tom,L,1Sza2j28EJE,144,137853,131191,6662,,"Minecraft, But Horror Mods Drop MODDED Items"
+MC-L2,(search) Mob + (NOT lane),L,DLvEgCaiKcw,96,1314211,1075436,238775,,You Shouldn't Have Repaired Him...
+X-S1,(search) Demystifying Science,L,5IBRzHUJ07I,120,1137244,,,,Do We Know How Anesthesia Works Yet? (3D animation)
