@@ -1,0 +1,42 @@
+# OBSERVED 2026-12-31 ~11:55-12:05 UTC: YouTube search pages filter 'this week' (sp=EgIIAw%3D%3D), 1 loaded page + 5 same-origin fetches, parsed from ytInitialData; Shorts results show no view count. About via /channel/<id>/about (joinedDateText). 2 RSS lane checks. No 403/429/CAPTCHA.
+kind,query_or_channel,video_or_channel_id,channel,views,age,length,title_or_info
+search,minecraft 100 days,bJ039k_nNKU,jackthequilla,929964,1 d,46:05,I Survived 100 Days as [third-party dinosaur] in Minecraft!
+search,minecraft 100 days,OJ6gJBoKT2s,Luke TheNotable,749824,6 d,1:15:01,100 Days - [third-party character]
+search,minecraft 100 days,0_FlgU5GWb0,KiraMC,339529,2 d,37:01,(Vietnamese) 100-day survival recap with creator friends
+search,minecraft 100 days,sPVeBIIZLcQ,Siro Official,314794,6 d,1:43:37,(Vietnamese) 100-day survival with creator friends
+search,minecraft 100 days,_URKD4FTC80,IsKevin,216575,4 d,3:59:59,We Survived 100 Days of DUO [third-party anime] in Minecraft
+search,minecraft 100 days,gx8DzDzCrqo,Desesko,204017,5 d,1:38:57,I Survived 100 Days UNDERGROUND in Hardcore Minecraft
+search,minecraft 100 days,0na6tvqCic0,Quangg Replay,97868,5 d,36:19,I Survived 100 Days in Minecraft's Creepy Tall Grass Biome on Hardcore!!
+search,minecraft 100 days,un2kmpzTCWg,Zlember,6131,5 h,21:04,I Survived 100 Days In COLDEST ICE CAVES In Minecraft Hardcore
+search,minecraft horror mod,DLvEgCaiKcw,Mob +,1472695,5 d,28:50,You Shouldn't Have Repaired Him... (not in lane; checked 2026-12-29)
+search,minecraft horror mod,hDKJwf3sjBY,Vivilly,426686,5 d,39:59,Minecraft's Far Lands Horror Mod is TERRIFYING...
+search,minecraft horror mod,EAHOgYogZiw,Syllo,315793,3 d,17:15,Something is Taking The Villagers... (RSS title: Something is Knocking at Night...)
+search,minecraft horror mod,VDFDTns-RaE,Vivilly,241636,2 d,29:24,Minecraft's MANNEQUIN Horror Mod UPDATE is DISTURBING...
+search,minecraft horror mod,bqZcsPzTPtQ,Vrumpo +2,214702,4 d,26:03,3 Idiots Play The Real NOPE Mod In Minecraft VR...
+search,minecraft horror mod,0PK-YUvsTfI,Puff,17030,15 h,25:33,This New Horror Mod Can't be REAL..
+search,minecraft horror mod,23T2innGH5M,quisshy ai,18784,18 h,34:44,Which AI Can Create The Scariest Horror Mod?
+search,minecraft who can,qUGwnCS5kF0,King Debris,713431,4 d,8:48,How Much XP Can You Get From One Minecraft Mountain?
+search,minecraft who can,Uh3FbokDk6M,imKaiL00L,519081,2 d,25:55,Minecraft but You Can Upgrade Infinitely
+search,minecraft who can,gPAHZ1_QlvU,(Short),,,,(Vietnamese) 1 million people vs 1 Warden in Minecraft
+search,minecraft who can,gomqJAlmIEA,(Short),,,,Which One Would You Jump Into? | Minecraft
+search,minecraft who can,sPW4FYBVKEY,(Short),,,,What Can Get Past Your Minecraft Wall?
+search,minecraft teardown giant steve,_Hu3lHfzEJ8,(Short),,,,1 to 5000 Fireworks VS Giant Steve
+search,minecraft teardown giant steve,xk0Cf98mLWc,(Short),,,,1 to 20000 Swords VS Giant Steve!
+search,minecraft teardown giant steve,kLUPySR9-bU,(Short),,,,1 to 5000 Amethysts VS Giant Steve!
+search,minecraft teardown giant steve,cafHIInszEE,(Short),,,,How Many Ender Crystals Will Destroy Giant Steve?
+search,minecraft teardown giant steve,U1DnDlLLZ0I,(Short),,,,Upgrading Steve's Armor VS Giant Stonecutter!
+search,minecraft teardown giant steve,x46R1Yqad-4,(Short),,,,Can Giant Steve Survive 150 Falling Anvils?
+search,minecraft teardown giant steve,E1A2goFoVQU,(Short),,,,Minecraft GIANT STEVE vs 1000 SAWS - Can He Survive?!
+search,how it works 3d animation,5IBRzHUJ07I,Demystifying Science,1275117,6 d,12:28,Do We Know How Anesthesia Works Yet? (3D animation)
+search,how it works 3d animation,gj_hERnC7dU,Kungi,51750,2 d,3:01,How the BIGGEST SHIP Works | 3D Animation
+search,how it works 3d animation,zNGcOYvk8mE,Engines in the Wild,47887,2 d,3:15,How a Submarine Works | 3D Animation
+search,how it works 3d animation,RkSoL6bjFIU,Nejmes.creative,22648,1 d,8:03,How an Automatic Transmission Works (3D Animation)
+search,minecraft full movie,osvI6gYX6lg,LookOut3D +1,573322,2 d,1:05:33,Block Tendency (Minecraft Movie) (third-party anime arc; excluded 2026-12-30)
+search,minecraft full movie,2I7mk_q-xow,Friend,416327,5 d,1:00:02,My FIRST DAY at MAGIC HIGH: The MOVIE!
+search,minecraft full movie,aXqvZ_nDp0o,MAXIM,172143,4 d,44:40,Villagers vs EVERYTHING! (Minecraft Movie)
+search,minecraft full movie,YGbiNAA_Qbk,Dummy MC,121487,4 d,57:57,Tell Me Your Name | FULL MOVIE
+search,minecraft full movie,h4buDs87jTM,ChunkNine,80097,6 d,2:47:41,I Survived 1000 Days in Hardcore Minecraft [FULL MOVIE]
+search,minecraft full movie,RYNrAd-AHu4,kihec,76976,3 d,1:20:02,We Added TOO MANY Horror Mods To Minecraft ONEBLOCK... [FULL MOVIE]
+about,jackthequilla,UC0kAC_QuhZCRH5zrY3pokew,jackthequilla,3169507,joined 2025-08-16,,"20.4K subs, 14 videos; NOT rule B (old). RSS 14/14 Minecraft: 5 '100 Days as [monster]' + 9 older 'Idiots...' (1.7K-12.5K)"
+about,Luke TheNotable,UC9FkeEFIGd9FXRfxpTltXYA,Luke TheNotable,1115691875,joined 2008-11-02,,"4.86M subs, 628 videos; NOT rule B"
+about,Engines in the Wild,UCruCSYvNJqTjB_u99ZABMtg,Engines in the Wild,113478,joined 2026-12-26,,"255 subs, 5 videos (daily ~3-min 'How a [vehicle] Works | 3D Animation'); 5 d old; 0 video >=1M -> rule B NOT met"

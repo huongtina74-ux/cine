@@ -1,0 +1,60 @@
+# OBSERVED 2026-12-31 ~12:00 UTC (19:00 VN): RSS 65/65 watchlist channels (+2 lane-check RSS). views_1230 = 2026-12-30 round (~11:55 UTC) => delta is ~24 h (real 24 h growth). x_median = views / median of same-format uploads in the feed (incl. itself). Reduced set: age <=15 d and (x_median >=2 or views >=300K) plus followed videos. Third-party characters / real people in titles -> [placeholder].
+lane,channel,fmt,video_id,age_h,views_1231,views_1230,delta_24h,x_median,title
+X-S1,Zack D. Films,S,nP2vdlUkT1g,68,9040550,7780330,1260220,4.5,Why He Cheered For Every Graduate
+X-S1,Zack D. Films,S,1ARd_Ap53xc,46,3507767,,,1.7,Why Pigeons Bob Their Heads
+X-S1,Zack D. Films,S,WYiZAbafCcg,87,2913489,,,1.4,The World's Narrowest Drivable Car
+X-S1,Zack D. Films,S,PmaT_REOamI,13,2022024,,,1.0,How Vending Machines Work
+X-S1,Mildly Elsewhere,S,hEZZRJ9aPKg,40,1006981,669898,337083,11.2,"You Can Jet-Ski Through Every Back Yard on This Street, Except Gary's"
+X-S1,Mildly Elsewhere,S,Ko4xY7NNEeY,44,846899,577647,269252,9.4,He Dug a Ditch Through His Living Room and Sent the Flood Out the Back Door
+X-S1,Mildly Elsewhere,S,MIe8_uuoac8,41,471805,,,5.3,"He Won't Let You Stand on the Bus, So You Water-Ski Behind It"
+X-S1,Mildly Elsewhere,S,VWtfi86zmdQ,57,382225,373591,8634,4.3,"He's Stuck Halfway Down the Zip Line, and the Next Guy Just Let Go"
+X-S1,Mildly Elsewhere,S,4IhoomUvLJ8,70,209604,,,2.3,"Runaway Trucks Kept Hitting His House, So He Built a Ramp"
+X-S1,Mildly Elsewhere,S,1zK6ZBysNP8,55,18164,16101,2063,0.2,"He's Stuck in Wet Cement, and They're Lowering a House on Him"
+X-S1,The Building Box,S,usGLUrzZXjo,77,1955937,1862808,93129,42.6,How A Sheet of Plastic In Your Backyard Becomes A Never Ending Wave Pool Around Your House
+X-S1,The Building Box,S,gDRQ8wFoF0Y,112,376152,,,8.2,How An Active Volcano Becomes A Lava River In Your Backyard
+X-S1,The Building Box,S,bJL0nN5vqTk,89,699522,624605,74917,15.2,How A Hole In Your Backyard Becomes A Waterslide Through A Shark Tank
+X-S1,Its Built Different,S,oZUbabIfyB4,37,527332,168591,358741,7.4,They Demolished the Wrong House
+X-S1,Its Built Different,S,VYvq3dnVf5g,110,1576545,1479697,96848,22.2,Why Road Reflectors Clean Themselves Every Time You Run Them Over
+X-S1,Its Built Different,S,Py7cAnq-pe8,226,2816064,2754442,61622,39.7,What Robots Found Behind the Great Pyramid's Secret Door
+X-S1,SOME TIP,S,-Cfe84oLF2Q,32,1349040,,,23.6,"Happy New Year 2027 | Goodbye 2026, Welcome New Beginnings"
+X-S1,SOME TIP,S,QpG58EpzVsg,144,1605364,1484051,121313,28.1,Concrete Vibration Explained | No vs Proper vs Over Vibration | 3D Animation
+X-S1,SOME TIP,S,GFMnQbQMyw8,96,1435767,1424717,11050,25.1,Water Cement Ratio in Concrete | Less vs Proper vs Excess Water | 3D Animation
+X-S1,The Cross Section,S,IT31yQc1d8I,36,210262,73136,137126,38.3,What If You Carpet-Bombed a Desert With Trees?
+X-S1,The Cross Section,S,pxGH4eQb-SE,118,487261,446154,41107,88.8,What If a Power Plant Ran on Hydrogen Bombs?
+X-S1,The Cross Section,S,bYSFIF_sEs0,81,31162,,,5.7,What If a Nuclear Missile Had to Dig Its Way Out of a Mountain?
+X-S1,Kungi,L,6jxHj5EDGCU,105,265440,243189,22251,3.6,How an Excavator Works | 3D Animation
+X-S1,Kungi,L,Q8xsSCoYxaU,129,262067,244644,17423,3.6,How a Steam Train works 3D Animation
+X-S1,Engines in the Wild (lane check),L,c9JIQ4ry-H8,20,59865,,,,How a Truck Works | 3D Animation
+X-S1,Engines in the Wild (lane check),L,zNGcOYvk8mE,68,47887,,,,How a Submarine Works | 3D Animation
+X-S1,Exploded Works,L,VYS7lEbBwZY,47,25589,18042,7547,0.1,How Bluetooth Actually Works (3D Animation)
+MC-S2,TeardownTown,S,yqezom6FvPA,21,1133990,,,4.9,1 to 5000 Tridents VS Giant Steve !
+MC-S2,TeardownTown,S,M93rSRrCajM,47,1304000,1055199,248801,5.6,1 to 5000 Dripstones VS Giant Steve!
+MC-S2,TeardownTown,S,kadA_pr1Csc,88,2081677,2033117,48560,9.0,1 to 5000 [film weapon] VS Giant Steve!
+MC-S2,TeardownTown,S,0By2MJ__td8,113,2745231,2280679,464552,11.8,1 to 5000 Saws VS Giant Steve
+MC-S2,TeardownTown,S,n7QzKPBYuss,161,917142,741536,175606,4.0,Which Helmet Will Survive a Giant [film weapon]?
+MC-S2,CuBerry Gaming,S,CafWKl0luzA,36,1068049,744001,324048,4.6,Which Sun Will Destroy All Zombie?
+MC-S2,Voxelizer,S,Fo9pYrDs2PE,76,625726,600523,25203,3.7,Which Planet Will Destroy ALL Zombies?
+MC-S2,Voxelizer,S,iW4nfRfK_18,48,349913,341167,8746,2.1,Which Steve Will Eat ALL Earths?
+MC-S2,Craft Lab3D,S,MPtNV_hnlUY,172,516949,456119,60830,2.6,Minecraft's Most Dangerous Factory
+MC-S2,ArtikAnimates,S,3VASzqDizkU,263,2119686,2108626,11060,37.4,Can Any Wheel Climb Stairs Without Spilling [3rd-party skin]?
+MC-S2,Gargamel Land,S,OiVuga-8c18,115,544011,535546,8465,6.5,He Got an F... Then Grandma Opened Mom's Old School Box
+MC-S2,Gargamel Land,S,c_5GlDiw5fk,123,359563,,,4.3,"Every Time He Said ""Later"", His Mom Disappeared a Little More"
+MC-S1,Mochi & Pals,S,vqRZyfmPN-Y,241,491950,491237,713,13.6,Who can build the best house in 10 seconds?
+MC-S1,Yam Technology,S,n4RjxhF5vxQ,139,198685,159629,39056,2.6,Which Steve Can Stop the Treadmill?
+MC-S1,Yam Technology,S,M9LTAVaI5YY,269,672500,644570,27930,8.8,Which Steve Fits Through The Gap?
+MC-S1,Mega Cascade,S,fsqekoP1mi0,16,57609,,,2.3,This Dog Can't See RED! Minecraft Color Floor
+MC-S1,Mega Cascade,S,Ufk2nK12b4I,115,302747,300478,2269,12.1,They Can't See Him... Can YOU? Minecraft Color Floor
+MC-L2,Syllo,L,EAHOgYogZiw,83,315566,244797,70769,1.7,Something is Knocking at Night... (search page shows 'Something is Taking The Villagers...')
+MC-L2,Dooy,L,Hfv02cKWrx8,112,229043,175302,53741,7.5,"Minecraft, But Everything I Touch Turns To [toy brand]"
+MC-L2,Swayle,L,UpzAMxKijhA,204,958760,939327,19433,1.5,Minecraft's Sea Eater Mod Is TERRIFYING...
+MC-L2,Swayle,L,49da7EybMsQ,101,77304,73283,4021,0.1,I STILL Can't Believe This Horror Mod Exists...
+MC-L2,Covey,S,4AgP719pNXs,355,1182563,1155203,27360,9.0,Full video
+MC-L1,Forge Labs,L,vjpC417t0Xo,285,3109761,3023589,86172,0.9,Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?
+MC-L1,disruptive builds,L,SANhjWzFcGY,240,471273,455278,15995,1.6,Surviving in an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,disruptive builds,L,bqusZJshuLM,72,129024,115938,13086,0.4,Restoring an Abandoned HYDROELECTRIC DAM in Minecraft Hardcore
+MC-L1,Tomatikk,L,w5t1lBbzUzU,179,273721,256199,17522,0.9,100 DAYS IN AN ABANDONED BARREL AT THE BOTTOM OF THE OCEAN IN MINECRAFT
+MC-L1,LockDownLife,L,CmQLlJ_zZ8g,120,196024,172274,23750,0.3,1 Achievement = 1 Ability Unlocked
+MC-L1,aCookieGod,L,hLofeuhaO2s,312,700204,685472,14732,0.7,Minecraft But Health = Mob Size
+MC-L1,jackthequilla (lane check),L,bJ039k_nNKU,~24,929964,,,~90,I Survived 100 Days as [third-party dinosaur] in Minecraft!
+MC-L1,jackthequilla (lane check),L,vwUwbaLRUGc,~860,1825162,,,~180,I Survived 100 Days as [third-party kaiju] in Minecraft!
+MC-L1,jackthequilla (lane check),L,hfxx_Tw765w,~3600,650693,,,~65,I Survived 100 Days as CREEPY HORSE in Minecraft!
